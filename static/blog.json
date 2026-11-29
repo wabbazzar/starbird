@@ -3351,6 +3351,21 @@
         "yardbird"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-11-29-adjacent_source_discovery_extraction",
+      "date": "2026-11-29",
+      "title": "Hospital landlords: the REIT side of the sale-leaseback",
+      "strategy": "adjacent_source_discovery_extraction",
+      "strategyLabel": "Adjacent-source discovery (extraction)",
+      "value": "extraction",
+      "summary": "Congressional oversight of private-equity hospital deals names the landlords and sponsors, not just the operators. This run adds the REIT and infrastructure fund behind Steward's rent, and Apollo's Lifepoint.",
+      "body": "Most coverage of PE-owned hospitals focuses on the operators. Letters and reports from the US Senate put the spotlight on who collects the rent.\n\nMedical Properties Trust has been tied to Steward Health Care since 2016, when Cerberus sold Steward's hospital real estate to it in a $1.25 billion sale-leaseback. Senators Markey and Warren wrote in April 2024 that MPT also lent Steward money that was used to pay MPT's rent. Steward's Massachusetts hospitals owed nearly $60 million a year in cash rent on leases running to 2041. The senators said the arrangement had 'all the appearances of a Ponzi scheme.'\n\nMacquarie Infrastructure Partners bought half of MPT's ownership of the Massachusetts properties in September 2021 and is named in the same letter, which asks both to cut rents or end leases early.\n\nLifepoint Health, owned by Apollo funds, pays Apollo $9.2 million a year in management fees, according to the Senate Budget Committee's January 2025 findings. The committee has also probed a 2019 sale-leaseback involving Apollo, Lifepoint and MPT.",
+      "entityIds": [
+        "macquarie_infrastructure_partners",
+        "medical_properties_trust",
+        "lifepoint_health"
+      ]
     }
   ]
 }

@@ -20381,6 +20381,72 @@
       "layoffs": "N/A",
       "aligns": [],
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "medical_properties_trust",
+      "name": "Medical Properties Trust",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Medical Properties Trust (MPT) has been 'enmeshed with Steward since 2016,' when Cerberus Capital Management sold Steward's hospital real estate to MPT in a $1.25 billion sale-leaseback; MPT then loaned Steward hundreds of millions of dollars that were used to pay MPT's rent. Steward's Massachusetts hospitals owed nearly $60 million a year in cash rent on leases to 2041 with inflation escalators, and Senators Markey and Warren wrote in April 2024 that the arrangement had 'all the appearances of a Ponzi scheme' and that MPT had 'plundered these hospitals.' The Senate Budget Committee (Whitehouse/Grassley) also reviewed MPT documents in its 2025 'Profits Over Patients' PE-hospital investigation (Markey/Warren release, 16 Apr 2024; Senate Budget Committee, 7 Jan 2025). Quest: extraction_general.",
+      "blurb": "Real estate investment trust that owns hospital buildings and leases them to operators.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 60,
+      "source": "https://www.markey.senate.gov/news/press-releases/markey-warren-call-out-medical-properties-trust-and-macquarie-infrastructure-partners-for-exploiting-steward-hospitals-urge-them-to-help-keep-the-hospitals-open",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Medical Properties Trust (MPT) has been 'enmeshed with Steward since 2016,' when Cerberus Capital Management sold Steward's hospital real estate to MPT in a $1.25 billion sale-leaseback; MPT then loaned Steward hundreds of millions of dollars that were used to pay MPT's rent. Steward's Massachusetts hospitals owed nearly $60 million a year in cash rent on leases to 2041 with inflation escalators, and Senators Markey and Warren wrote in April 2024 that the arrangement had 'all the appearances of a Ponzi scheme' and that MPT had 'plundered these hospitals.' The Senate Budget Committee (Whitehouse/Grassley) also reviewed MPT documents in its 2025 'Profits Over Patients' PE-hospital investigation (Markey/Warren release, 16 Apr 2024; Senate Budget Committee, 7 Jan 2025).",
+          "date": "2024-04",
+          "amountUsd": 1250000000,
+          "amountKind": "deal",
+          "actor": "U.S. Senate (Markey, Warren)",
+          "sourceUrl": "https://www.markey.senate.gov/news/press-releases/markey-warren-call-out-medical-properties-trust-and-macquarie-infrastructure-partners-for-exploiting-steward-hospitals-urge-them-to-help-keep-the-hospitals-open"
+        }
+      ],
+      "addedAt": "2026-11-29",
+      "scope": "single_company",
+      "role": "actor"
+    },
+    {
+      "id": "macquarie_infrastructure_partners",
+      "name": "Macquarie Infrastructure Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Macquarie Infrastructure Partners bought a 50% stake in MPT's ownership of Steward Health Care's Massachusetts hospital real estate in September 2021 and, with MPT, collected lease payments from Steward. In an April 2024 letter, Senators Markey and Warren said the arrangement had 'all the appearances of a Ponzi scheme' and that MPT and MIP 'have played a key role in this steep financial decline,' asking them to cut rents or end the leases early (Markey press release, 16 Apr 2024). Quest: extraction_general.",
+      "blurb": "Infrastructure investment fund manager owning stakes in utilities, transport and real estate assets.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 50,
+      "source": "https://www.markey.senate.gov/news/press-releases/markey-warren-call-out-medical-properties-trust-and-macquarie-infrastructure-partners-for-exploiting-steward-hospitals-urge-them-to-help-keep-the-hospitals-open",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Macquarie Infrastructure Partners bought a 50% stake in MPT's ownership of Steward Health Care's Massachusetts hospital real estate in September 2021 and, with MPT, collected lease payments from Steward. In an April 2024 letter, Senators Markey and Warren said the arrangement had 'all the appearances of a Ponzi scheme' and that MPT and MIP 'have played a key role in this steep financial decline,' asking them to cut rents or end the leases early (Markey press release, 16 Apr 2024).",
+          "date": "2021-09",
+          "actor": "U.S. Senate (Markey, Warren)",
+          "sourceUrl": "https://www.markey.senate.gov/news/press-releases/markey-warren-call-out-medical-properties-trust-and-macquarie-infrastructure-partners-for-exploiting-steward-hospitals-urge-them-to-help-keep-the-hospitals-open"
+        }
+      ],
+      "addedAt": "2026-11-29",
+      "scope": "narrow",
+      "role": "actor"
     }
   ],
   "brands": [
@@ -45426,6 +45492,97 @@
       "alts": [],
       "aligns": [],
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "medical_properties_trust",
+      "avoid": "Medical Properties Trust",
+      "ownership": [
+        {
+          "firmId": "medical_properties_trust",
+          "stake": "majority",
+          "since": "2003"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "Medical Properties Trust (MPT) has been 'enmeshed with Steward since 2016,' when Cerberus Capital Management sold Steward's hospital real estate to MPT in a $1.25 billion sale-leaseback; MPT then loaned Steward hundreds of millions of dollars that were used to pay MPT's rent. Steward's Massachusetts hospitals owed nearly $60 million a year in cash rent on leases to 2041 with inflation escalators, and Senators Markey and Warren wrote in April 2024 that the arrangement had 'all the appearances of a Ponzi scheme' and that MPT had 'plundered these hospitals.' The Senate Budget Committee (Whitehouse/Grassley) also reviewed MPT documents in its 2025 'Profits Over Patients' PE-hospital investigation (Markey/Warren release, 16 Apr 2024; Senate Budget Committee, 7 Jan 2025).",
+      "blurb": "Real estate investment trust that owns hospital buildings and leases them to operators.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Medical Properties Trust (MPT) has been 'enmeshed with Steward since 2016,' when Cerberus Capital Management sold Steward's hospital real estate to MPT in a $1.25 billion sale-leaseback; MPT then loaned Steward hundreds of millions of dollars that were used to pay MPT's rent. Steward's Massachusetts hospitals owed nearly $60 million a year in cash rent on leases to 2041 with inflation escalators, and Senators Markey and Warren wrote in April 2024 that the arrangement had 'all the appearances of a Ponzi scheme' and that MPT had 'plundered these hospitals.' The Senate Budget Committee (Whitehouse/Grassley) also reviewed MPT documents in its 2025 'Profits Over Patients' PE-hospital investigation (Markey/Warren release, 16 Apr 2024; Senate Budget Committee, 7 Jan 2025).",
+          "date": "2024-04",
+          "amountUsd": 1250000000,
+          "amountKind": "deal",
+          "actor": "U.S. Senate (Markey, Warren)",
+          "sourceUrl": "https://www.markey.senate.gov/news/press-releases/markey-warren-call-out-medical-properties-trust-and-macquarie-infrastructure-partners-for-exploiting-steward-hospitals-urge-them-to-help-keep-the-hospitals-open"
+        }
+      ],
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "macquarie_infrastructure_partners",
+      "avoid": "Macquarie Infrastructure Partners",
+      "ownership": [
+        {
+          "firmId": "macquarie_infrastructure_partners",
+          "stake": "majority",
+          "since": "2021"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "Macquarie Infrastructure Partners bought a 50% stake in MPT's ownership of Steward Health Care's Massachusetts hospital real estate in September 2021 and, with MPT, collected lease payments from Steward. In an April 2024 letter, Senators Markey and Warren said the arrangement had 'all the appearances of a Ponzi scheme' and that MPT and MIP 'have played a key role in this steep financial decline,' asking them to cut rents or end the leases early (Markey press release, 16 Apr 2024).",
+      "blurb": "Infrastructure investment fund manager owning stakes in utilities, transport and real estate assets.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Macquarie Infrastructure Partners bought a 50% stake in MPT's ownership of Steward Health Care's Massachusetts hospital real estate in September 2021 and, with MPT, collected lease payments from Steward. In an April 2024 letter, Senators Markey and Warren said the arrangement had 'all the appearances of a Ponzi scheme' and that MPT and MIP 'have played a key role in this steep financial decline,' asking them to cut rents or end the leases early (Markey press release, 16 Apr 2024).",
+          "date": "2021-09",
+          "actor": "U.S. Senate (Markey, Warren)",
+          "sourceUrl": "https://www.markey.senate.gov/news/press-releases/markey-warren-call-out-medical-properties-trust-and-macquarie-infrastructure-partners-for-exploiting-steward-hospitals-urge-them-to-help-keep-the-hospitals-open"
+        }
+      ],
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "lifepoint_health",
+      "avoid": "Lifepoint Health",
+      "ownership": [
+        {
+          "firmId": "apollo_global",
+          "stake": "majority",
+          "since": "2018"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "Lifepoint Health is owned by funds affiliated with Apollo and pays Apollo $9.2 million a year in management fees. The Senate Budget Committee's January 2025 'Profits Over Patients' findings say Apollo has made millions in profits from its Lifepoint investment even as hospital operations suffered, and the committee has probed a 2019 Apollo/Lifepoint/MPT sale-leaseback (Senate Budget Committee, 7 Jan 2025).",
+      "blurb": "Operates community hospitals and post-acute care facilities across the United States.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Lifepoint Health is owned by funds affiliated with Apollo and pays Apollo $9.2 million a year in management fees. The Senate Budget Committee's January 2025 'Profits Over Patients' findings say Apollo has made millions in profits from its Lifepoint investment even as hospital operations suffered, and the committee has probed a 2019 Apollo/Lifepoint/MPT sale-leaseback (Senate Budget Committee, 7 Jan 2025).",
+          "date": "2025-01",
+          "amountUsd": 9200000,
+          "amountKind": "fees",
+          "actor": "U.S. Senate Budget Committee",
+          "sourceUrl": "https://www.budget.senate.gov/chairman/newsroom/press/private-equity-in-health-care-shown-to-harm-patients-degrade-care-and-drive-hospital-closures"
+        }
+      ],
+      "addedAt": "2026-11-29"
     }
   ]
 }
