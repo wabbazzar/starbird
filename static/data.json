@@ -20447,6 +20447,70 @@
       "addedAt": "2026-11-29",
       "scope": "narrow",
       "role": "actor"
+    },
+    {
+      "id": "gainline_capital_partners",
+      "name": "Gainline Capital Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Gainline Capital Partners acquired furniture maker Southern Motion in 2017, set up a 2018 sale-leaseback, and sold the company in 2025 to Man Wah Holdings; Southern Motion filed for Chapter 11 on Aug. 31 (2026) after a 2022 layoff of 15% of its workforce without notice (Private Equity Stakeholder Project, Q3 2026 review, 5 Nov 2026). Quest: extraction_general.",
+      "blurb": "Private-equity firm; buys middle-market companies via leveraged buyouts.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 48,
+      "source": "https://pestakeholder.org/news/private-equity-behind-60-of-manufacturing-bankruptcies-in-q3/",
+      "cats": [
+        "home"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Gainline Capital Partners acquired furniture maker Southern Motion in 2017, set up a 2018 sale-leaseback, and sold the company in 2025 to Man Wah Holdings; Southern Motion filed for Chapter 11 on Aug. 31 (2026) after a 2022 layoff of 15% of its workforce without notice (Private Equity Stakeholder Project, Q3 2026 review, 5 Nov 2026).",
+          "date": "2026-08-31",
+          "actor": "Private Equity Stakeholder Project",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-behind-60-of-manufacturing-bankruptcies-in-q3/"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "scope": "narrow",
+      "role": "owner"
+    },
+    {
+      "id": "perigrove_capital",
+      "name": "Perigrove Capital",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Perigrove Capital is the most recent private-equity owner of prison health-care contractor YesCare, which filed for bankruptcy in 2023, faced a judgment of over $307 million to one claimant, and shut down operations in May 2026 with a 150-employee layoff notice (Private Equity Stakeholder Project, 3 Aug 2026). Quest: extraction_general.",
+      "blurb": "Private-equity firm; owns the prison health-care contractor YesCare.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 52,
+      "source": "https://pestakeholder.org/news/private-equity-2026-bankruptcies/",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Perigrove Capital is the most recent private-equity owner of prison health-care contractor YesCare, which filed for bankruptcy in 2023, faced a judgment of over $307 million to one claimant, and shut down operations in May 2026 with a 150-employee layoff notice (Private Equity Stakeholder Project, 3 Aug 2026).",
+          "date": "2026-05",
+          "actor": "Private Equity Stakeholder Project",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-2026-bankruptcies/"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "scope": "narrow",
+      "role": "owner"
     }
   ],
   "brands": [
@@ -45583,6 +45647,100 @@
         }
       ],
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "southern_motion",
+      "avoid": "Southern Motion",
+      "ownership": [
+        {
+          "firmId": "gainline_capital_partners",
+          "stake": "former",
+          "since": "2017",
+          "until": "2025"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "Southern Motion, a furniture maker, filed for Chapter 11 on Aug. 31 (2026) after Gainline Capital Partners, which acquired it in 2017, set up a 2018 sale-leaseback and Southern Motion laid off 15% of its workforce across two plants in 2022 without notice; its new owners loaned the funds to repay in full secured debt exceeding $26 million, and the landlord claimed more than $6.2 million was owed (Private Equity Stakeholder Project, Q3 2026 review, 5 Nov 2026).",
+      "blurb": "Manufactures reclining sofas, sectionals and motion furniture.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Southern Motion, a furniture maker, filed for Chapter 11 on Aug. 31 (2026) after Gainline Capital Partners, which acquired it in 2017, set up a 2018 sale-leaseback and Southern Motion laid off 15% of its workforce across two plants in 2022 without notice; its new owners loaned the funds to repay in full secured debt exceeding $26 million, and the landlord claimed more than $6.2 million was owed (Private Equity Stakeholder Project, Q3 2026 review, 5 Nov 2026).",
+          "date": "2026-08-31",
+          "amountUsd": 26000000,
+          "amountKind": "debt",
+          "actor": "Private Equity Stakeholder Project",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-behind-60-of-manufacturing-bankruptcies-in-q3/"
+        }
+      ],
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "yescare",
+      "avoid": "YesCare",
+      "ownership": [
+        {
+          "firmId": "perigrove_capital",
+          "stake": "majority",
+          "since": "2023"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "YesCare, a prison health-care contractor whose most recent private-equity owner is Perigrove Capital, filed for bankruptcy in 2023 after a Texas Two Step split from predecessor Corizon; it agreed to pay $50 million of a settlement over 30 months, a judge awarded over $307 million to one claimant, and after shutting down operations in May 2026 it sent a layoff notice to 150 employees with thousands more potentially affected (Private Equity Stakeholder Project, 3 Aug 2026).",
+      "blurb": "Provides contracted medical services in jails and prisons.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "YesCare, a prison health-care contractor whose most recent private-equity owner is Perigrove Capital, filed for bankruptcy in 2023 after a Texas Two Step split from predecessor Corizon; it agreed to pay $50 million of a settlement over 30 months, a judge awarded over $307 million to one claimant, and after shutting down operations in May 2026 it sent a layoff notice to 150 employees with thousands more potentially affected (Private Equity Stakeholder Project, 3 Aug 2026).",
+          "date": "2026-05",
+          "amountUsd": 307000000,
+          "amountKind": "settlement",
+          "actor": "Private Equity Stakeholder Project",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-2026-bankruptcies/"
+        }
+      ],
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "careerbuilder_monster",
+      "avoid": "CareerBuilder + Monster",
+      "ownership": [
+        {
+          "firmId": "apollo_global",
+          "stake": "majority",
+          "since": "2017"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "CareerBuilder and Monster, the online job-recruitment joint venture owned by Apollo Global Management, filed for bankruptcy in June 2025 with almost $400 million in debt and announced the layoff of 390 employees in Illinois (Private Equity Stakeholder Project, Q2 2025 review, 28 Jul 2025).",
+      "blurb": "Online job board and recruiting platforms for employers and job seekers.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "CareerBuilder and Monster, the online job-recruitment joint venture owned by Apollo Global Management, filed for bankruptcy in June 2025 with almost $400 million in debt and announced the layoff of 390 employees in Illinois (Private Equity Stakeholder Project, Q2 2025 review, 28 Jul 2025).",
+          "date": "2025-06",
+          "amountUsd": 400000000,
+          "amountKind": "debt",
+          "actor": "Private Equity Stakeholder Project",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/"
+        }
+      ],
+      "addedAt": "2026-11-30"
     }
   ]
 }

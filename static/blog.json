@@ -3366,6 +3366,24 @@
         "medical_properties_trust",
         "lifepoint_health"
       ]
+    },
+    {
+      "id": "2026-11-30-pesp_bankruptcy_tracker",
+      "date": "2026-11-30",
+      "title": "Bankruptcy filings trace back to PE owners: furniture, prison care, job boards",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Three newly added brands, a furniture maker, a prison health contractor and a job-board pair, all landed in bankruptcy under private-equity ownership, per the Private Equity Stakeholder Project.",
+      "body": "Southern Motion, a furniture maker, filed for Chapter 11 on Aug. 31 after years under Gainline Capital Partners. PESP notes a 2018 sale-leaseback and a 2022 layoff of 15% of its workforce across two plants without notice. Its new owners loaned the money to repay secured debt above $26 million, and the landlord claimed more than $6.2 million was owed.\n\nYesCare, which provides health care in prisons, is owned by Perigrove Capital. PESP reports a 2023 bankruptcy, a $50 million settlement payment plan, a judge's award of over $307 million to one claimant, and a May 2026 shutdown with a layoff notice to 150 employees.\n\nCareerBuilder and Monster, owned by Apollo, filed in June 2025 with almost $400 million in debt and 390 Illinois layoffs announced.\n\nAll three come from PESP's quarterly bankruptcy reviews. In each, the debt and the consequences landed on workers and creditors.",
+      "entityIds": [
+        "gainline_capital_partners",
+        "perigrove_capital",
+        "careerbuilder_monster",
+        "southern_motion",
+        "yescare"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
