@@ -3384,6 +3384,22 @@
         "yescare"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-02-pesp_bankruptcy_tracker",
+      "date": "2026-12-02",
+      "title": "Baker's retail playbook: Hudson's Bay, Lord & Taylor, and a lender-seized brewer",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Three new entries trace what debt-heavy private-equity ownership left behind: two department-store names tied to Richard Baker's NRDC, and the contract brewer behind Pabst Blue Ribbon.",
+      "body": "Hudson's Bay, acquired by Richard Baker's NRDC in 2008, began liquidating its entire Canadian retail business in March 2025. Reporting puts job losses at roughly 8,300, about 89% of its workforce, and the chain ceased operating on 1 June 2025.\n\nLord & Taylor is the earlier chapter. After the 2019 sale to Le Tote, Hudson's Bay kept the real estate and covered rent for three years; Le Tote and Lord & Taylor then filed Chapter 11 in August 2020 with $137.9 million in funded debt, and all 38 remaining stores held closing sales.\n\nCity Brewing, the contract brewer behind Pabst Blue Ribbon and White Claw, is a different sector with the same shape. It missed term-loan principal payments due 31 December 2024, entered forbearance, and in August 2025 lenders took control from sponsors Charlesbank and Oaktree. The common thread is the Private Equity Stakeholder Project's bankruptcy tracker, which flags debt strain as a recurring feature of PE-backed companies.",
+      "entityIds": [
+        "city_brewing",
+        "hudsons_bay",
+        "lord_and_taylor"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

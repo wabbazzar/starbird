@@ -45741,6 +45741,111 @@
         }
       ],
       "addedAt": "2026-11-30"
+    },
+    {
+      "id": "hudsons_bay",
+      "avoid": "Hudson's Bay",
+      "ownership": [
+        {
+          "firmId": "nrdc",
+          "stake": "majority",
+          "since": "2008"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Hudson's Bay Company, acquired by Richard Baker's NRDC in 2008, began liquidating its entire Canadian retail business in March 2025 after failing to secure financing, closing about 80 Bay stores plus Saks Fifth Avenue and Saks Off 5th locations (Global News / CTV, Mar 2025). It laid off roughly 8,300 employees, about 89% of its workforce, by 1 June 2025 (Retail Insider, May 2025), and ceased operating as a department store chain after 355 years (Daily Hive). Reporting on Baker's tenure describes lucrative monetization of retail real estate alongside repeated leadership turnover and lost market share (Retail Insider, Jun 2025).",
+      "blurb": "Canadian department store chain selling apparel, home goods and beauty products.",
+      "harms": [
+        "extraction_general",
+        "workers_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Hudson's Bay Company, acquired by Richard Baker's NRDC in 2008, began liquidating its entire Canadian retail business in March 2025 after failing to secure financing.",
+          "date": "2025-03",
+          "actor": "Ontario Superior Court",
+          "sourceUrl": "https://globalnews.ca/news/11083516/hudsons-bay-liquidation/"
+        },
+        {
+          "tag": "workers_general",
+          "text": "It laid off roughly 8,300 employees, about 89% of its workforce, by 1 June 2025.",
+          "date": "2025-06",
+          "actor": "Retail Insider",
+          "sourceUrl": "https://retail-insider.com/retail-insider/2025/05/hudsons-bay-to-lay-off-8300-employees-as-stores-close/"
+        }
+      ],
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "lord_and_taylor",
+      "avoid": "Lord & Taylor",
+      "ownership": [
+        {
+          "firmId": "nrdc",
+          "stake": "former",
+          "since": "2006"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Lord & Taylor, formerly part of NRDC's Hudson's Bay portfolio, was sold to Le Tote in 2019 while Hudson's Bay retained ownership of its real estate and covered Le Tote's rent at those properties for three years (Fortune, Aug 2020). Le Tote and Lord & Taylor filed Chapter 11 on 2 August 2020 with $137.9 million in funded debt (Law360 / Fortune), and all 38 remaining stores then began going-out-of-business sales (Fox Business).",
+      "blurb": "Historic US department store brand selling apparel and accessories.",
+      "harms": [
+        "extraction_general",
+        "workers_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Hudson's Bay retained Lord & Taylor's real estate after the 2019 Le Tote sale; Le Tote and Lord & Taylor filed Chapter 11 on 2 August 2020 with $137.9 million in funded debt.",
+          "date": "2020-08",
+          "actor": "U.S. Bankruptcy Court (E.D. Va.)",
+          "sourceUrl": "https://fortune.com/2020/08/02/lord-taylor-bankruptcy-oldest-department-store/",
+          "amountUsd": 137900000,
+          "amountKind": "debt"
+        },
+        {
+          "tag": "workers_general",
+          "text": "All 38 remaining Lord & Taylor department stores began going-out-of-business sales after the filing.",
+          "date": "2020-08",
+          "actor": "Fox Business",
+          "sourceUrl": "https://www.foxbusiness.com/lifestyle/le-tote-inc-and-lord-taylor-llc-bankruptcy-store-closures"
+        }
+      ],
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "city_brewing",
+      "avoid": "City Brewing Company",
+      "ownership": [
+        {
+          "firmId": "charlesbank_capital",
+          "stake": "former",
+          "since": "2019"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "City Brewing Company, a contract brewer that makes Pabst Blue Ribbon and White Claw among other brands, missed principal payments on its term loans due 31 December 2024 and entered a forbearance agreement with lenders (S&P Global via Debtwire). In August 2025 lenders equitized debt and took control from sponsors Charlesbank Capital Partners and Oaktree, after the company had sought a $35 million bridge loan and weighed a bankruptcy (Bloomberg, Dec 2024 and Mar 2025; Just Drinks). PESP lists it among PE-backed firms that missed debt payments in 2025 (Private Equity Stakeholder Project bankruptcy tracker).",
+      "blurb": "Contract brewer and beverage packager producing beer and hard seltzer for other brands.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "City Brewing missed term-loan principal payments due 31 December 2024 and entered forbearance; in August 2025 lenders took control from sponsors Charlesbank and Oaktree.",
+          "date": "2025-08",
+          "actor": "Lenders / S&P Global",
+          "sourceUrl": "https://www.brewbound.com/news/city-brewing-transfers-ownership-to-group-of-financial-partners-forms-new-board"
+        }
+      ],
+      "addedAt": "2026-12-02"
     }
   ]
 }
