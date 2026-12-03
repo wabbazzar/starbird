@@ -2,8 +2,23 @@
 // Exits 0 on success, 1 with a human-readable issue list on failure.
 // Used by scripts/starbird-runner.sh between Claude's edit pass and
 // `git commit`, so schema-invalid output never reaches main.
+// With --from-stdin it validates the piped document instead (medic's
+// live-data probe).
+import { readFileSync } from 'node:fs';
+import { text } from 'node:stream/consumers';
 import { DataFileSchema } from '../src/lib/schema.ts';
-import data from '../static/data.json' with { type: 'json' };
+
+const raw = process.argv.includes('--from-stdin')
+	? await text(process.stdin)
+	: readFileSync(new URL('../static/data.json', import.meta.url), 'utf-8');
+
+let data;
+try {
+	data = JSON.parse(raw);
+} catch (err) {
+	console.error(`schema FAILED — input is not valid JSON: ${err.message}`);
+	process.exit(1);
+}
 
 const result = DataFileSchema.safeParse(data);
 if (result.success) {
