@@ -3400,6 +3400,24 @@
         "lord_and_taylor"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-03-pesp_bankruptcy_tracker",
+      "date": "2026-12-03",
+      "title": "Three healthcare buyouts that ended in Chapter 11",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "An autism therapy chain, an air ambulance operator and an ER staffing firm each filed for bankruptcy in 2023 under private-equity ownership.",
+      "body": "This run added three healthcare companies that reached Chapter 11 in 2023.\n\nBlackstone bought the Center for Autism and Related Disorders in 2018 for a reported $600 million. The Private Equity Stakeholder Project reports 50 locations closed after the buyout and another 92 from January 2022. NBC News reports CARD went from no debt to $160 million by its filing. Blackstone blamed pandemic-era pressures and said the purchase was mostly equity-funded.\n\nAmerican Securities paid $2.5 billion for Air Methods in 2017. The air ambulance operator filed in October 2023 with $2.24 billion of funded debt, which its interim CEO called unsustainable, also citing labor costs, inflation and the No Surprises Act. Lenders took over.\n\nAmerican Physician Partners, backed by Brown Brothers Harriman Capital Partners, announced its closure in July 2023 and filed to liquidate in September, listing up to $1 billion in liabilities. It had served more than 150 hospitals and health systems.",
+      "entityIds": [
+        "american_securities",
+        "bbh_capital_partners",
+        "air_methods",
+        "american_physician_partners",
+        "center_for_autism_and_related_disorders"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

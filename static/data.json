@@ -20511,6 +20511,84 @@
       "addedAt": "2026-11-30",
       "scope": "narrow",
       "role": "owner"
+    },
+    {
+      "id": "american_securities",
+      "name": "American Securities",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "American Securities acquired air ambulance operator Air Methods in 2017 for $2.5 billion; Air Methods filed Chapter 11 on 24 October 2023 with $2.24 billion of funded debt, stemming primarily from a 2017 credit agreement (Debtwire). The company's interim CEO declared the debt load unsustainable, also citing labor costs, inflation and the No Surprises Act (Debtwire); lenders took over the business when it emerged in December 2023. Quest: extraction_general.",
+      "blurb": "Private-equity firm; buys companies via leveraged buyouts.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 58,
+      "source": "https://ionanalytics.com/insights/debtwire/case-profile-air-methods-kicks-off-chapter-11-with-lender-noteholder-backed-plan-to-cut-debt/",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "extraction_general",
+        "extraction_debt_loading"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "American Securities acquired air ambulance operator Air Methods in 2017 for $2.5 billion; Air Methods filed Chapter 11 on 24 October 2023 with $2.24 billion of funded debt, stemming primarily from a 2017 credit agreement (Debtwire).",
+          "date": "2023-10-24",
+          "amountUsd": 2240000000,
+          "amountKind": "debt",
+          "actor": "American Securities",
+          "sourceUrl": "https://ionanalytics.com/insights/debtwire/case-profile-air-methods-kicks-off-chapter-11-with-lender-noteholder-backed-plan-to-cut-debt/"
+        },
+        {
+          "tag": "extraction_debt_loading",
+          "text": "American Securities acquired air ambulance operator Air Methods in 2017 for $2.5 billion; Air Methods filed Chapter 11 on 24 October 2023 with $2.24 billion of funded debt, stemming primarily from a 2017 credit agreement (Debtwire).",
+          "date": "2023-10-24",
+          "amountUsd": 2240000000,
+          "amountKind": "debt",
+          "actor": "American Securities",
+          "sourceUrl": "https://ionanalytics.com/insights/debtwire/case-profile-air-methods-kicks-off-chapter-11-with-lender-noteholder-backed-plan-to-cut-debt/"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "scope": "narrow",
+      "role": "owner"
+    },
+    {
+      "id": "bbh_capital_partners",
+      "name": "Brown Brothers Harriman Capital Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "American Physician Partners, a Brown Brothers Harriman Capital Partners portfolio company, announced its closure in July 2023 and filed Chapter 11 in Delaware on 18 September 2023 to liquidate, listing liabilities of up to $1 billion (SFNet, citing Becker's and Bloomberg). It had managed emergency and hospital medicine for more than 150 hospitals and health systems in 18 states, whose services were moved to other providers as it wound down. Quest: extraction_general.",
+      "blurb": "Private-equity arm of Brown Brothers Harriman; invests in middle-market companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 48,
+      "source": "https://www.sfnet.com/home/industry-data-publications/the-secured-lender/tsl-express-daily-articles-news/tsl-express-daily-articles-news/2023/09/21/american-physician-partners-files-for-bankruptcy-protection",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "American Physician Partners, a Brown Brothers Harriman Capital Partners portfolio company, announced its closure in July 2023 and filed Chapter 11 in Delaware on 18 September 2023 to liquidate, listing liabilities of up to $1 billion (SFNet, citing Becker's and Bloomberg).",
+          "date": "2023-09-18",
+          "amountUsd": 1000000000,
+          "amountKind": "debt",
+          "actor": "SFNet / Becker's",
+          "sourceUrl": "https://www.sfnet.com/home/industry-data-publications/the-secured-lender/tsl-express-daily-articles-news/tsl-express-daily-articles-news/2023/09/21/american-physician-partners-files-for-bankruptcy-protection"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "scope": "narrow",
+      "role": "owner"
     }
   ],
   "brands": [
@@ -45846,6 +45924,109 @@
         }
       ],
       "addedAt": "2026-12-02"
+    },
+    {
+      "id": "center_for_autism_and_related_disorders",
+      "avoid": "Center for Autism and Related Disorders",
+      "ownership": [
+        {
+          "firmId": "blackstone",
+          "stake": "former",
+          "since": "2018"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "Blackstone bought the Center for Autism and Related Disorders (CARD) in 2018 for a reported $600 million; CARD filed Chapter 11 in June 2023 (Private Equity Stakeholder Project, July 2023). CARD closed 50 provider locations after the buyout and another 92 from January 2022 (PESP), and went from no debt to $160 million by the filing (NBC News, March 2024). Blackstone blamed pandemic-era industry challenges and said nearly 80% of the purchase was funded with equity; founder Doreen Granpeesheh bought back most operations in bankruptcy.",
+      "blurb": "Provider of applied behavior analysis therapy for children with autism.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Blackstone bought the Center for Autism and Related Disorders (CARD) in 2018 for a reported $600 million; CARD filed Chapter 11 in June 2023 (Private Equity Stakeholder Project, July 2023). CARD closed 50 provider locations after the buyout and another 92 from January 2022 (PESP), and went from no debt to $160 million by the filing (NBC News, March 2024).",
+          "date": "2023-06",
+          "amountUsd": 160000000,
+          "amountKind": "debt",
+          "actor": "Private Equity Stakeholder Project",
+          "sourceUrl": "https://pestakeholder.org/news/pes-failed-autism-failed-bets-harm-workers-and-consumers/"
+        }
+      ],
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "air_methods",
+      "avoid": "Air Methods",
+      "ownership": [
+        {
+          "firmId": "american_securities",
+          "stake": "former",
+          "since": "2017"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "American Securities acquired air ambulance operator Air Methods in 2017 for $2.5 billion; Air Methods filed Chapter 11 on 24 October 2023 with $2.24 billion of funded debt, stemming primarily from a 2017 credit agreement (Debtwire). The company's interim CEO declared the debt load unsustainable, also citing labor costs, inflation and the No Surprises Act (Debtwire); lenders took over the business when it emerged in December 2023.",
+      "blurb": "Operates air medical helicopter and airplane transport services in the United States.",
+      "harms": [
+        "extraction_general",
+        "extraction_debt_loading"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "American Securities acquired air ambulance operator Air Methods in 2017 for $2.5 billion; Air Methods filed Chapter 11 on 24 October 2023 with $2.24 billion of funded debt, stemming primarily from a 2017 credit agreement (Debtwire).",
+          "date": "2023-10-24",
+          "amountUsd": 2240000000,
+          "amountKind": "debt",
+          "actor": "American Securities",
+          "sourceUrl": "https://ionanalytics.com/insights/debtwire/case-profile-air-methods-kicks-off-chapter-11-with-lender-noteholder-backed-plan-to-cut-debt/"
+        },
+        {
+          "tag": "extraction_debt_loading",
+          "text": "American Securities acquired air ambulance operator Air Methods in 2017 for $2.5 billion; Air Methods filed Chapter 11 on 24 October 2023 with $2.24 billion of funded debt, stemming primarily from a 2017 credit agreement (Debtwire).",
+          "date": "2023-10-24",
+          "amountUsd": 2240000000,
+          "amountKind": "debt",
+          "actor": "American Securities",
+          "sourceUrl": "https://ionanalytics.com/insights/debtwire/case-profile-air-methods-kicks-off-chapter-11-with-lender-noteholder-backed-plan-to-cut-debt/"
+        }
+      ],
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "american_physician_partners",
+      "avoid": "American Physician Partners",
+      "ownership": [
+        {
+          "firmId": "bbh_capital_partners",
+          "stake": "post_bankrupt",
+          "since": "2023"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "American Physician Partners, a Brown Brothers Harriman Capital Partners portfolio company, announced its closure in July 2023 and filed Chapter 11 in Delaware on 18 September 2023 to liquidate, listing liabilities of up to $1 billion (SFNet, citing Becker's and Bloomberg). It had managed emergency and hospital medicine for more than 150 hospitals and health systems in 18 states, whose services were moved to other providers as it wound down.",
+      "blurb": "Former emergency and hospital medicine staffing and management company.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "American Physician Partners, a Brown Brothers Harriman Capital Partners portfolio company, announced its closure in July 2023 and filed Chapter 11 in Delaware on 18 September 2023 to liquidate, listing liabilities of up to $1 billion (SFNet, citing Becker's and Bloomberg).",
+          "date": "2023-09-18",
+          "amountUsd": 1000000000,
+          "amountKind": "debt",
+          "actor": "SFNet / Becker's",
+          "sourceUrl": "https://www.sfnet.com/home/industry-data-publications/the-secured-lender/tsl-express-daily-articles-news/tsl-express-daily-articles-news/2023/09/21/american-physician-partners-files-for-bankruptcy-protection"
+        }
+      ],
+      "addedAt": "2026-12-03"
     }
   ]
 }
