@@ -20589,6 +20589,102 @@
       "addedAt": "2026-12-03",
       "scope": "narrow",
       "role": "owner"
+    },
+    {
+      "id": "atlantic_street_capital",
+      "name": "Atlantic Street Capital",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Atlantic Street Capital backed Zips Car Wash, investing in 2020, moving it into a $1.1 billion single-asset continuation fund and adding $70 million in June 2024. Zips filed Chapter 11 in February 2025 with nearly $654 million in funded debt and about $1 million of cash, in a plan handing control to lenders (Debtwire; Bloomberg Law, Feb 2025). Quest: extraction_general.",
+      "blurb": "Private-equity firm; invests in lower-middle-market companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Zips Car Wash",
+      "harmScore": 58,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://ionanalytics.com/insights/debtwire/zips-car-wash-pursuing-bankruptcy-to-facilitate-hand-off-to-lenders/",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Atlantic Street Capital backed Zips Car Wash, investing in 2020, moving it into a $1.1 billion single-asset continuation fund and adding $70 million in June 2024. Zips filed Chapter 11 in February 2025 with nearly $654 million in funded debt and about $1 million of cash, in a plan handing control to lenders (Debtwire; Bloomberg Law, Feb 2025).",
+          "date": "2025-02",
+          "sourceUrl": "https://ionanalytics.com/insights/debtwire/zips-car-wash-pursuing-bankruptcy-to-facilitate-hand-off-to-lenders/",
+          "amountUsd": 654000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sk_capital_partners",
+      "name": "SK Capital Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "SK Capital Partners owned about 93% of Ascend Performance Materials, which filed Chapter 11 on April 21, 2025 with about $1.8 billion in funded debt. The unsecured creditors' committee told the court SK Capital had received tens of millions of dollars annually from Ascend over several years and sought its communications about those payments (Bloomberg Law, 30 Jun 2025). Quest: extraction_general.",
+      "blurb": "Private-equity firm focused on specialty materials, chemicals and pharmaceuticals companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Ascend Performance Materials",
+      "harmScore": 62,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://news.bloomberglaw.com/bankruptcy-law/sk-capital-pressed-to-produce-ascend-dividend-pay-discussions",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "SK Capital Partners owned about 93% of Ascend Performance Materials, which filed Chapter 11 on April 21, 2025 with about $1.8 billion in funded debt. The unsecured creditors' committee told the court SK Capital had received tens of millions of dollars annually from Ascend over several years and sought its communications about those payments (Bloomberg Law, 30 Jun 2025).",
+          "date": "2025-04",
+          "sourceUrl": "https://news.bloomberglaw.com/bankruptcy-law/sk-capital-pressed-to-produce-ascend-dividend-pay-discussions",
+          "amountUsd": 1800000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "apax_partners",
+      "name": "Apax Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Funds advised by Apax Partners took a majority of ventilator maker Vyaire Medical in 2016 and agreed in 2018 to buy the rest from BD. Vyaire filed Chapter 11 in June 2024 listing $500 million to $1 billion in liabilities, after struggling to refinance debt, and moved to sell its businesses (Apax announcement, Mar 2018; MedTech Dive, 11 Jun 2024). Quest: extraction_general.",
+      "blurb": "Global private-equity firm; buys and invests in companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Vyaire Medical",
+      "harmScore": 56,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://medtechdive.com/news/vyaire-medical-chapter-11-bankruptcy/718604",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Funds advised by Apax Partners took a majority of ventilator maker Vyaire Medical in 2016 and agreed in 2018 to buy the rest from BD. Vyaire filed Chapter 11 in June 2024 listing $500 million to $1 billion in liabilities, after struggling to refinance debt, and moved to sell its businesses (Apax announcement, Mar 2018; MedTech Dive, 11 Jun 2024).",
+          "date": "2024-06",
+          "sourceUrl": "https://medtechdive.com/news/vyaire-medical-chapter-11-bankruptcy/718604",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-04"
     }
   ],
   "brands": [
@@ -46027,6 +46123,97 @@
         }
       ],
       "addedAt": "2026-12-03"
+    },
+    {
+      "id": "zips_car_wash",
+      "avoid": "Zips Car Wash",
+      "ownership": [
+        {
+          "firmId": "atlantic_street_capital",
+          "stake": "former",
+          "since": "2020"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Atlantic Street Capital-backed Zips grew to 260 locations, then filed Chapter 11 in February 2025 with nearly $654 million in funded debt and about $1 million of cash. It sought to reject leases on 41 locations, sell its Orlando assets and hand control to lenders (Debtwire; Bloomberg Law, Feb 2025).",
+      "blurb": "Subscription and pay-per-wash express car wash chain.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Atlantic Street Capital-backed Zips grew to 260 locations, then filed Chapter 11 in February 2025 with nearly $654 million in funded debt and about $1 million of cash. It sought to reject leases on 41 locations, sell its Orlando assets and hand control to lenders (Debtwire; Bloomberg Law, Feb 2025).",
+          "date": "2025-02",
+          "sourceUrl": "https://ionanalytics.com/insights/debtwire/zips-car-wash-pursuing-bankruptcy-to-facilitate-hand-off-to-lenders/",
+          "amountUsd": 654000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "ascend_performance_materials",
+      "avoid": "Ascend Performance Materials",
+      "ownership": [
+        {
+          "firmId": "sk_capital_partners",
+          "stake": "former",
+          "since": "2009"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "SK Capital bought Ascend from Solutia in 2009. The nylon maker filed Chapter 11 in April 2025 with about $1.8 billion in funded debt; creditors questioned tens of millions of dollars in annual payments to SK Capital. Unsecured creditors were projected to recover about 1% (Bloomberg Law, Jun 2025; ElevenFlo).",
+      "blurb": "Maker of nylon 6,6 and chemical intermediates used in vehicles, textiles and consumer goods.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "SK Capital bought Ascend from Solutia in 2009. The nylon maker filed Chapter 11 in April 2025 with about $1.8 billion in funded debt; creditors questioned tens of millions of dollars in annual payments to SK Capital. Unsecured creditors were projected to recover about 1% (Bloomberg Law, Jun 2025; ElevenFlo).",
+          "date": "2025-04",
+          "sourceUrl": "https://news.bloomberglaw.com/bankruptcy-law/sk-capital-pressed-to-produce-ascend-dividend-pay-discussions",
+          "amountUsd": 1800000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "vyaire_medical",
+      "avoid": "Vyaire Medical",
+      "ownership": [
+        {
+          "firmId": "apax_partners",
+          "stake": "former",
+          "since": "2016"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "Apax-owned Vyaire, a ventilator and respiratory diagnostics maker, filed Chapter 11 in June 2024 listing $500 million to $1 billion in liabilities, citing below-plan performance and trouble refinancing debt, and put its businesses up for sale (Apax announcement, Mar 2018; MedTech Dive, 11 Jun 2024).",
+      "blurb": "Maker of ventilators and respiratory diagnostic equipment.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Apax-owned Vyaire, a ventilator and respiratory diagnostics maker, filed Chapter 11 in June 2024 listing $500 million to $1 billion in liabilities, citing below-plan performance and trouble refinancing debt, and put its businesses up for sale (Apax announcement, Mar 2018; MedTech Dive, 11 Jun 2024).",
+          "date": "2024-06",
+          "sourceUrl": "https://medtechdive.com/news/vyaire-medical-chapter-11-bankruptcy/718604",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-04"
     }
   ]
 }

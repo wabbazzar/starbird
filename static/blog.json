@@ -3418,6 +3418,25 @@
         "center_for_autism_and_related_disorders"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-04-pesp_bankruptcy_tracker",
+      "date": "2026-12-04",
+      "title": "Car washes, nylon and ventilators: three PE-backed Chapter 11s",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Three private-equity-backed companies that went through bankruptcy: Zips Car Wash, Ascend Performance Materials and Vyaire Medical. The filings show heavy debt or failed refinancing at each.",
+      "body": "Zips Car Wash, backed by Atlantic Street Capital, grew to 260 locations before filing Chapter 11 in February 2025 with nearly $654 million in funded debt and about $1 million in cash. It sought to reject leases on 41 sites and hand control to lenders.\n\nAscend Performance Materials, a nylon 6,6 maker about 93% owned by SK Capital, filed in April 2025 with about $1.8 billion in funded debt. The unsecured creditors' committee told the court SK Capital had received tens of millions of dollars a year from Ascend over several years, and asked for its communications about those payments.\n\nVyaire Medical, a ventilator maker owned by Apax Partners funds, filed in June 2024 listing $500 million to $1 billion in liabilities. It cited weak performance and trouble refinancing, and put its businesses up for sale.",
+      "entityIds": [
+        "apax_partners",
+        "atlantic_street_capital",
+        "sk_capital_partners",
+        "ascend_performance_materials",
+        "vyaire_medical",
+        "zips_car_wash"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
