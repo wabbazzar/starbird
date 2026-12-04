@@ -92,6 +92,18 @@ trap 'case "$-" in *e*) fatal $? "line $LINENO";; esac' ERR
 
 echo "[starbird-runner] Starting $MODE run at $(date)" > "$LOG_FILE"
 
+# ── Sync: fast-forward to the upstream before committing anything ───────
+# PRs merged on GitHub after the last local sync leave this checkout behind,
+# and the publish push is then rejected (2026-12-03). Fast-forward only:
+# never merge, rebase or reset. Fails open — if the fetch fails or history
+# has diverged, the run continues and push_failed reports any rejection.
+if [ "$MODE" = "daily" ]; then
+  if ! { GIT_TERMINAL_PROMPT=0 timeout 60 git fetch --quiet &&
+         git merge --ff-only --quiet '@{u}'; } >> "$LOG_FILE" 2>&1; then
+    echo "[starbird-runner] WARN: could not fast-forward to upstream; continuing on local HEAD" >> "$LOG_FILE"
+  fi
+fi
+
 # ── Self-repair: ensure .worktrees/ is gitignored ───────────────────────
 # The build runner aborts when `git status --porcelain` shows '?? .worktrees/'.
 # Commit the fix in any mode — this is a one-time structural repair, not data,
