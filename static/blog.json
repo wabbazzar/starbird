@@ -3437,6 +3437,27 @@
         "zips_car_wash"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-05-pesp_bankruptcy_tracker",
+      "date": "2026-12-05",
+      "title": "Shut doors and heavy debt: five brands after private ownership",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Five companies, from a food distributor to two familiar retail names, reached bankruptcy during or after private investment ownership. Several shut down or restructured heavy debt.",
+      "body": "Two of this run's cases ended in abrupt shutdowns. Harvest Sherwood Food Distributors, which the Private Equity Stakeholder Project lists as owned by HPS Investment Partners, terminated about 1,500 employees before filing Chapter 11 in May 2025. Furniture maker Mitchell Gold + Bob Williams, owned by The Stephens Group, closed in August 2023 and laid off about 800 people. Stephens said the lender withdrew support after it had invested $20 million in a restructuring.\n\nAt fiber provider Everstream, owned by AMP Capital since 2018, PESP reported net debt about 21 times earnings before the May 2025 filing.\n\nSycamore Partners links the other two. Belk carried more than $2 billion in debt after its 2015 buyout and filed in 2021. Nine West filed in 2018; creditors challenged Sycamore's 2014 buyout, and a settlement later rose to $120 million.",
+      "entityIds": [
+        "amp_capital",
+        "hps_investment_partners",
+        "stephens_group",
+        "belk",
+        "everstream",
+        "harvest_sherwood",
+        "mitchell_gold_bob_williams",
+        "nine_west"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

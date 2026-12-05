@@ -20685,6 +20685,93 @@
         }
       ],
       "addedAt": "2026-12-04"
+    },
+    {
+      "id": "hps_investment_partners",
+      "name": "HPS Investment Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "The Private Equity Stakeholder Project (PESP) lists HPS Investment Partners as the owner of Harvest Sherwood Food Distributors when it filed Chapter 11 on May 5, 2025. The distributor had ceased operations and terminated all of its roughly 1,500 employees.",
+      "blurb": "Investment firm focused on private credit and related strategies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Harvest Sherwood (2025)",
+      "harmScore": 58,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "The Private Equity Stakeholder Project (PESP) lists HPS Investment Partners as the owner of Harvest Sherwood Food Distributors when it filed Chapter 11 on May 5, 2025. The distributor had ceased operations and terminated all of its roughly 1,500 employees.",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
+          "date": "2025-05-05"
+        }
+      ],
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "amp_capital",
+      "name": "AMP Capital",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "AMP Capital bought fiber network operator Everstream in 2018, and PESP lists it as the private equity owner when Everstream filed Chapter 11 on May 28, 2025. PESP reported more than $1 billion in debt obligations, over 21 times earnings as of December 2024, and plans to close all Pennsylvania operations.",
+      "blurb": "Investment manager with infrastructure and private-market holdings.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Everstream (2025)",
+      "harmScore": 55,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "AMP Capital bought fiber network operator Everstream in 2018, and PESP lists it as the private equity owner when Everstream filed Chapter 11 on May 28, 2025. PESP reported more than $1 billion in debt obligations, over 21 times earnings as of December 2024, and plans to close all Pennsylvania operations.",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
+          "date": "2025-05-28"
+        }
+      ],
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "stephens_group",
+      "name": "The Stephens Group",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "The Stephens Group owned furniture maker Mitchell Gold + Bob Williams when it abruptly ceased operations on August 26, 2023, laying off about 800 people, including more than 533 in North Carolina, and then filed Chapter 11. Stephens said it had put $20 million into a restructuring before the company's lender withdrew support.",
+      "blurb": "Private investment firm that owns stakes in operating companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Mitchell Gold + Bob Williams (2023)",
+      "harmScore": 55,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://www.retaildive.com/news/furniture-maker-mitchell-gold-bob-williams-shuts-down/692251/",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "The Stephens Group owned furniture maker Mitchell Gold + Bob Williams when it abruptly ceased operations on August 26, 2023, laying off about 800 people, including more than 533 in North Carolina, and then filed Chapter 11. Stephens said it had put $20 million into a restructuring before the company's lender withdrew support.",
+          "sourceUrl": "https://www.retaildive.com/news/furniture-maker-mitchell-gold-bob-williams-shuts-down/692251/",
+          "date": "2023-08-26"
+        }
+      ],
+      "addedAt": "2026-12-05"
     }
   ],
   "brands": [
@@ -46214,6 +46301,157 @@
         }
       ],
       "addedAt": "2026-12-04"
+    },
+    {
+      "id": "harvest_sherwood",
+      "avoid": "Harvest Sherwood Food Distributors",
+      "ownership": [
+        {
+          "firmId": "hps_investment_partners",
+          "stake": "post_bankrupt",
+          "since": "2025"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Owned by HPS Investment Partners at its bankruptcy, per PESP. The company, which PESP called the largest US independent wholesale food distributor, shut down in April 2025, terminated about 1,500 employees and filed Chapter 11 on May 5, 2025.",
+      "blurb": "Wholesale distributor of meat and other food products to grocers; now winding down.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Owned by HPS Investment Partners at its bankruptcy, per PESP. The company, which PESP called the largest US independent wholesale food distributor, shut down in April 2025, terminated about 1,500 employees and filed Chapter 11 on May 5, 2025.",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
+          "date": "2025-05-05"
+        }
+      ],
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "everstream",
+      "avoid": "Everstream",
+      "ownership": [
+        {
+          "firmId": "amp_capital",
+          "stake": "former",
+          "since": "2018"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Under AMP Capital ownership, Everstream filed Chapter 11 on May 28, 2025 to sell the business. PESP reported total net debt of $967.1 million against $45.2 million of EBITDA (about 21.4x) as of December 2024 and plans to close all Pennsylvania operations. Bluebird bought the business through the bankruptcy.",
+      "blurb": "Business fiber network and connectivity provider based in Cleveland.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Under AMP Capital ownership, Everstream filed Chapter 11 on May 28, 2025 to sell the business. PESP reported total net debt of $967.1 million against $45.2 million of EBITDA (about 21.4x) as of December 2024 and plans to close all Pennsylvania operations. Bluebird bought the business through the bankruptcy.",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
+          "date": "2025-05-28",
+          "amountUsd": 967100000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "mitchell_gold_bob_williams",
+      "avoid": "Mitchell Gold + Bob Williams",
+      "ownership": [
+        {
+          "firmId": "stephens_group",
+          "stake": "former",
+          "since": "2014"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "While owned by The Stephens Group, the company abruptly shut down its North Carolina factories and stores on August 26, 2023, laying off about 800 workers (more than 533 in North Carolina), and filed Chapter 11 days later. Stephens said the lender withdrew support after Stephens had invested $20 million in a restructuring.",
+      "blurb": "Upholstered furniture and home furnishings maker and retailer.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "While owned by The Stephens Group, the company abruptly shut down its North Carolina factories and stores on August 26, 2023, laying off about 800 workers (more than 533 in North Carolina), and filed Chapter 11 days later. Stephens said the lender withdrew support after Stephens had invested $20 million in a restructuring.",
+          "sourceUrl": "https://www.retaildive.com/news/furniture-maker-mitchell-gold-bob-williams-shuts-down/692251/",
+          "date": "2023-08-26"
+        }
+      ],
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "belk",
+      "avoid": "Belk",
+      "ownership": [
+        {
+          "firmId": "sycamore_partners",
+          "stake": "former",
+          "since": "2015"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Sycamore Partners' 2015 buyout left Belk with more than $2 billion in debt. Belk filed a prepackaged Chapter 11 on February 23, 2021 to cut about $450 million of debt, and later needed a second restructuring that shed more than $950 million and gave lenders more control.",
+      "blurb": "Department store chain selling apparel, beauty and home goods, mainly in the US South.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Sycamore Partners' 2015 buyout left Belk with more than $2 billion in debt. Belk filed a prepackaged Chapter 11 on February 23, 2021 to cut about $450 million of debt, and later needed a second restructuring that shed more than $950 million and gave lenders more control.",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2021-02-23/sycamore-s-belk-files-bankruptcy-to-tame-debt-raise-cash",
+          "date": "2021-02-23",
+          "amountUsd": 450000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "nine_west",
+      "avoid": "Nine West",
+      "ownership": [
+        {
+          "firmId": "sycamore_partners",
+          "stake": "former",
+          "since": "2014"
+        },
+        {
+          "firmId": "authentic_brands_group",
+          "stake": "majority",
+          "since": "2018"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Sycamore Partners bought Nine West's parent in a 2014 leveraged buyout; it filed Chapter 11 in April 2018 with more than $1 billion in debt. Creditors alleged the buyout and carve-out of assets to Sycamore affiliates left it unable to pay, and the plan approved in 2019 settled claims against Sycamore, with the settlement raised from $105 million to $120 million (Law360).",
+      "blurb": "Footwear, handbag and apparel brand, now licensed by Authentic Brands.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Sycamore Partners bought Nine West's parent in a 2014 leveraged buyout; it filed Chapter 11 in April 2018 with more than $1 billion in debt. Creditors alleged the buyout and carve-out of assets to Sycamore affiliates left it unable to pay, and the plan approved in 2019 settled claims against Sycamore, with the settlement raised from $105 million to $120 million (Law360).",
+          "sourceUrl": "https://law360.com/articles/1132573",
+          "date": "2019",
+          "amountUsd": 120000000,
+          "amountKind": "settlement"
+        }
+      ],
+      "addedAt": "2026-12-05"
     }
   ]
 }
