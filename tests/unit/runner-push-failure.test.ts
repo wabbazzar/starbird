@@ -29,7 +29,7 @@ function put(path: string, content: string, mode = 0o644) {
   chmodSync(path, mode);
 }
 
-type Opts = { gitignoreHasWorktrees: boolean; diverge: boolean; mode?: 'daily' | 'dry-run'; notifyFails?: boolean };
+type Opts = { gitignoreHasWorktrees: boolean; diverge: boolean; behind?: boolean; mode?: 'daily' | 'dry-run'; notifyFails?: boolean };
 let n = 0;
 
 function fixture(o: Opts) {
@@ -69,6 +69,11 @@ function fixture(o: Opts) {
   if (o.diverge) {
     // runner clone: one local-only commit; peer: a different remote-only commit
     put(join(work, 'local-only.txt'), 'local\n'); git(work, 'add', 'local-only.txt'); git(work, 'commit', '-m', 'local only');
+    put(join(peer, 'remote-only.txt'), 'remote\n'); git(peer, 'add', 'remote-only.txt'); git(peer, 'commit', '-m', 'remote only');
+    git(peer, 'push', 'origin', 'main');
+  }
+  if (o.behind) {
+    // a PR merged on the remote after the runner clone last synced
     put(join(peer, 'remote-only.txt'), 'remote\n'); git(peer, 'add', 'remote-only.txt'); git(peer, 'commit', '-m', 'remote only');
     git(peer, 'push', 'origin', 'main');
   }
@@ -186,5 +191,28 @@ describe('runner push failure visibility', () => {
     expect(r.ahead).toEqual([]);
     expect(r.remoteHead).toBe(r.localHead);
     expect(r.titles).toEqual(['Starbird Runner — Dry Run']);
+  });
+
+  it('local main merely behind origin -> syncs first, publish succeeds on top of the remote commit', () => {
+    const r = fixture({ gitignoreHasWorktrees: true, diverge: false, behind: true });
+    expect(r.status).toBe(0);
+    expect(r.jobEnds).toHaveLength(1);
+    expect(r.jobEnds[0]).toMatch(/status=ok/);
+    expect(r.remoteHead).toBe(r.localHead);
+    expect(git(r.work, 'log', '--format=%s', 'HEAD')).toContain('remote only');
+    expect(git(r.work, 'log', '--merges', '--format=%s', 'HEAD')).toBe(''); // fast-forward only
+  });
+
+  it('behind origin with a missing .gitignore entry -> self-repair push also succeeds', () => {
+    const r = fixture({ gitignoreHasWorktrees: false, diverge: false, behind: true });
+    expect(r.status).toBe(0);
+    expect(r.log).toContain('committed + pushed .gitignore patch');
+    expect(r.remoteHead).toBe(r.localHead);
+  });
+
+  it('control: dry-run never moves local HEAD, even when behind', () => {
+    const r = fixture({ gitignoreHasWorktrees: true, diverge: false, behind: true, mode: 'dry-run' });
+    expect(r.status).toBe(0);
+    expect(r.localHead).not.toBe(r.remoteHead);
   });
 });
