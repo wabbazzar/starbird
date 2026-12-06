@@ -291,6 +291,16 @@ Scale anchors, so you don't drift: Patagonia 7 · JAB Holding 55 · Blackstone 7
 Palantir 98. If your new entity is not obviously worse than Tyson Foods, it
 does not score above 72.
 
+**Do not drift low either.** The caps above stop inflation; the opposite error
+(scoring a documented harm at 35–50 "to be safe") broke the cohort-drift gate in
+2026-11 — post-gate firms were scoring 10–20 points below equivalent earlier
+ones (see `docs/harm-score-rescale-2026-12.md`). Calibrated levels: a `narrow`
+firm with a regulator-, court- or NGO-documented harm sits at **55–65**; a
+`single_company` firm with the same kind of evidence sits at **60–72**. Score
+below those only when the evidence is thin or the harm is clearly minor, and say
+why in the `summary`. Compare against a similar existing firm in `data.json`
+(same tag, same scope) before you settle on a number.
+
 ### New brand (ALWAYS create one per new entity)
 
 ```

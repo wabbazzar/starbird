@@ -19143,7 +19143,7 @@
       "name": "Sandoz",
       "summary": "Sandoz, then a Novartis generics unit, entered a deferred prosecution agreement on March 2, 2020 resolving a four-count felony charge for participating in four criminal antitrust conspiracies with competing generic drugmakers from 2013 to 2015; it paid a $195 million criminal penalty — then the largest in a U.S. domestic antitrust case — and admitted affected sales exceeded $500 million, avoiding conviction (DOJ Antitrust Division, via Becker's Hospital Review; Public Citizen, \"The Usual Corporate Suspects\", 2021). Quest: elite_impunity_general.",
       "blurb": "Generic and biosimilar pharmaceutical manufacturer.",
-      "harmScore": 55,
+      "harmScore": 68,
       "scope": "single_company",
       "role": "actor",
       "source": "https://beckershospitalreview.com/pharmacy/sandoz-to-pay-195m-criminal-penalty-in-price-fixing-case.html",
@@ -19172,7 +19172,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 60,
+      "harmScore": 74,
       "source": "https://www.icij.org/investigations/pandora-papers/",
       "cats": [],
       "harms": [
@@ -19202,7 +19202,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 55,
+      "harmScore": 68,
       "source": "https://www.icij.org/investigations/pandora-papers/icij-publishes-final-batch-of-pandora-papers-data-on-more-than-9000-offshore-companies-trusts-and-foundations/",
       "cats": [],
       "harms": [
@@ -19232,7 +19232,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 52,
+      "harmScore": 64,
       "source": "https://www.davispolk.com/insights/client-update/paradise-papers-will-lead-increased-regulatory-scrutiny-cross-border-banking",
       "cats": [],
       "harms": [
@@ -19262,7 +19262,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 55,
+      "harmScore": 68,
       "source": "https://pigcruelty.mercyforanimals.org/",
       "cats": [
         "food"
@@ -19294,7 +19294,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 56,
+      "harmScore": 70,
       "source": "https://www.change.org/p/tell-grupo-pão-de-açúcar-stop-selling-pork-from-confined-and-mutilated-pigs",
       "cats": [
         "food"
@@ -19326,7 +19326,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 48,
+      "harmScore": 65,
       "source": "https://globalnews.ca/news/1611191/cfia-launches-review-after-video-surfaces-of-alleged-animal-abuse-on-red-deer-hog-farm/",
       "cats": [
         "food"
@@ -19358,7 +19358,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 50,
+      "harmScore": 62,
       "scope": "single_company",
       "role": "actor",
       "source": "https://world.openfoodfacts.org/brand/maruchan",
@@ -19389,7 +19389,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 48,
+      "harmScore": 60,
       "scope": "single_company",
       "role": "actor",
       "source": "https://www.eenews.net/articles/congressional-inquiry-finds-toxic-metals-in-baby-food/",
@@ -19421,7 +19421,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 50,
+      "harmScore": 62,
       "scope": "single_company",
       "role": "actor",
       "source": "https://www.eenews.net/articles/congressional-inquiry-finds-toxic-metals-in-baby-food/",
@@ -19455,7 +19455,7 @@
       ],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 38,
+      "harmScore": 48,
       "scope": "single_company",
       "role": "actor",
       "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322572/",
@@ -19486,7 +19486,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 42,
+      "harmScore": 61,
       "source": "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-demands-fda-investigate-prime-for-absurd-caffeine-content-and-marketing-targeting-kids-on-social-media-schumer-warns-parents-that-summers-hottest-drink-has-so-much-caffeine-that-it-puts-red-bull-to-shame",
       "cats": [
         "food"
@@ -19518,7 +19518,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 60,
+      "harmScore": 74,
       "scope": "single_company",
       "role": "actor",
       "source": "https://www.washingtontechnology.com/2018/02/northrop-captures-95m-dhs-biometrics-id-contract/348425/",
@@ -19552,7 +19552,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 56,
+      "harmScore": 70,
       "scope": "single_company",
       "role": "actor",
       "source": "https://world.openfoodfacts.org/product/0850004207017",
@@ -19586,7 +19586,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 52,
+      "harmScore": 64,
       "scope": "single_company",
       "role": "actor",
       "source": "https://world.openfoodfacts.org/product/0643843714507",
@@ -19618,7 +19618,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 58,
+      "harmScore": 65,
       "scope": "narrow",
       "role": "actor",
       "source": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigation-elevated-lead-levels-applesauce-pouches-november-2023",
@@ -19650,7 +19650,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 52,
+      "harmScore": 64,
       "scope": "single_company",
       "role": "actor",
       "source": "https://www.commondreams.org/news/2021/02/05/congressional-report-reveals-manufacturers-knowingly-sold-toxin-tainted-baby-food",
@@ -19682,7 +19682,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 58,
+      "harmScore": 65,
       "source": "https://mercyforanimals.org/?p=73775",
       "cats": [
         "food"
@@ -19716,7 +19716,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 50,
+      "harmScore": 65,
       "source": "https://mercyforanimals.org/blog/egg-mcmisery-mfa-canada-exposes-canadas-cruel-egg-industry/",
       "cats": [
         "food"
@@ -19748,7 +19748,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 42,
+      "harmScore": 61,
       "source": "https://mercyforanimals.org/blog/breaking-news-animal-cruelty-charges-filed-against-workers-at-digiorno-cheese-supplier/",
       "cats": [
         "food"
@@ -19780,7 +19780,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 40,
+      "harmScore": 58,
       "source": "https://prnewswire.com/news-releases/livestock-auction-workers-convicted-of-animal-cruelty-following-undercover-investigation-by-mercy-for-animals-300011496.html",
       "cats": [
         "food"
@@ -19812,7 +19812,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 36,
+      "harmScore": 53,
       "source": "https://www.jacksonfreepress.com/news/2014/jun/23/animal-rights-group-alleges-mistreatment-miss",
       "cats": [
         "food"
@@ -19844,7 +19844,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 34,
+      "harmScore": 30,
       "source": "https://vegnews.com/2011/1/cruel-fish-slaughter",
       "cats": [
         "food"
@@ -19876,7 +19876,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2024-11)",
-      "harmScore": 55,
+      "harmScore": 68,
       "source": "https://news.bloomberglaw.com/bankruptcy-law/private-equity-backed-snack-maker-hearthside-files-bankruptcy",
       "cats": [
         "food"
@@ -19920,7 +19920,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2024-01)",
-      "harmScore": 48,
+      "harmScore": 60,
       "source": "https://news.bloomberglaw.com/bankruptcy-law/medical-scrubs-supplier-careismatic-brands-files-for-bankruptcy",
       "cats": [
         "retail"
@@ -19954,7 +19954,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2024-02)",
-      "harmScore": 44,
+      "harmScore": 55,
       "source": "https://www.cnbc.com/2024/02/28/top-amazon-aggregator-thrasio-files-for-bankruptcy.html",
       "cats": [
         "retail"
@@ -19988,7 +19988,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2024-04)",
-      "harmScore": 52,
+      "harmScore": 64,
       "source": "https://www.retaildive.com/news/99-cents-only-files-chapter-11-bankruptcy/712533",
       "cats": [
         "retail"
@@ -20022,7 +20022,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2023-06)",
-      "harmScore": 48,
+      "harmScore": 60,
       "source": "https://www.npr.org/2023/06/14/1182073933/instant-pot-maker-seeks-bankruptcy-protection-as-sales-go-cold",
       "cats": [
         "home"
@@ -20056,7 +20056,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 70,
+      "harmScore": 79,
       "source": "https://www.justice.gov/opa/pr/major-fertilizer-producer-mosaic-fertilizer-llc-ensure-proper-handling-storage-and-disposal",
       "cats": [
         "home"
@@ -20090,7 +20090,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 62,
+      "harmScore": 76,
       "source": "https://19january2021snapshot.epa.gov/enforcement/cf-industries-inc-settlement_.html",
       "cats": [
         "home"
@@ -20124,7 +20124,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 64,
+      "harmScore": 78,
       "source": "https://www.justice.gov/opa/pr/settlement-pcs-nitrogen-fertilizer-require-treatment-more-billion-pounds-hazardous-waste-and",
       "cats": [
         "home"
@@ -20158,7 +20158,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2024-06)",
-      "harmScore": 38,
+      "harmScore": 48,
       "source": "https://www.costar.com/article/121991541/restaurant-chain-rubios-files-for-second-bankruptcy-in-four-years",
       "cats": [
         "hospitality"
@@ -20192,7 +20192,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2024-02)",
-      "harmScore": 45,
+      "harmScore": 58,
       "source": "https://www.healthcaredive.com/news/cano-health-chapter-11-bankruptcy-restructuring-agreement/706546/",
       "cats": [
         "health"
@@ -20226,7 +20226,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2024-11)",
-      "harmScore": 46,
+      "harmScore": 58,
       "source": "https://www.foxbusiness.com/lifestyle/american-freight-closing-all-stores-amid-parent-companys-bankruptcy-filing",
       "cats": [
         "home"
@@ -20260,7 +20260,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Chapter 11 (2026-07)",
-      "harmScore": 48,
+      "harmScore": 65,
       "source": "https://pestakeholder.org/news/private-equity-behind-60-of-manufacturing-bankruptcies-in-q3/",
       "cats": [
         "food"
@@ -20290,7 +20290,7 @@
       "summary": "Yardbird Group LLC and 10 affiliates filed Chapter 11 in Delaware on 21 September 2026 with nearly $25 million in funded debt, after expanding on private-equity money from TriSpan Rising Stars (invested 2017); a City National Bank loan matured August 2025 unrestructured, three bids came in below the first-lien debt, and the chain was down to three company-operated restaurants with Los Angeles, Denver and Miami closed (Restaurant Business; Restaurant Dive; Bondoro). Quest: extraction_general.",
       "blurb": "Operator of Yardbird Southern Table & Bar upscale Southern restaurants.",
       "notableBk": "Chapter 11 (2026-09)",
-      "harmScore": 42,
+      "harmScore": 61,
       "scope": "narrow",
       "role": "actor",
       "source": "https://www.restaurantdive.com/news/yardbird-southern-bar-and-table-bankruptcy-sale-process/831026/",
@@ -20324,7 +20324,7 @@
       "summary": "West Marine filed Chapter 11 in Delaware on 17 May 2026, reporting $500 million to $1 billion in assets and liabilities and using the case to renegotiate leases and shed underperforming stores; co-sponsors L Catterton and Oaktree are contributing no new equity and the plan cancels existing equity, following a 2023 debt restructuring (SGB Media; Bondoro). Quest: extraction_general.",
       "blurb": "Specialty retailer of boating supplies and marine equipment with stores across the U.S.",
       "notableBk": "Chapter 11 (2026-05)",
-      "harmScore": 48,
+      "harmScore": 60,
       "scope": "single_company",
       "role": "actor",
       "source": "https://sgbonline.com/west-marine-files-for-bankruptcy-store-closures-expected/",
@@ -20356,7 +20356,7 @@
       "summary": "Neighborhood Restaurant Partners, an Atlanta Applebee's franchisee created as a subsidiary of private investment firm Argonne Capital Group, filed Chapter 11 in the Northern District of Georgia in 2026 with $10 million to $50 million in liabilities, including over $13 million owed to Equity Bank, blaming falling traffic, inflation and rising costs; about 53 restaurants in Alabama, Florida and Georgia were operating and 10 more locations sought lease rejections (Restaurant Dive; NRN). Quest: extraction_general.",
       "blurb": "Franchisee operating Applebee's restaurants in Alabama, Florida and Georgia.",
       "notableBk": "Chapter 11 (2026)",
-      "harmScore": 40,
+      "harmScore": 58,
       "scope": "narrow",
       "role": "actor",
       "source": "https://www.restaurantdive.com/news/applebees-franchisee-neighborhood-restaurant-partners-florida-chapter-11-bankruptcy/815721/",
@@ -20392,7 +20392,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 60,
+      "harmScore": 74,
       "source": "https://www.markey.senate.gov/news/press-releases/markey-warren-call-out-medical-properties-trust-and-macquarie-infrastructure-partners-for-exploiting-steward-hospitals-urge-them-to-help-keep-the-hospitals-open",
       "cats": [
         "health"
@@ -20426,7 +20426,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 50,
+      "harmScore": 65,
       "source": "https://www.markey.senate.gov/news/press-releases/markey-warren-call-out-medical-properties-trust-and-macquarie-infrastructure-partners-for-exploiting-steward-hospitals-urge-them-to-help-keep-the-hospitals-open",
       "cats": [
         "health"
@@ -20458,7 +20458,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 48,
+      "harmScore": 65,
       "source": "https://pestakeholder.org/news/private-equity-behind-60-of-manufacturing-bankruptcies-in-q3/",
       "cats": [
         "home"
@@ -20490,7 +20490,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 52,
+      "harmScore": 65,
       "source": "https://pestakeholder.org/news/private-equity-2026-bankruptcies/",
       "cats": [
         "health"
@@ -20522,7 +20522,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 58,
+      "harmScore": 65,
       "source": "https://ionanalytics.com/insights/debtwire/case-profile-air-methods-kicks-off-chapter-11-with-lender-noteholder-backed-plan-to-cut-debt/",
       "cats": [
         "health"
@@ -20566,7 +20566,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 48,
+      "harmScore": 65,
       "source": "https://www.sfnet.com/home/industry-data-publications/the-secured-lender/tsl-express-daily-articles-news/tsl-express-daily-articles-news/2023/09/21/american-physician-partners-files-for-bankruptcy-protection",
       "cats": [
         "health"
@@ -20600,7 +20600,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Zips Car Wash",
-      "harmScore": 58,
+      "harmScore": 72,
       "scope": "single_company",
       "role": "owner",
       "source": "https://ionanalytics.com/insights/debtwire/zips-car-wash-pursuing-bankruptcy-to-facilitate-hand-off-to-lenders/",
@@ -20632,7 +20632,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Ascend Performance Materials",
-      "harmScore": 62,
+      "harmScore": 76,
       "scope": "single_company",
       "role": "owner",
       "source": "https://news.bloomberglaw.com/bankruptcy-law/sk-capital-pressed-to-produce-ascend-dividend-pay-discussions",
@@ -20664,7 +20664,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Vyaire Medical",
-      "harmScore": 56,
+      "harmScore": 70,
       "scope": "single_company",
       "role": "owner",
       "source": "https://medtechdive.com/news/vyaire-medical-chapter-11-bankruptcy/718604",
@@ -20696,7 +20696,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Harvest Sherwood (2025)",
-      "harmScore": 58,
+      "harmScore": 72,
       "scope": "single_company",
       "role": "owner",
       "source": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
@@ -20725,7 +20725,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Everstream (2025)",
-      "harmScore": 55,
+      "harmScore": 68,
       "scope": "single_company",
       "role": "owner",
       "source": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
@@ -20754,7 +20754,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "Mitchell Gold + Bob Williams (2023)",
-      "harmScore": 55,
+      "harmScore": 68,
       "scope": "single_company",
       "role": "owner",
       "source": "https://www.retaildive.com/news/furniture-maker-mitchell-gold-bob-williams-shuts-down/692251/",
@@ -20783,7 +20783,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 42,
+      "harmScore": 55,
       "scope": "single_company",
       "role": "actor",
       "source": "https://crueltyfree.peta.org/companies-do-test/",
@@ -20812,7 +20812,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 40,
+      "harmScore": 52,
       "scope": "single_company",
       "role": "actor",
       "source": "https://crueltyfree.peta.org/companies-do-test/",
@@ -20841,7 +20841,7 @@
       "brands": [],
       "layoffs": "N/A",
       "notableBk": "N/A",
-      "harmScore": 42,
+      "harmScore": 55,
       "scope": "single_company",
       "role": "actor",
       "source": "https://crueltyfree.peta.org/companies-do-test/",
