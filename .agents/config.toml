@@ -88,6 +88,11 @@ forbidden_paths = [
 wall_clock_sec  = 1800
 
 [medic]
+# Close undecided repair proposals whose unit has since passed or that the
+# owner already ruled on, and let a verdict cover a still-red unit for 72h
+# (lifted if it passes).
+resolve_recovered_repairs  = true
+repair_decision_hold_hours = 72
 poll_interval_sec    = 600
 sync_to_build        = true
 daily_escalation_cap = 3
