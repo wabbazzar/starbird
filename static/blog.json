@@ -3458,6 +3458,25 @@
         "nine_west"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-06-peta_cruelty_list",
+      "date": "2026-12-06",
+      "title": "PETA's \"do test\" list: Nu Skin, Melaleuca, Merck and household names",
+      "strategy": "peta_cruelty_list",
+      "strategyLabel": "PETA companies-that-test list",
+      "value": "animals",
+      "summary": "Six entities PETA lists as animal testers, including direct-sellers and a drugmaker, plus Swiffer, Glade and Fresh Step brands whose parents were already tracked.",
+      "body": "This run worked through PETA's \"Companies That Do Test on Animals\" list. It adds three companies not yet in Starbird: Nu Skin, Melaleuca and Merck. PETA lists each as testing finished products or ingredients on animals, or paying others to, so none can be certified cruelty-free.\n\nThe list also names Swiffer (Procter & Gamble), Glade (S.C. Johnson) and Fresh Step (Clorox). Those parents were already tracked, but these everyday cleaning and cat-litter brands weren't. They are now tagged individually, so a shopper looking at a mop or a litter box sees the flag.\n\nThe only evidence for these entries is PETA's list. PETA doesn't publish a reason per company on that page, so the entries make no claims about specific tests, countries or dates.",
+      "entityIds": [
+        "melaleuca",
+        "merck",
+        "nu_skin",
+        "fresh_step",
+        "glade",
+        "swiffer"
+      ],
+      "source": "https://www.peta.org/living/beauty/companies-test-animals/"
     }
   ]
 }

@@ -20772,6 +20772,93 @@
         }
       ],
       "addedAt": "2026-12-05"
+    },
+    {
+      "id": "nu_skin",
+      "name": "Nu Skin Enterprises",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Nu Skin International. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Direct-selling company of skincare and nutritional supplement products.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 42,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://crueltyfree.peta.org/companies-do-test/",
+      "cats": [],
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Nu Skin International. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "melaleuca",
+      "name": "Melaleuca",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Melaleuca. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Direct-selling company of household, personal-care and wellness products.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 40,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://crueltyfree.peta.org/companies-do-test/",
+      "cats": [],
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Melaleuca. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "merck",
+      "name": "Merck & Co.",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Merck. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Pharmaceutical and vaccine maker.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 42,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://crueltyfree.peta.org/companies-do-test/",
+      "cats": [],
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Merck. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
     }
   ],
   "brands": [
@@ -46452,6 +46539,174 @@
         }
       ],
       "addedAt": "2026-12-05"
+    },
+    {
+      "id": "nu_skin",
+      "avoid": "Nu Skin",
+      "ownership": [
+        {
+          "firmId": "nu_skin",
+          "stake": "majority",
+          "since": "1984"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Nu Skin International. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Direct-selling company of skincare and nutritional supplement products.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Nu Skin International. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "melaleuca",
+      "avoid": "Melaleuca",
+      "ownership": [
+        {
+          "firmId": "melaleuca",
+          "stake": "majority",
+          "since": "1985"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Melaleuca. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Direct-selling company of household, personal-care and wellness products.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Melaleuca. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "merck",
+      "avoid": "Merck",
+      "ownership": [
+        {
+          "firmId": "merck",
+          "stake": "majority",
+          "since": "1891"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Merck. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Pharmaceutical and vaccine maker.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Merck. PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "swiffer",
+      "avoid": "Swiffer",
+      "ownership": [
+        {
+          "firmId": "procter_and_gamble",
+          "stake": "majority",
+          "since": "1999"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Swiffer (Procter & Gamble). PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Brand of floor-cleaning mops, dusters and refills.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Swiffer (Procter & Gamble). PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "glade",
+      "avoid": "Glade",
+      "ownership": [
+        {
+          "firmId": "sc_johnson",
+          "stake": "majority",
+          "since": "1956"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Glade (S.C. Johnson). PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Brand of air fresheners and scented candles.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Glade (S.C. Johnson). PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "fresh_step",
+      "avoid": "Fresh Step",
+      "ownership": [
+        {
+          "firmId": "clorox",
+          "stake": "majority",
+          "since": "1990"
+        }
+      ],
+      "cat": "pets",
+      "alts": [],
+      "why": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Fresh Step (Clorox). PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+      "blurb": "Brand of cat litter.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "PETA's \"Companies That Do Test on Animals\" list (crueltyfree.peta.org) includes Fresh Step (Clorox). PETA's criteria cover companies that test finished products or ingredients on animals, or pay others to, so the company cannot be certified cruelty-free.",
+          "actor": "PETA",
+          "sourceUrl": "https://crueltyfree.peta.org/companies-do-test/"
+        }
+      ],
+      "addedAt": "2026-12-06"
     }
   ]
 }
