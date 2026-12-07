@@ -7543,13 +7543,13 @@
       "name": "Thomas H. Lee Partners",
       "aum": "$50B",
       "aumVal": 50,
-      "summary": "Boston-based PE firm founded 1974. Acquired Party City for $2.69B in 2012, loading it with $1.5B debt. Party City filed for bankruptcy in January 2023, emerged in October 2023, then filed again in December 2024 for liquidation. Debt-service costs of $102M/year prevented investment in stores and e-commerce, leading to collapse.",
+      "summary": "Boston-based PE firm founded 1974. Acquired Party City for $2.69B in 2012, loading it with $1.5B debt. Party City filed for bankruptcy in January 2023, emerged in October 2023, then filed again in December 2024 for liquidation. Debt-service costs of $102M/year prevented investment in stores and e-commerce, leading to collapse. Art Van Furniture, bought by Thomas H. Lee Partners in 2017 for $612.5 million in a deal financed largely by selling the chain's real estate and leasing it back, filed for bankruptcy in March 2020 and closed its stores; a bankruptcy trustee later sued to recover more than $105 million in alleged fraudulent transfers (Bloomberg).",
       "blurb": "Private-equity firm investing in financial services, healthcare, and technology companies.",
       "brands": [
         "Party City"
       ],
       "layoffs": "Party City: ~16,000 workers (2024 liquidation)",
-      "notableBk": "Party City (2023, 2024)",
+      "notableBk": "Party City (2023, 2024), Art Van Furniture (2020)",
       "harmScore": 86,
       "source": "https://www.prnewswire.com/news-releases/thomas-h-lee-partners-acquires-majority-stake-in-party-city-157185885.html",
       "cats": [
@@ -7559,7 +7559,7 @@
         "extraction_general"
       ],
       "aligns": [],
-      "addedAt": "2026-05-08",
+      "addedAt": "2026-12-07",
       "evidence": [
         {
           "tag": "extraction_general",
@@ -7567,6 +7567,14 @@
           "date": "2012",
           "amountUsd": 1500000000,
           "amountKind": "debt"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Art Van Furniture, bought by Thomas H. Lee Partners in 2017 for $612.5 million in a deal financed largely by selling the chain's real estate and leasing it back, filed for bankruptcy in March 2020 and closed its stores; a bankruptcy trustee later sued to recover more than $105 million in alleged fraudulent transfers (Bloomberg).",
+          "date": "2020-03",
+          "amountUsd": 612500000,
+          "amountKind": "deal",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2020-09-29/art-van-workers-demand-t-h-lee-pay-back-lost-benefit-accounts"
         }
       ],
       "scope": "multi_company",
@@ -20859,6 +20867,100 @@
         }
       ],
       "addedAt": "2026-12-06"
+    },
+    {
+      "id": "sun_capital_partners",
+      "name": "Sun Capital Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Sun Capital's 2005 leveraged buyout of Shopko left the retailer with $1 billion in debt; Sun sold its real estate and took dividends including $50 million in 2015, and the 2019 liquidation cost 14,000 jobs. At Marsh Supermarkets, bought in 2006, Sun added $276 million in debt and sold $260 million of real estate before the chain's 2017 bankruptcy, with workers' pensions underfunded (Americans for Financial Reform case study). Sun has said Marsh's pension debts built up before its involvement.",
+      "blurb": "Private-equity firm; buys companies through leveraged buyouts.",
+      "brands": [],
+      "layoffs": "Shopko: 14,000 jobs (2019 liquidation)",
+      "notableBk": "Shopko (2019), Marsh Supermarkets (2017)",
+      "harmScore": 82,
+      "scope": "multi_company",
+      "role": "owner",
+      "source": "https://www.ourfinancialsecurity.org/wp-content/uploads/2020/10/Sun-Capital-Case-Study.pdf",
+      "cats": [
+        "retail"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Sun Capital's 2005 leveraged buyout of Shopko left the retailer with $1 billion in debt; Sun sold its real estate and took dividends including $50 million in 2015, and the 2019 liquidation cost 14,000 jobs. At Marsh Supermarkets, bought in 2006, Sun added $276 million in debt and sold $260 million of real estate before the chain's 2017 bankruptcy, with workers' pensions underfunded (Americans for Financial Reform case study). Sun has said Marsh's pension debts built up before its involvement.",
+          "sourceUrl": "https://www.ourfinancialsecurity.org/wp-content/uploads/2020/10/Sun-Capital-Case-Study.pdf"
+        }
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "midocean_partners",
+      "name": "MidOcean Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "MidOcean Partners was majority shareholder of KidKraft when the toy and playset maker filed a prepackaged Chapter 11 case on May 10, 2024, to sell its business to Backyard Products (Retail Dive). Scored at the low end: the record is one portfolio-company bankruptcy with no dividend or sale-leaseback found.",
+      "blurb": "Private-equity firm investing in consumer and business-services companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "KidKraft (2024)",
+      "harmScore": 60,
+      "scope": "multi_company",
+      "role": "owner",
+      "source": "https://www.retaildive.com/news/kidkraft-files-for-chapter-11-bankruptcy/715899",
+      "cats": [
+        "home"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "MidOcean Partners was majority shareholder of KidKraft when the toy and playset maker filed a prepackaged Chapter 11 case on May 10, 2024, to sell its business to Backyard Products (Retail Dive). Scored at the low end: the record is one portfolio-company bankruptcy with no dividend or sale-leaseback found.",
+          "sourceUrl": "https://www.retaildive.com/news/kidkraft-files-for-chapter-11-bankruptcy/715899",
+          "date": "2024-05-10"
+        }
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "one_rock_capital_partners",
+      "name": "One Rock Capital Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Robertshaw, owned by One Rock Capital Partners, filed for Chapter 11 in February 2024 seeking to cut about $670 million of debt, after a contested 2023 financing that drew a lawsuit from lenders including Invesco (Reuters).",
+      "blurb": "Private-equity firm investing in industrial, chemical and food companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Robertshaw (2024)",
+      "harmScore": 64,
+      "scope": "multi_company",
+      "role": "owner",
+      "source": "https://uk.finance.yahoo.com/news/appliance-component-company-robertshaw-files-224324006.html",
+      "cats": [
+        "home"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Robertshaw, owned by One Rock Capital Partners, filed for Chapter 11 in February 2024 seeking to cut about $670 million of debt, after a contested 2023 financing that drew a lawsuit from lenders including Invesco (Reuters).",
+          "sourceUrl": "https://uk.finance.yahoo.com/news/appliance-component-company-robertshaw-files-224324006.html",
+          "date": "2024-02",
+          "amountUsd": 670000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-07"
     }
   ],
   "brands": [
@@ -46707,6 +46809,154 @@
         }
       ],
       "addedAt": "2026-12-06"
+    },
+    {
+      "id": "shopko",
+      "avoid": "Shopko",
+      "ownership": [
+        {
+          "firmId": "sun_capital_partners",
+          "stake": "post_bankrupt",
+          "since": "2005"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Sun Capital bought Shopko in a 2005 leveraged buyout that saddled it with $1 billion in debt, sold its real estate and leased the stores back, and paid itself dividends including $50 million in 2015. The 2019 bankruptcy liquidation cost 14,000 employees their jobs (Americans for Financial Reform case study).",
+      "blurb": "Midwestern discount department-store chain, liquidated in 2019.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Sun Capital bought Shopko in a 2005 leveraged buyout that saddled it with $1 billion in debt, sold its real estate and leased the stores back, and paid itself dividends including $50 million in 2015. The 2019 bankruptcy liquidation cost 14,000 employees their jobs (Americans for Financial Reform case study).",
+          "sourceUrl": "https://www.ourfinancialsecurity.org/wp-content/uploads/2020/10/Sun-Capital-Case-Study.pdf",
+          "date": "2019",
+          "amountUsd": 1000000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "marsh_supermarkets",
+      "avoid": "Marsh Supermarkets",
+      "ownership": [
+        {
+          "firmId": "sun_capital_partners",
+          "stake": "post_bankrupt",
+          "since": "2006"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Sun Capital bought Marsh in 2006, put $276 million of debt on it and sold $260 million of its real estate, forcing stores to lease back. The chain filed for bankruptcy in 2017 with workers' pension plans underfunded by tens of millions of dollars (Americans for Financial Reform case study).",
+      "blurb": "Indiana grocery chain, liquidated after a 2017 bankruptcy.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Sun Capital bought Marsh in 2006, put $276 million of debt on it and sold $260 million of its real estate, forcing stores to lease back. The chain filed for bankruptcy in 2017 with workers' pension plans underfunded by tens of millions of dollars (Americans for Financial Reform case study).",
+          "sourceUrl": "https://www.ourfinancialsecurity.org/wp-content/uploads/2020/10/Sun-Capital-Case-Study.pdf",
+          "date": "2017",
+          "amountUsd": 276000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "art_van_furniture",
+      "avoid": "Art Van Furniture",
+      "ownership": [
+        {
+          "firmId": "thomas_h_lee_partners",
+          "stake": "post_bankrupt",
+          "since": "2017"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "Art Van Furniture, bought by Thomas H. Lee Partners in 2017 for $612.5 million in a deal financed largely by selling the chain's real estate and leasing it back, filed for bankruptcy in March 2020 and closed its stores; a bankruptcy trustee later sued to recover more than $105 million in alleged fraudulent transfers (Bloomberg).",
+      "blurb": "Michigan-based furniture and mattress retailer, closed in 2020.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Art Van Furniture, bought by Thomas H. Lee Partners in 2017 for $612.5 million in a deal financed largely by selling the chain's real estate and leasing it back, filed for bankruptcy in March 2020 and closed its stores; a bankruptcy trustee later sued to recover more than $105 million in alleged fraudulent transfers (Bloomberg).",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2020-09-29/art-van-workers-demand-t-h-lee-pay-back-lost-benefit-accounts",
+          "date": "2020-03",
+          "amountUsd": 612500000,
+          "amountKind": "deal"
+        }
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "kidkraft",
+      "avoid": "KidKraft",
+      "ownership": [
+        {
+          "firmId": "midocean_partners",
+          "stake": "post_bankrupt",
+          "since": "2015"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "MidOcean Partners was majority shareholder of KidKraft when the toy and playset maker filed a prepackaged Chapter 11 case on May 10, 2024, to sell its business to Backyard Products (Retail Dive).",
+      "blurb": "Maker of wooden toys, play kitchens and backyard playsets.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "MidOcean Partners was majority shareholder of KidKraft when the toy and playset maker filed a prepackaged Chapter 11 case on May 10, 2024, to sell its business to Backyard Products (Retail Dive).",
+          "sourceUrl": "https://www.retaildive.com/news/kidkraft-files-for-chapter-11-bankruptcy/715899",
+          "date": "2024-05-10"
+        }
+      ],
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "robertshaw",
+      "avoid": "Robertshaw",
+      "ownership": [
+        {
+          "firmId": "one_rock_capital_partners",
+          "stake": "post_bankrupt",
+          "since": "2018"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "Robertshaw, owned by One Rock Capital Partners, filed for Chapter 11 in February 2024 seeking to cut about $670 million of debt, after a contested 2023 financing that drew a lawsuit from lenders including Invesco (Reuters).",
+      "blurb": "Maker of controls and components for household appliances.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Robertshaw, owned by One Rock Capital Partners, filed for Chapter 11 in February 2024 seeking to cut about $670 million of debt, after a contested 2023 financing that drew a lawsuit from lenders including Invesco (Reuters).",
+          "sourceUrl": "https://uk.finance.yahoo.com/news/appliance-component-company-robertshaw-files-224324006.html",
+          "date": "2024-02",
+          "amountUsd": 670000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-07"
     }
   ]
 }

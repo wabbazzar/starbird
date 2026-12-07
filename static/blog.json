@@ -3477,6 +3477,27 @@
         "swiffer"
       ],
       "source": "https://www.peta.org/living/beauty/companies-test-animals/"
+    },
+    {
+      "id": "2026-12-07-pesp_bankruptcy_tracker",
+      "date": "2026-12-07",
+      "title": "Bankrupt retailers and makers, and the buyout firms behind them",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Five companies that went through bankruptcy under private-equity ownership: Shopko, Marsh Supermarkets, Art Van Furniture, KidKraft and Robertshaw.",
+      "body": "Sun Capital Partners appears twice. Its 2005 buyout left Shopko with $1 billion in debt, then sold the chain's real estate and took dividends; liquidation in 2019 cost 14,000 jobs. At Marsh Supermarkets it added $276 million in debt and sold $260 million of property before a 2017 bankruptcy left workers' pensions underfunded. Sun has said Marsh's pension debts predated its involvement.\n\nReal estate also figured at Art Van Furniture. Thomas H. Lee Partners bought it in 2017 in a deal largely financed by sale-leasebacks. It filed in March 2020, and a trustee later sued over more than $105 million in alleged fraudulent transfers.\n\nTwo 2024 filings round out the run. KidKraft, majority-owned by MidOcean Partners, filed to sell its business. Robertshaw, owned by One Rock Capital Partners, sought to cut about $670 million in debt after a contested financing.",
+      "entityIds": [
+        "midocean_partners",
+        "one_rock_capital_partners",
+        "sun_capital_partners",
+        "art_van_furniture",
+        "kidkraft",
+        "marsh_supermarkets",
+        "robertshaw",
+        "shopko"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
