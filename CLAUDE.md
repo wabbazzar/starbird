@@ -113,8 +113,11 @@ Per-cohort median `harmScore` was 60 (Apr) → 79 (Jul), i.e. rank order encoded
 *research date*. After the scope pass it is 62–70 across all cohorts;
 `dq-check.mjs` now fails above a 10-point spread. The fix at source is the
 Scoring section in `scripts/starbird-runner-prompt.md` — pick scope *before*
-picking a number. As of 2026-12-05 that check fails: spread is 21 (monthly
-medians 70 for several earlier cohorts, 49 for 2026-11).
+picking a number. The drift also ran the other way: firms added after the
+2026-10-15 prompt change scored low (spread 21). `2798fcc` rescaled them with
+`scripts/rescale-post-gate-scores.mjs` (audit:
+`docs/harm-score-rescale-2026-12.md`) and added low-side anchors to the runner
+prompt. As of 2026-12-07 the check passes: spread is 8.
 
 ## Key rule: tags need evidence
 
