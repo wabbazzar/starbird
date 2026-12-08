@@ -9563,12 +9563,12 @@
       "aum": "$90B",
       "aumVal": 90,
       "blurb": "Private-equity firm investing in technology, industrials, and consumer sectors via leveraged buyouts.",
-      "summary": "Beverly Hills PE firm with ~$90 billion AUM that finances acquisitions with heavy leverage. Acquired WellPet (now Wellness Pet Company) in November 2020, financing the deal with $985 million in term loans ($750M first-lien, $235M second-lien) on a ~$1.7 billion enterprise value. By 2025 the pet food company's capital structure collapsed: S&P downgraded its credit citing 'very high leverage, deeply distressed debt trading levels, and negative free operating cash flow,' and the company completed a distressed debt exchange in June 2025 in which first-lien lenders took only 80 cents on the dollar. Bloomberg reported in July 2024 that Clearlake's distressed debt pile across its portfolio exceeded $10 billion — the consequence of routine LBO debt-loading.",
+      "summary": "Beverly Hills PE firm with ~$90 billion AUM that finances acquisitions with heavy leverage. Acquired WellPet (now Wellness Pet Company) in November 2020, financing the deal with $985 million in term loans ($750M first-lien, $235M second-lien) on a ~$1.7 billion enterprise value. By 2025 the pet food company's capital structure collapsed: S&P downgraded its credit citing 'very high leverage, deeply distressed debt trading levels, and negative free operating cash flow,' and the company completed a distressed debt exchange in June 2025 in which first-lien lenders took only 80 cents on the dollar. Bloomberg reported in July 2024 that Clearlake's distressed debt pile across its portfolio exceeded $10 billion — the consequence of routine LBO debt-loading. Wheel Pros (Hoonigan), a Clearlake Capital-backed maker of aftermarket vehicle wheels, filed for Chapter 11 in September 2024 with a plan to eliminate about $1.2 billion of debt and hand control to lenders (Bloomberg).",
       "brands": [
         "Wellness Pet Company"
       ],
       "layoffs": "N/A",
-      "notableBk": "Wellness Pet (distressed debt exchange, June 2025)",
+      "notableBk": "Wellness Pet (distressed debt exchange, June 2025), Wheel Pros (2024)",
       "harmScore": 72,
       "source": "https://www.bloomberg.com/news/articles/2025-06-04/clearlake-backed-pet-firm-wins-time-money-as-lenders-take-cuts",
       "cats": [
@@ -9580,7 +9580,7 @@
         "extraction_general"
       ],
       "aligns": [],
-      "addedAt": "2026-06-14",
+      "addedAt": "2026-12-08",
       "evidence": [
         {
           "tag": "extraction_debt_loading",
@@ -9596,6 +9596,14 @@
           "text": "Beverly Hills PE firm with ~$90 billion AUM that finances acquisitions with heavy leverage. Bloomberg reported in July 2024 that Clearlake's distressed debt pile across its portfolio exceeded $10 billion — the consequence of routine LBO debt-loading.",
           "date": "2024-07",
           "sourceUrl": "https://www.bloomberg.com/news/articles/2025-06-04/clearlake-backed-pet-firm-wins-time-money-as-lenders-take-cuts"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Wheel Pros (Hoonigan), a Clearlake Capital-backed maker of aftermarket vehicle wheels, filed for Chapter 11 in September 2024 with a plan to eliminate about $1.2 billion of debt and hand control to lenders (Bloomberg).",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2024-09-09/clearlake-backed-wheel-maker-files-for-bankruptcy-protection-m0ubl8pl",
+          "date": "2024-09",
+          "amountUsd": 1200000000,
+          "amountKind": "debt"
         }
       ],
       "scope": "multi_company",
@@ -20961,6 +20969,76 @@
         }
       ],
       "addedAt": "2026-12-07"
+    },
+    {
+      "id": "argonne_capital_group",
+      "name": "Argonne Capital Group",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "On the Border, owned by Argonne Capital Group from 2014, filed for Chapter 11 in March 2025; Nation's Restaurant News reports it had closed 77 locations leading up to the filing. Pappas Restaurants acquired the chain in May 2025. Scored at the low end: the record is one portfolio-company bankruptcy with no dividend or sale-leaseback found.",
+      "blurb": "Private investment firm that owns and operates restaurant and franchise businesses.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "On the Border (2025)",
+      "harmScore": 60,
+      "scope": "multi_company",
+      "role": "owner",
+      "source": "https://www.nrn.com/casual-dining/on-the-border-files-for-chapter-7-bankruptcy-after-mass-closures",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "On the Border, owned by Argonne Capital Group from 2014, filed for Chapter 11 in March 2025; Nation's Restaurant News reports it had closed 77 locations leading up to the filing. Pappas Restaurants acquired the chain in May 2025. Scored at the low end: the record is one portfolio-company bankruptcy with no dividend or sale-leaseback found.",
+          "sourceUrl": "https://www.nrn.com/casual-dining/on-the-border-files-for-chapter-7-bankruptcy-after-mass-closures",
+          "date": "2025-03"
+        }
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "searchlight_capital",
+      "name": "Searchlight Capital Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Searchlight Capital Partners took Mitel private in November 2018 in a debt-financed buyout (closing release). Mitel filed a prepackaged Chapter 11 case in March 2025 and emerged with $1.15 billion less debt, owned by its former lenders; the plan also settled lender litigation over a March 2022 uptier debt transaction (Paul, Weiss).",
+      "blurb": "Private investment firm focused on communications, media and technology companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Mitel (2025)",
+      "harmScore": 64,
+      "scope": "multi_company",
+      "role": "owner",
+      "source": "https://www.paulweiss.com/insights/client-news/mitel-emerges-from-chapter-11-with-less-debt",
+      "cats": [
+        "tech"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Searchlight Capital Partners took Mitel private in November 2018 in a debt-financed buyout (closing release). Mitel filed a prepackaged Chapter 11 case in March 2025 and emerged with $1.15 billion less debt, owned by its former lenders; the plan also settled lender litigation over a March 2022 uptier debt transaction (Paul, Weiss).",
+          "sourceUrl": "https://www.paulweiss.com/insights/client-news/mitel-emerges-from-chapter-11-with-less-debt",
+          "date": "2025-03",
+          "amountUsd": 1150000000,
+          "amountKind": "debt"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Searchlight Capital Partners took Mitel private in November 2018 in a debt-financed buyout (closing release).",
+          "date": "2018-11-30",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2018/11/30/1660127/0/en/Mitel-Closes-the-Previously-Announced-Transaction-with-Searchlight-Capital-Partners.html"
+        }
+      ],
+      "addedAt": "2026-12-08"
     }
   ],
   "brands": [
@@ -46957,6 +47035,94 @@
         }
       ],
       "addedAt": "2026-12-07"
+    },
+    {
+      "id": "on_the_border",
+      "avoid": "On the Border",
+      "ownership": [
+        {
+          "firmId": "argonne_capital_group",
+          "stake": "post_bankrupt",
+          "since": "2014"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "On the Border, owned by Argonne Capital Group from 2014, filed for Chapter 11 in March 2025; Nation's Restaurant News reports it had closed 77 locations leading up to the filing. Pappas Restaurants acquired the chain in May 2025.",
+      "blurb": "Tex-Mex casual-dining restaurant chain.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "On the Border, owned by Argonne Capital Group from 2014, filed for Chapter 11 in March 2025; Nation's Restaurant News reports it had closed 77 locations leading up to the filing. Pappas Restaurants acquired the chain in May 2025.",
+          "sourceUrl": "https://www.nrn.com/casual-dining/on-the-border-files-for-chapter-7-bankruptcy-after-mass-closures",
+          "date": "2025-03"
+        }
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "mitel",
+      "avoid": "Mitel",
+      "ownership": [
+        {
+          "firmId": "searchlight_capital",
+          "stake": "post_bankrupt",
+          "since": "2018"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Searchlight Capital Partners took Mitel private in November 2018 in a debt-financed buyout (closing release). Mitel filed a prepackaged Chapter 11 case in March 2025 and emerged with $1.15 billion less debt, owned by its former lenders; the plan also settled lender litigation over a March 2022 uptier debt transaction (Paul, Weiss).",
+      "blurb": "Business phone and unified-communications systems.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Searchlight Capital Partners took Mitel private in November 2018 in a debt-financed buyout (closing release). Mitel filed a prepackaged Chapter 11 case in March 2025 and emerged with $1.15 billion less debt, owned by its former lenders; the plan also settled lender litigation over a March 2022 uptier debt transaction (Paul, Weiss).",
+          "sourceUrl": "https://www.paulweiss.com/insights/client-news/mitel-emerges-from-chapter-11-with-less-debt",
+          "date": "2025-03",
+          "amountUsd": 1150000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "wheel_pros",
+      "avoid": "Wheel Pros (Hoonigan)",
+      "ownership": [
+        {
+          "firmId": "clearlake_capital",
+          "stake": "post_bankrupt",
+          "since": "2018"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Wheel Pros (Hoonigan), a Clearlake Capital-backed maker of aftermarket vehicle wheels, filed for Chapter 11 in September 2024 with a plan to eliminate about $1.2 billion of debt and hand control to lenders (Bloomberg).",
+      "blurb": "Designer and distributor of aftermarket vehicle wheels and accessories.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Wheel Pros (Hoonigan), a Clearlake Capital-backed maker of aftermarket vehicle wheels, filed for Chapter 11 in September 2024 with a plan to eliminate about $1.2 billion of debt and hand control to lenders (Bloomberg).",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2024-09-09/clearlake-backed-wheel-maker-files-for-bankruptcy-protection-m0ubl8pl",
+          "date": "2024-09",
+          "amountUsd": 1200000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-08"
     }
   ]
 }

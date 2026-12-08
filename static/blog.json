@@ -3498,6 +3498,24 @@
         "shopko"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-08-pesp_bankruptcy_tracker",
+      "date": "2026-12-08",
+      "title": "Three bankruptcies behind private owners: tacos, phones, wheels",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "A Tex-Mex chain, a business-phone maker and an aftermarket wheel brand all went through Chapter 11 under private investment owners. Each case shows who held the company when it broke.",
+      "body": "This run followed private-equity bankruptcy trails into three unrelated corners of the economy.\n\nOn the Border, owned by Argonne Capital Group from 2014, filed for Chapter 11 in March 2025. Nation's Restaurant News reports 77 locations had closed leading up to the filing. Pappas Restaurants bought the chain that May.\n\nMitel was taken private by Searchlight Capital Partners in a debt-financed 2018 buyout. It filed a prepackaged case in March 2025, emerged with $1.15 billion less debt and passed to its former lenders. The plan also settled litigation over a 2022 uptier transaction.\n\nWheel Pros, known as Hoonigan and backed by Clearlake Capital, filed in September 2024 with a plan to shed about $1.2 billion of debt and hand control to lenders.",
+      "entityIds": [
+        "argonne_capital_group",
+        "searchlight_capital",
+        "mitel",
+        "on_the_border",
+        "wheel_pros"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
