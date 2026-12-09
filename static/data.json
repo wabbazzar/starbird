@@ -6829,13 +6829,13 @@
       "name": "Platinum Equity",
       "aum": "$48B",
       "aumVal": 48,
-      "summary": "Beverly Hills PE firm founded 1995 by Tom Gores with $48B AUM and 60 portfolio companies employing 200,000 people. Drove LifeScan (glucose monitors) to July 2025 bankruptcy after loading it with $1.9B debt from its 2018 $2.1B LBO, eliminating 75% of $1.7B debt through Chapter 11. Also drove aerospace supplier Incora to bankruptcy June 2023 with $3.14B debt, and Elevate Textiles to debt-for-equity restructuring May 2023, reducing Platinum's stake to 2%.",
+      "summary": "Beverly Hills PE firm founded 1995 by Tom Gores with $48B AUM and 60 portfolio companies employing 200,000 people. Drove LifeScan (glucose monitors) to July 2025 bankruptcy after loading it with $1.9B debt from its 2018 $2.1B LBO, eliminating 75% of $1.7B debt through Chapter 11. Also drove aerospace supplier Incora to bankruptcy June 2023 with $3.14B debt, and Elevate Textiles to debt-for-equity restructuring May 2023, reducing Platinum's stake to 2%. Platinum Equity-backed Aventiv Technologies, the prison-phone company behind Securus, agreed in 2025 to a debt-for-equity exchange that removed most of its debt and handed control to lenders, with lenders providing $360 million of financing (Bloomberg Law). Ratings agencies downgraded it to CCC-/Caa3 over its inability to refinance more than $1 billion of term loans, which it extended in March 2024 (Bloomberg).",
       "blurb": "Private-equity firm acquiring and operating businesses across technology, healthcare, manufacturing, and distribution.",
       "brands": [
         "LifeScan"
       ],
       "layoffs": "Thousands across LifeScan, Incora restructurings",
-      "notableBk": "LifeScan (2025), Incora (2023)",
+      "notableBk": "LifeScan (2025), Incora (2023), Aventiv (2025)",
       "harmScore": 72,
       "source": "https://www.bloomberg.com/news/articles/2025-07-15/platinum-backed-lifescan-files-bankruptcy-to-hand-over-control",
       "cats": [
@@ -6847,7 +6847,7 @@
         "extraction_debt_loading"
       ],
       "aligns": [],
-      "addedAt": "2026-04-27",
+      "addedAt": "2026-12-09",
       "evidence": [
         {
           "tag": "extraction_general",
@@ -6862,6 +6862,14 @@
           "amountUsd": 1900000000,
           "amountKind": "debt",
           "sourceUrl": "https://www.bloomberg.com/news/articles/2025-07-15/platinum-backed-lifescan-files-bankruptcy-to-hand-over-control"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Platinum Equity-backed Aventiv Technologies, the prison-phone company behind Securus, agreed in 2025 to a debt-for-equity exchange that removed most of its debt and handed control to lenders, with lenders providing $360 million of financing (Bloomberg Law). Ratings agencies downgraded it to CCC-/Caa3 over its inability to refinance more than $1 billion of term loans, which it extended in March 2024 (Bloomberg).",
+          "sourceUrl": "https://news.bloomberglaw.com/bankruptcy-law/platinum-backed-aventiv-agrees-to-hand-control-to-creditors",
+          "date": "2025",
+          "amountUsd": 360000000,
+          "amountKind": "debt"
         }
       ],
       "scope": "multi_company",
@@ -21039,6 +21047,39 @@
         }
       ],
       "addedAt": "2026-12-08"
+    },
+    {
+      "id": "pai_partners",
+      "name": "PAI Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "PAI Partners took a 61% stake in PepsiCo's juice brands, including Tropicana and Naked, in a $3.3 billion deal (Bloomberg Law). In April 2025 Tropicana Brands Group completed a private debt exchange with most of its lenders and took $400 million of new-money financing, with participating lenders providing over $360 million of discount; Bloomberg reported the lenders that funded the new money moved ahead of other creditors in repayment priority. Scored near the floor of its band: the evidence is a single portfolio company distressed exchange, not a bankruptcy filing.",
+      "blurb": "French private-equity firm; buys companies via leveraged buyouts.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 62,
+      "scope": "multi_company",
+      "role": "owner",
+      "source": "https://news.bloomberglaw.com/bankruptcy-law/tropicanas-debt-deal-divides-creditors-into-winners-and-losers",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "PAI Partners took a 61% stake in PepsiCo's juice brands, including Tropicana and Naked, in a $3.3 billion deal (Bloomberg Law). In April 2025 Tropicana Brands Group completed a private debt exchange with most of its lenders and took $400 million of new-money financing, with participating lenders providing over $360 million of discount; Bloomberg reported the lenders that funded the new money moved ahead of other creditors in repayment priority.",
+          "sourceUrl": "https://news.bloomberglaw.com/bankruptcy-law/tropicanas-debt-deal-divides-creditors-into-winners-and-losers",
+          "date": "2025-04",
+          "amountUsd": 400000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-09"
     }
   ],
   "brands": [
@@ -47123,6 +47164,126 @@
         }
       ],
       "addedAt": "2026-12-08"
+    },
+    {
+      "id": "tropicana",
+      "avoid": "Tropicana",
+      "ownership": [
+        {
+          "firmId": "pai_partners",
+          "stake": "majority",
+          "since": "2021"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "PAI Partners took a 61% stake in PepsiCo's juice brands, including Tropicana and Naked, in a $3.3 billion deal (Bloomberg Law). In April 2025 Tropicana Brands Group completed a private debt exchange with most of its lenders and took $400 million of new-money financing, with participating lenders providing over $360 million of discount; Bloomberg reported the lenders that funded the new money moved ahead of other creditors in repayment priority.",
+      "blurb": "Orange juice and fruit-juice drinks, including Naked Juice.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "PAI Partners took a 61% stake in PepsiCo's juice brands, including Tropicana and Naked, in a $3.3 billion deal (Bloomberg Law). In April 2025 Tropicana Brands Group completed a private debt exchange with most of its lenders and took $400 million of new-money financing, with participating lenders providing over $360 million of discount; Bloomberg reported the lenders that funded the new money moved ahead of other creditors in repayment priority.",
+          "sourceUrl": "https://news.bloomberglaw.com/bankruptcy-law/tropicanas-debt-deal-divides-creditors-into-winners-and-losers",
+          "date": "2025-04",
+          "amountUsd": 400000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "aventiv_securus",
+      "avoid": "Aventiv (Securus Technologies)",
+      "ownership": [
+        {
+          "firmId": "platinum_equity",
+          "stake": "majority",
+          "since": "2017"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Platinum Equity-backed Aventiv Technologies, the prison-phone company behind Securus, agreed in 2025 to a debt-for-equity exchange that removed most of its debt and handed control to lenders, with lenders providing $360 million of financing (Bloomberg Law). Ratings agencies downgraded it to CCC-/Caa3 over its inability to refinance more than $1 billion of term loans, which it extended in March 2024 (Bloomberg).",
+      "blurb": "Phone, video and messaging services sold to jails and prisons.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Platinum Equity-backed Aventiv Technologies, the prison-phone company behind Securus, agreed in 2025 to a debt-for-equity exchange that removed most of its debt and handed control to lenders, with lenders providing $360 million of financing (Bloomberg Law). Ratings agencies downgraded it to CCC-/Caa3 over its inability to refinance more than $1 billion of term loans, which it extended in March 2024 (Bloomberg).",
+          "sourceUrl": "https://news.bloomberglaw.com/bankruptcy-law/platinum-backed-aventiv-agrees-to-hand-control-to-creditors",
+          "date": "2025",
+          "amountUsd": 360000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "vitamin_shoppe",
+      "avoid": "The Vitamin Shoppe",
+      "ownership": [
+        {
+          "firmId": "franchise_group",
+          "stake": "post_bankrupt",
+          "since": "2019"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "Franchise Group, parent of The Vitamin Shoppe and Pet Supplies Plus, went private in a $2.6 billion deal and filed Chapter 11 in November 2024 telling the court it held about $2 billion of debt, including about $1.1 billion under a first-lien term loan (Retail Dive).",
+      "blurb": "Specialty retailer of vitamins and nutritional supplements.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Franchise Group, parent of The Vitamin Shoppe and Pet Supplies Plus, went private in a $2.6 billion deal and filed Chapter 11 in November 2024 telling the court it held about $2 billion of debt, including about $1.1 billion under a first-lien term loan (Retail Dive).",
+          "sourceUrl": "https://www.retaildive.com/news/vitamin-shoppe-owner-files-bankruptcy-franchise-group/731857/",
+          "date": "2024-11",
+          "amountUsd": 2000000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "pet_supplies_plus",
+      "avoid": "Pet Supplies Plus",
+      "ownership": [
+        {
+          "firmId": "franchise_group",
+          "stake": "post_bankrupt",
+          "since": "2021"
+        }
+      ],
+      "cat": "pets",
+      "alts": [],
+      "why": "Franchise Group, parent of The Vitamin Shoppe and Pet Supplies Plus, went private in a $2.6 billion deal and filed Chapter 11 in November 2024 telling the court it held about $2 billion of debt, including about $1.1 billion under a first-lien term loan (Retail Dive).",
+      "blurb": "Pet food and supplies retail chain, largely franchised.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Franchise Group, parent of The Vitamin Shoppe and Pet Supplies Plus, went private in a $2.6 billion deal and filed Chapter 11 in November 2024 telling the court it held about $2 billion of debt, including about $1.1 billion under a first-lien term loan (Retail Dive).",
+          "sourceUrl": "https://www.retaildive.com/news/vitamin-shoppe-owner-files-bankruptcy-franchise-group/731857/",
+          "date": "2024-11",
+          "amountUsd": 2000000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-09"
     }
   ]
 }

@@ -3516,6 +3516,24 @@
         "wheel_pros"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-09-pesp_bankruptcy_tracker",
+      "date": "2026-12-09",
+      "title": "Juice, prison phones and vitamins: debt that outlived the buyout",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Three private-equity-era stories where leveraged balance sheets ended in lender takeovers or distressed exchanges. Useful context before spending at Tropicana, Securus, The Vitamin Shoppe or Pet Supplies Plus.",
+      "body": "PAI Partners took a 61% stake in PepsiCo's juice brands, Tropicana and Naked among them, in a $3.3 billion deal. In April 2025 Tropicana Brands Group completed a private debt exchange and took $400 million of new-money financing. Bloomberg reported that the lenders who funded it moved ahead of other creditors in repayment priority.\n\nPlatinum Equity's Aventiv, the prison-phone company behind Securus, agreed to a debt-for-equity exchange that removed most of its debt and handed control to lenders, who also provided $360 million of financing. Ratings agencies had already cut it to CCC-/Caa3 over its inability to refinance more than $1 billion of term loans.\n\nFranchise Group, parent of The Vitamin Shoppe and Pet Supplies Plus, went private in a $2.6 billion deal and filed Chapter 11 in November 2024 with about $2 billion of debt. The common thread is leveraged ownership: the debt sat on the operating companies, and creditors, not the buyers, ended up deciding what survived.",
+      "entityIds": [
+        "pai_partners",
+        "aventiv_securus",
+        "pet_supplies_plus",
+        "tropicana",
+        "vitamin_shoppe"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
