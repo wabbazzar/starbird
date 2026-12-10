@@ -3534,6 +3534,27 @@
         "vitamin_shoppe"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-10-pesp_bankruptcy_tracker",
+      "date": "2026-12-10",
+      "title": "Five retail chains, private-equity buyouts and bankruptcy",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Payless, Gymboree, Sports Authority, Haggen and Fairway all went bankrupt after private-equity deals. Here is who owned them and what the record shows.",
+      "body": "Payless ShoeSource is the starkest case. Golden Gate Capital and Blum Capital bought it in 2012 and took more than $350 million in debt-funded dividends. Payless filed for bankruptcy in 2017 and again in 2019, when it moved to close all 2,100 U.S. stores.\n\nDebt runs through two more. Bain Capital's 2010 buyout left Gymboree with about $1 billion in debt before its 2017 filing. Sports Authority, taken private by Leonard Green in 2006, filed in 2016 and liquidated its 463 stores.\n\nTwo grocers round out the list. Sterling Investment Partners' expansion left Fairway Market with about $300 million in debt and a 2016 filing. Comvest-owned Haggen filed months after taking on 146 former Albertsons stores. Creditors sued Comvest over real estate; the court ruled for Comvest, and an appeal later settled.",
+      "entityIds": [
+        "blum_capital",
+        "comvest_partners",
+        "sterling_investment_partners",
+        "fairway_market",
+        "gymboree",
+        "haggen",
+        "payless",
+        "sports_authority"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

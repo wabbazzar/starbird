@@ -21080,6 +21080,105 @@
         }
       ],
       "addedAt": "2026-12-09"
+    },
+    {
+      "id": "blum_capital",
+      "name": "Blum Capital Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Co-owner of Payless ShoeSource after a 2012 buyout. Blum Capital and Golden Gate Capital, which together owned 98.5% of Payless, took more than $350 million in debt-funded dividends before the chain filed Chapter 11 in April 2017 (CFO.com).",
+      "blurb": "Investment firm that co-owned footwear retailer Payless ShoeSource after a 2012 buyout.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Payless ShoeSource (2017)",
+      "harmScore": 68,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://www.cfo.com/news/payless-probing-dividend-payments-to-pe-firms/660303/",
+      "cats": [
+        "retail"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Co-owner of Payless ShoeSource after a 2012 buyout. Blum Capital and Golden Gate Capital, which together owned 98.5% of Payless, took more than $350 million in debt-funded dividends before the chain filed Chapter 11 in April 2017 (CFO.com).",
+          "sourceUrl": "https://www.cfo.com/news/payless-probing-dividend-payments-to-pe-firms/660303/",
+          "date": "2017",
+          "amountUsd": 350000000,
+          "amountKind": "deal"
+        }
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "comvest_partners",
+      "name": "Comvest Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Majority owner of Haggen from 2011. Under Comvest, the regional grocer bought 146 divested Albertsons stores and filed Chapter 11 on September 8, 2015. Creditors, owed about $100 million, sued Comvest in 2016 alleging it kept real estate value from them; the bankruptcy court ruled for the defendants on all counts in January 2018, and an appeal was later settled (SEC filing; AndNowUKnow).",
+      "blurb": "Private investment firm that provides equity and debt capital to middle-market companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Haggen (2015)",
+      "harmScore": 60,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000095521/000009552118000135/q2-f19form10xq.htm",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Majority owner of Haggen from 2011. Under Comvest, the regional grocer bought 146 divested Albertsons stores and filed Chapter 11 on September 8, 2015. Creditors, owed about $100 million, sued Comvest in 2016 alleging it kept real estate value from them; the bankruptcy court ruled for the defendants on all counts in January 2018, and an appeal was later settled (SEC filing; AndNowUKnow).",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000095521/000009552118000135/q2-f19form10xq.htm",
+          "date": "2015-09-08",
+          "amountUsd": 100000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "sterling_investment_partners",
+      "name": "Sterling Investment Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Private-equity owner of Fairway Market from January 2007. Sterling pushed the New York grocer to expand well beyond its Manhattan base, leaving it with about $300 million in debt (Bisnow). Fairway filed Chapter 11 in 2016, wiping out Sterling’s stake, and again in 2020.",
+      "blurb": "Private-equity firm investing in middle-market companies, formerly owner of Fairway Market.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Fairway Market (2016)",
+      "harmScore": 60,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://www.bisnow.com/news/new-york/retail/fairway-102745",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Private-equity owner of Fairway Market from January 2007. Sterling pushed the New York grocer to expand well beyond its Manhattan base, leaving it with about $300 million in debt (Bisnow). Fairway filed Chapter 11 in 2016, wiping out Sterling’s stake, and again in 2020.",
+          "sourceUrl": "https://www.bisnow.com/news/new-york/retail/fairway-102745",
+          "date": "2016",
+          "amountUsd": 300000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-10"
     }
   ],
   "brands": [
@@ -47284,6 +47383,159 @@
         }
       ],
       "addedAt": "2026-12-09"
+    },
+    {
+      "id": "payless",
+      "avoid": "Payless ShoeSource",
+      "ownership": [
+        {
+          "firmId": "golden_gate_capital",
+          "stake": "post_bankrupt",
+          "since": "2012"
+        },
+        {
+          "firmId": "blum_capital",
+          "stake": "post_bankrupt",
+          "since": "2012"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Golden Gate Capital and Blum Capital bought Payless in 2012 and took more than $350 million in debt-funded dividends (CFO.com). The chain filed Chapter 11 in April 2017, then again in February 2019, when it moved to close all 2,100 U.S. stores (Wikipedia).",
+      "blurb": "Discount footwear retailer selling family shoes and accessories.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Golden Gate Capital and Blum Capital bought Payless in 2012 and took more than $350 million in debt-funded dividends (CFO.com). The chain filed Chapter 11 in April 2017, then again in February 2019, when it moved to close all 2,100 U.S. stores (Wikipedia).",
+          "sourceUrl": "https://www.cfo.com/news/payless-probing-dividend-payments-to-pe-firms/660303/",
+          "date": "2017",
+          "amountUsd": 350000000,
+          "amountKind": "deal"
+        }
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "haggen",
+      "avoid": "Haggen",
+      "ownership": [
+        {
+          "firmId": "comvest_partners",
+          "stake": "former",
+          "since": "2011"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Private-equity firm Comvest held a controlling interest when Haggen expanded from a small regional chain by buying 146 divested Albertsons stores, then filed Chapter 11 on September 8, 2015, closing stores and leaving the Southwest (Wikipedia). Creditors alleged Comvest shielded real estate; the court ruled for Comvest in January 2018 and an appeal was later settled (SEC filing).",
+      "blurb": "Pacific Northwest supermarket chain, now owned by Albertsons.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Private-equity firm Comvest held a controlling interest when Haggen expanded from a small regional chain by buying 146 divested Albertsons stores, then filed Chapter 11 on September 8, 2015, closing stores and leaving the Southwest (Wikipedia). Creditors alleged Comvest shielded real estate; the court ruled for Comvest in January 2018 and an appeal was later settled (SEC filing).",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Haggen_(supermarket)",
+          "date": "2015-09-08"
+        }
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "fairway_market",
+      "avoid": "Fairway Market",
+      "ownership": [
+        {
+          "firmId": "sterling_investment_partners",
+          "stake": "former",
+          "since": "2007"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Sterling Investment Partners took a controlling stake in 2007 and drove a debt-heavy expansion that left Fairway with about $300 million in debt (Bisnow). The grocer filed Chapter 11 in 2016 and again in 2020, after which most stores were closed or sold (Wikipedia).",
+      "blurb": "New York-area grocery store known for produce and specialty foods.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Sterling Investment Partners took a controlling stake in 2007 and drove a debt-heavy expansion that left Fairway with about $300 million in debt (Bisnow). The grocer filed Chapter 11 in 2016 and again in 2020, after which most stores were closed or sold (Wikipedia).",
+          "sourceUrl": "https://www.bisnow.com/news/new-york/retail/fairway-102745",
+          "date": "2016",
+          "amountUsd": 300000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "gymboree",
+      "avoid": "Gymboree",
+      "ownership": [
+        {
+          "firmId": "bain_capital",
+          "stake": "post_bankrupt",
+          "since": "2010"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Bain Capital bought Gymboree in 2010 in a leveraged buyout that saddled it with about $1 billion in debt (Fortune). The chain filed Chapter 11 in June 2017 and again in January 2019, when the Gymboree and Crazy 8 store formats were eliminated (Wikipedia).",
+      "blurb": "Children’s clothing brand and former mall retailer.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Bain Capital bought Gymboree in 2010 in a leveraged buyout that saddled it with about $1 billion in debt (Fortune). The chain filed Chapter 11 in June 2017 and again in January 2019, when the Gymboree and Crazy 8 store formats were eliminated (Wikipedia).",
+          "sourceUrl": "https://fortune.com/2017/04/11/gymboree-bankruptcy/",
+          "date": "2017-06",
+          "amountUsd": 1000000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "sports_authority",
+      "avoid": "Sports Authority",
+      "ownership": [
+        {
+          "firmId": "leonard_green_and_partners",
+          "stake": "post_bankrupt",
+          "since": "2006"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Leonard Green & Partners took Sports Authority private in a 2006 leveraged buyout valued at $1.4 billion. The chain filed Chapter 11 on March 2, 2016, converted to liquidation and closed all of its 463 stores; it listed 15,250 employees in 2016 (Wikipedia).",
+      "blurb": "Sporting goods retailer; the brand name was sold at bankruptcy auction.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Leonard Green & Partners took Sports Authority private in a 2006 leveraged buyout valued at $1.4 billion. The chain filed Chapter 11 on March 2, 2016, converted to liquidation and closed all of its 463 stores; it listed 15,250 employees in 2016 (Wikipedia).",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Sports_Authority",
+          "date": "2016-03-02",
+          "amountUsd": 1400000000,
+          "amountKind": "deal"
+        }
+      ],
+      "addedAt": "2026-12-10"
     }
   ]
 }
