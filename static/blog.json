@@ -3555,6 +3555,23 @@
         "sports_authority"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-11-pesp_bankruptcy_tracker",
+      "date": "2026-12-11",
+      "title": "Three debt-loaded companies that ended up in bankruptcy court",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "A portable-toilet giant, a national tire wholesaler and a rail-freight carrier all used Chapter 11 to shed heavy debt after private-equity ownership. None is a storefront, but all sit behind things people buy.",
+      "body": "United Site Services, which rents portable toilets and fencing to job sites and events, filed Chapter 11 in December 2025 to eliminate about $2.4 billion of debt. Lenders took control and sponsor Platinum Equity's stake was wiped out. A 2024 recapitalization had not been enough.\n\nAmerican Tire Distributors has been through it twice. Under TPG and Ares it filed in 2018 to cut about $1.1 billion of debt, with the sponsors keeping 5%. It filed again in 2024 with about $1.86 billion in funded debt, and unsecured creditors received nothing.\n\nSTG Logistics, owned by Wind Point Partners since 2016 alongside co-investors, filed in January 2026 under a plan wiping out 91% of nearly $1 billion in debt. A 2024 debt exchange before the filing drew a lawsuit from minority lenders.",
+      "entityIds": [
+        "wind_point_partners",
+        "american_tire_distributors",
+        "stg_logistics",
+        "united_site_services"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

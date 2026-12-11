@@ -21179,6 +21179,38 @@
         }
       ],
       "addedAt": "2026-12-10"
+    },
+    {
+      "id": "wind_point_partners",
+      "name": "Wind Point Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Chicago private-equity firm that has owned intermodal carrier STG Logistics since 2016. Under its ownership, with co-investors Oaktree and Duration Capital, STG bought XPO's intermodal unit for $710 million, did a 2024 debt exchange that minority lenders challenged in court, and filed Chapter 11 in January 2026 with a plan wiping out 91% of nearly $1 billion in debt (FreightWaves).",
+      "blurb": "Private-equity firm; buys and builds middle-market companies through leveraged acquisitions.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "STG Logistics (2026)",
+      "harmScore": 58,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://www.freightwaves.com/news/stg-logistics-files-chapter-11-charts-path-forward",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Chicago private-equity firm that has owned intermodal carrier STG Logistics since 2016. Under its ownership, with co-investors Oaktree and Duration Capital, STG bought XPO's intermodal unit for $710 million, did a 2024 debt exchange that minority lenders challenged in court, and filed Chapter 11 in January 2026 with a plan wiping out 91% of nearly $1 billion in debt (FreightWaves).",
+          "date": "2026-01",
+          "amountUsd": 1000000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court, D.N.J.",
+          "sourceUrl": "https://www.freightwaves.com/news/stg-logistics-files-chapter-11-charts-path-forward"
+        }
+      ],
+      "addedAt": "2026-12-11"
     }
   ],
   "brands": [
@@ -47536,6 +47568,104 @@
         }
       ],
       "addedAt": "2026-12-10"
+    },
+    {
+      "id": "united_site_services",
+      "avoid": "United Site Services",
+      "ownership": [
+        {
+          "firmId": "platinum_equity",
+          "stake": "former",
+          "since": "2017"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "United Site Services, the portable-toilet and site-services company backed by Platinum Equity, filed Chapter 11 in New Jersey on December 29, 2025 under an agreement eliminating about $2.4 billion of funded debt and handing control to lenders. The filing came after a 2024 recapitalization failed to keep it out of court; Platinum's equity received nothing under the plan (Debtwire; Bloomberg Law).",
+      "blurb": "Rents portable toilets, temporary fencing and sanitation equipment to construction sites and events.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "United Site Services, the portable-toilet and site-services company backed by Platinum Equity, filed Chapter 11 in New Jersey on December 29, 2025 under an agreement eliminating about $2.4 billion of funded debt and handing control to lenders. The filing came after a 2024 recapitalization failed to keep it out of court; Platinum's equity received nothing under the plan (Debtwire; Bloomberg Law).",
+          "date": "2025-12",
+          "amountUsd": 2400000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court, D.N.J.",
+          "sourceUrl": "https://ionanalytics.com/insights/debtwire/united-site-services-enters-chapter-11-with-creditor-backed-rsa-eliminating-usd-2-4bn-of-debt-case-profile/"
+        }
+      ],
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "american_tire_distributors",
+      "avoid": "American Tire Distributors",
+      "ownership": [
+        {
+          "firmId": "tpg_capital",
+          "stake": "former",
+          "since": "2010"
+        },
+        {
+          "firmId": "ares_management",
+          "stake": "former",
+          "since": "2015"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "American Tire Distributors, a tire wholesaler owned by TPG Capital and Ares Management, filed Chapter 11 in October 2018 to cut about $1.1 billion from more than $2.3 billion of debt, leaving the sponsors a 5% stake (Transport Topics). It filed again in October 2024 with about $1.86 billion of funded debt; lenders took the assets by credit bid, equity was canceled and general unsecured creditors received nothing (ElevenFlo case record).",
+      "blurb": "Wholesale distributor of replacement tires to retailers across North America.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "American Tire Distributors, a tire wholesaler owned by TPG Capital and Ares Management, filed Chapter 11 in October 2018 to cut about $1.1 billion from more than $2.3 billion of debt, leaving the sponsors a 5% stake (Transport Topics). It filed again in October 2024 with about $1.86 billion of funded debt; lenders took the assets by credit bid, equity was canceled and general unsecured creditors received nothing (ElevenFlo case record).",
+          "date": "2018-10",
+          "amountUsd": 1100000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court, D. Del.",
+          "sourceUrl": "https://ttnews.com/articles/american-tire-files-bankruptcy-cut-debt-11-billion"
+        }
+      ],
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "stg_logistics",
+      "avoid": "STG Logistics",
+      "ownership": [
+        {
+          "firmId": "wind_point_partners",
+          "stake": "majority",
+          "since": "2016"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "STG Logistics, an intermodal freight carrier owned by Wind Point Partners since 2016 with Oaktree and Duration Capital as co-investors, filed Chapter 11 in New Jersey on January 12, 2026 under a plan wiping out 91% of nearly $1 billion in debt. A 2022 purchase of XPO's intermodal unit for $710 million and a 2024 debt exchange that minority lenders challenged in court preceded the filing (FreightWaves; Bloomberg).",
+      "blurb": "Moves and warehouses shipping containers by rail and truck for importers and retailers.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "STG Logistics, an intermodal freight carrier owned by Wind Point Partners since 2016 with Oaktree and Duration Capital as co-investors, filed Chapter 11 in New Jersey on January 12, 2026 under a plan wiping out 91% of nearly $1 billion in debt. A 2022 purchase of XPO's intermodal unit for $710 million and a 2024 debt exchange that minority lenders challenged in court preceded the filing (FreightWaves; Bloomberg).",
+          "date": "2026-01",
+          "amountUsd": 1000000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court, D.N.J.",
+          "sourceUrl": "https://www.freightwaves.com/news/stg-logistics-files-chapter-11-charts-path-forward"
+        }
+      ],
+      "addedAt": "2026-12-11"
     }
   ]
 }
