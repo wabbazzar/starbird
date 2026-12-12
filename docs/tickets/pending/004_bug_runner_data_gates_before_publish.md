@@ -314,5 +314,13 @@ Polish, 2026-12-10: inline. Reproduced the defect and checked the toolchain.
 The Phase 3 script is the reproduction script plus the `CASE` switch; its
 `drift` and `clean` cases have not been run.
 
+Build, 2026-12-12, unattended build agent (`--mode ticket`, 30 min wall clock).
+
+- Baseline (`3ca8793`, then ff to `ac90b39`): 64 tests, svelte-check 0 errors / 9 warnings, validate/dq/harm OK, build OK.
+- Phase 1 `63ddd89`. builder: inline (30 min wall clock of the ticket runner). No-argument guards passed before the edit. 81 tests; comparator against itself exit 0. Faults the schema also rejects (unmapped >100, bad enum, dangling FK) still block when old, as `schema` (D4).
+- Phase 2 `e1a5c30`. builder: inline (same reason). 87 tests; the blocked case failed against the pre-change runner (exit 0, expected 1). Events and pages stubbed.
+- Phase 3. builder: inline. Real gates on a throwaway clone: band → `check=harmScore.outOfBand`; clean → `blocked_data_pending`; drift → `check=cohortDrift` (spread 8 → 45); clean → `status=ok`, remote advanced.
+- **Not done:** the Traps line in `.agents/gates.md`. `.agents/**` is in `[build] forbidden_paths` and this run was the unattended agent. The ticket stays in `pending/` until an operator adds it and graduates the ticket.
+
 ---
 Run with `execute-ticket docs/tickets/pending/004_bug_runner_data_gates_before_publish.md`.

@@ -17,6 +17,11 @@ The research runner (`scripts/starbird-runner.sh`) has several env vars:
 
 The runner pre-flights the `claude` OAuth session (`scripts/lib/claude-preflight.sh`) before the paid loop: an expired/invalid session exits 2 with `job.end reason=auth_expired` and one page via `${QUARTET_NOTIFY_CMD:-notify.sh}`, no retries. Non-auth probe failures fail open. Fix is manual: run `claude` and `/login`.
 
+**Data gates (daily runs).** After the schema check and before the blog append and commit, `scripts/publish-gates.py` runs `dq-check.mjs` and `verify-harm-score.py` on both `HEAD:static/data.json` and the new file. Only violations the run introduced block; ones already in `HEAD` log `WARN` (schema issues always block). A blocked run exits 1 with `job.end reason=data_gate check=<names>` and one page, leaves `static/data.json` dirty, and copies evidence to `tmp/runner-blocked/<stamp>/`. While `tmp/runner-blocked/PENDING` exists and the file differs from `HEAD`, daily runs stop with `reason=blocked_data_pending`. Clear it from the repo root:
+
+- **Discard:** `git checkout -- static/data.json`
+- **Keep:** fix `static/data.json`, run `git show HEAD:static/data.json > tmp/data-head.json && python3 scripts/publish-gates.py --baseline tmp/data-head.json`, and on exit 0 commit and push it.
+
 ### Common invocations
 
 ```bash
