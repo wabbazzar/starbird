@@ -9,9 +9,14 @@
 //     same regardless of which month the runner found it)
 // Emits a machine-readable JSON summary on stdout and exits 0 (pass) / 1 (fail).
 //
-// Run with: npx tsx scripts/dq-check.mjs   (tsx resolves the .ts schema import)
+// Run with: npx tsx scripts/dq-check.mjs [--data <path>]
+// (tsx resolves the .ts schema import)
+import { readFileSync } from 'node:fs';
 import { DataFileSchema, FirmSchema, BrandSchema } from '../src/lib/schema.ts';
-import data from '../static/data.json' with { type: 'json' };
+
+const flag = process.argv.indexOf('--data');
+const dataPath = flag > -1 ? process.argv[flag + 1] : new URL('../static/data.json', import.meta.url);
+const data = JSON.parse(readFileSync(dataPath, 'utf8'));
 
 const report = {
 	pass: true,

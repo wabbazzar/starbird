@@ -22,7 +22,13 @@ This script catches the other two failure modes:
 
 Exit 0 on success. Exit 1 on any failure with a specific error message
 the release battery can surface in its notification.
+
+--data <path>  check another file instead of static/data.json.
+--json         collect every data violation (not just the first kind) and
+               print {"violations":[{"check","id","value"}]}. Rubric-integrity
+               errors still fail on stderr with no JSON.
 """
+import argparse
 import json
 import pathlib
 import sys
@@ -37,11 +43,45 @@ def fail(msg: str) -> None:
     sys.exit(1)
 
 
+def data_violations(firms: list, buckets: list, scopes: dict) -> list:
+    """Every per-firm violation, for comparing one data file against another."""
+    out = []
+
+    def add(check, f, value):
+        out.append({"check": f"harmScore.{check}", "id": f.get("id", "?"), "value": value})
+
+    for f in firms:
+        score, scope, role = f.get("harmScore"), f.get("scope"), f.get("role")
+        numeric = isinstance(score, (int, float))
+        if not numeric or not any(b["min"] <= score <= b["max"] for b in buckets):
+            add("unmapped", f, score)
+        if not scopes:
+            continue
+        if not scope:
+            add("missingScope", f, None)
+        if not role:
+            add("missingRole", f, None)
+        known = isinstance(scope, str) and scope in scopes
+        if (scope and not known) or (role and role not in ("actor", "owner", "both")):
+            add("badEnum", f, f"{scope}/{role}")
+        if known and numeric:
+            sc = scopes[scope]
+            if not ((sc.get("floor") or 0) <= score <= sc["cap"]):
+                add("outOfBand", f, score)
+    return out
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--data", type=pathlib.Path, default=DATA_FILE)
+    parser.add_argument("--json", action="store_true")
+    args = parser.parse_args()
+    data_file = args.data
+
     if not RUBRIC_FILE.exists():
         fail(f"rubric file missing: {RUBRIC_FILE}")
-    if not DATA_FILE.exists():
-        fail(f"data file missing: {DATA_FILE}")
+    if not data_file.exists():
+        fail(f"data file missing: {data_file}")
 
     rubric = json.loads(RUBRIC_FILE.read_text())
     buckets = rubric.get("buckets", [])
@@ -76,8 +116,13 @@ def main() -> None:
         prev_max = b["max"]
 
     # 3. Every firm's harmScore maps to exactly one bucket
-    data = json.loads(DATA_FILE.read_text())
+    data = json.loads(data_file.read_text())
     firms = data.get("firms", [])
+    if args.json:
+        scopes = {s["id"]: s for s in rubric.get("scopes", [])}
+        violations = data_violations(firms, buckets, scopes)
+        print(json.dumps({"violations": violations}))
+        sys.exit(1 if violations else 0)
     unmapped = []
     for f in firms:
         score = f.get("harmScore")
