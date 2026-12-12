@@ -57,6 +57,8 @@ result_key  = "dataQuality"
 [build]
 # Owner decision 2026-12-10: approved tickets are built by `runner.sh --mode ticket`.
 ticket_mode = true
+# Build approved tickets as soon as they are written; delete this line for nightly.
+ticket_trigger = "approval"
 # Preserve both histories; conflicts skip safely with one daily owner alert.
 reconcile_trunk = true
 # The build agent is allowed to touch the runner prompt + runner script +
@@ -203,3 +205,8 @@ only the BUILT output (rebuild before checking)."""
 name        = "crew-install-drift"
 cmd         = 'bash "$QUARTET_DIR/install.sh" --doctor --project .'
 timeout_sec = 30
+
+[design]
+# One unanswered proposal no longer stalls the design crew; repeats are
+# counted on the open item instead of opening new ones.
+max_open_proposals = 3
