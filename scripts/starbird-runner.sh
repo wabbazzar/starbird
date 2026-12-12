@@ -21,6 +21,8 @@ LOG_EVENT="/home/wabbazzar/code/wabbazzar-ice/scripts/log_event.sh"
 PROMPT_FILE="$STARBIRD_DIR/scripts/starbird-runner-prompt.md"
 LOG_FILE="$STARBIRD_DIR/tmp/starbird-runner-last-run.log"
 BEFORE_SNAPSHOT="$STARBIRD_DIR/tmp/data-before.json"
+BLOCKED_DIR="$STARBIRD_DIR/tmp/runner-blocked"
+BLOCKED_MARKER="$BLOCKED_DIR/PENDING"
 
 cd "$STARBIRD_DIR"
 mkdir -p tmp
@@ -83,6 +85,42 @@ push_failed() {
 $(tail -15 "$LOG_FILE" 2>/dev/null)" >/dev/null 2>&1
   exit "$code"
 }
+# How to clear a blocked diff; used in the pages below.
+clear_hint() {
+  cat <<HINT
+In $STARBIRD_DIR:
+Discard: git checkout -- static/data.json
+Keep: fix static/data.json, then git show HEAD:static/data.json > tmp/data-head.json && python3 scripts/publish-gates.py --baseline tmp/data-head.json ; on exit 0, commit and push it.
+HINT
+}
+# A data gate rejected this run: nothing is committed or pushed. The diff stays
+# in the tree, evidence is copied under tmp/runner-blocked/, and the PENDING
+# marker stops later daily runs until static/data.json matches HEAD again.
+# Reporting is best-effort and never changes the exit status.
+data_blocked() {
+  local checks=$1 report=${2:-}
+  trap - ERR
+  set +e
+  local archive
+  archive="$BLOCKED_DIR/$(date -u +%Y%m%dT%H%M%SZ)"
+  mkdir -p "$archive"
+  cp "$STARBIRD_DIR/static/data.json" "$archive/data.json"
+  git diff HEAD -- static/data.json > "$archive/data.patch"
+  printf '%s\n' "$report" > "$archive/gates.txt"
+  if [ -f "$STARBIRD_DIR/tmp/blog-draft.json" ]; then
+    mv "$STARBIRD_DIR/tmp/blog-draft.json" "$archive/blog-draft.json"
+  fi
+  printf '%s\n' "$archive" > "$BLOCKED_MARKER"
+  echo "[starbird-runner] FATAL: data gate blocked publish ($checks); diff left uncommitted, evidence in $archive" >> "$LOG_FILE"
+  [ -x "$LOG_EVENT" ] && "$LOG_EVENT" starbird-runner job.end \
+    mode="$MODE" status="fail" exit_code=1 \
+    duration_s="$(( $(date +%s) - JOB_START ))" reason="data_gate" check="$checks" 2>/dev/null
+  local notify="${QUARTET_NOTIFY_CMD:-$NOTIFY}"
+  command -v "$notify" >/dev/null 2>&1 && "$notify" "Starbird Runner BLOCKED — data gate" \
+    "Strategy $PICKED_STRATEGY failed: $checks. Nothing committed. Evidence: $archive
+$(clear_hint)" >/dev/null 2>&1
+  exit 1
+}
 # bash fires ERR traps even where the script deliberately disabled errexit
 # (the claude retry loop runs under `set +e` and handles failures itself) —
 # so only die when -e is actually on. Without the guard, a budget-capped
@@ -102,6 +140,25 @@ if [ "$MODE" = "daily" ]; then
          git merge --ff-only --quiet '@{u}'; } >> "$LOG_FILE" 2>&1; then
     echo "[starbird-runner] WARN: could not fast-forward to upstream; continuing on local HEAD" >> "$LOG_FILE"
   fi
+fi
+
+# ── Pre-flight: an earlier blocked diff must be cleared first ───────────
+# Researching on top of rejected rows would only pile more onto them.
+if [ "$MODE" = "daily" ] && [ -f "$BLOCKED_MARKER" ]; then
+  if ! git diff --quiet HEAD -- static/data.json; then
+    archive="$(cat "$BLOCKED_MARKER")"
+    echo "[starbird-runner] blocked data still pending ($archive); no research run" >> "$LOG_FILE"
+    [ -x "$LOG_EVENT" ] && "$LOG_EVENT" starbird-runner job.end \
+      mode="$MODE" status="fail" exit_code=1 \
+      duration_s="$(( $(date +%s) - JOB_START ))" reason="blocked_data_pending" || true
+    notify="${QUARTET_NOTIFY_CMD:-$NOTIFY}"
+    command -v "$notify" >/dev/null 2>&1 && "$notify" "Starbird Runner STALLED — blocked data pending" \
+      "No research until the blocked diff is cleared. Evidence: $archive
+$(clear_hint)" >/dev/null 2>&1 || true
+    exit 1
+  fi
+  rm -f "$BLOCKED_MARKER"
+  echo "[starbird-runner] blocked diff cleared; marker removed" >> "$LOG_FILE"
 fi
 
 # ── Self-repair: ensure .worktrees/ is gitignored ───────────────────────
@@ -307,6 +364,7 @@ echo "$GROUND_TRUTH" >> "$LOG_FILE"
 python3 "$STARBIRD_DIR/scripts/update-strategy-scores.py" >> "$LOG_FILE" 2>&1
 
 # ── Step 8: dry-run does not commit. daily commits + pushes. ────────────
+GATE_WARNINGS=0
 NEW_ENTITIES=$(echo "$GROUND_TRUTH" | python3 -c "import json,sys; print(json.load(sys.stdin).get('new_entities', 0))" 2>/dev/null || echo 0)
 
 if [ "$MODE" = "daily" ] && [ "$NEW_ENTITIES" -gt 0 ]; then
@@ -326,17 +384,25 @@ if [ "$MODE" = "daily" ] && [ "$NEW_ENTITIES" -gt 0 ]; then
   # zod can't parse data.json — the diff stays in the working tree for
   # post-mortem and the next cron pass picks a fresh strategy.
   echo "[starbird-runner] validating data.json against schema…" >> "$LOG_FILE"
-  if ! npx tsx "$STARBIRD_DIR/scripts/validate-data.mjs" >> "$LOG_FILE" 2>&1; then
-    echo "[starbird-runner] FATAL: schema validation failed — refusing to commit" >> "$LOG_FILE"
-    if [ -x "$NOTIFY" ]; then
-      "$NOTIFY" "Starbird Runner BLOCKED — schema validation" \
-        "Strategy $PICKED_STRATEGY produced data.json that fails DataFileSchema. Diff left uncommitted in $STARBIRD_DIR. See $LOG_FILE."
-    fi
-    [ -x "$LOG_EVENT" ] && "$LOG_EVENT" starbird-runner job.end \
-      mode="$MODE" status="fail" exit_code=1 \
-      duration_s="$(( $(date +%s) - JOB_START ))" reason="schema validation failed" || true
-    exit 1
+  schema_rc=0
+  schema_out="$(npx tsx "$STARBIRD_DIR/scripts/validate-data.mjs" 2>&1)" || schema_rc=$?
+  printf '%s\n' "$schema_out" >> "$LOG_FILE"
+  [ "$schema_rc" -eq 0 ] || data_blocked schema "$schema_out"
+
+  # Data-quality and harm-score gates, compared against the committed copy:
+  # only violations this run introduced block. Fails closed.
+  echo "[starbird-runner] running data gates against HEAD…" >> "$LOG_FILE"
+  git show HEAD:static/data.json > "$STARBIRD_DIR/tmp/data-head.json" 2>> "$LOG_FILE" ||
+    data_blocked gate_error "git show HEAD:static/data.json failed"
+  gate_rc=0
+  gate_out="$(python3 "$STARBIRD_DIR/scripts/publish-gates.py" \
+    --baseline "$STARBIRD_DIR/tmp/data-head.json" 2>&1)" || gate_rc=$?
+  printf '%s\n' "$gate_out" >> "$LOG_FILE"
+  if [ "$gate_rc" -ne 0 ]; then
+    gate_checks="$(sed -n 's/^BLOCKED_CHECKS=//p' <<< "$gate_out" | tail -n 1)"
+    data_blocked "${gate_checks:-gate_error}" "$gate_out"
   fi
+  GATE_WARNINGS="$(grep -c '^WARN pre-existing:' <<< "$gate_out" || true)"
 
   # Refresh counts come from compute-run-metrics.py — used in both the
   # commit message and the Signal notification so updates are visible.
@@ -425,6 +491,10 @@ New: $NEW_BRANDS brand(s), $NEW_FIRMS firm(s) [$NEW_IDS]
 Refreshed: $REFRESHED_BRANDS brand(s), $REFRESHED_FIRMS firm(s)
 Evidence coverage: ${EVIDENCE}%
 Cost: \$$COST_HINT / ${TOKENS_HINT} tokens"
+if [ "$GATE_WARNINGS" -gt 0 ]; then
+  SUMMARY="$SUMMARY
+Gate warnings (pre-existing): $GATE_WARNINGS"
+fi
 
 if [ -x "$NOTIFY" ]; then
   if [ "$EXIT" = "0" ]; then

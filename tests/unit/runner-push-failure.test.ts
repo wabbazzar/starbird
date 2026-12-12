@@ -60,6 +60,7 @@ function fixture(o: Opts) {
   put(join(seed, 'scripts/generate-card-images.py'), 'pass\n');
   put(join(seed, 'scripts/coerce-data.mjs'), '// noop\n');
   put(join(seed, 'scripts/validate-data.mjs'), '// noop\n');
+  put(join(seed, 'scripts/publish-gates.py'), 'pass\n');
   git(seed, 'add', '-A'); git(seed, 'commit', '-m', 'seed');
   git(seed, 'remote', 'add', 'origin', remote);
   git(seed, 'push', 'origin', 'main');
