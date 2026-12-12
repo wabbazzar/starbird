@@ -37,7 +37,7 @@ Cron entries (still active):
 
 Systemd timers (agent infrastructure; renamed to the shipyard/spacetime theme, see `51e5da0`/`7a2d1b3`): the pre-rename display names are gone — units are named for the spacetime theme:
 - **1:00 AM daily** — Scribe (`starbird-chronicler.timer`) — doc refresh (this agent)
-- **3:30 AM daily** — Build (`starbird-helldiver.timer`) — nightly user-feedback triage + autonomous fixer
+- **3:30 AM daily** — Build (`starbird-helldiver.timer`) — nightly user-feedback triage + autonomous fixer. Ticket mode is on (`[build]` in `.agents/config.toml`): `Status: Ready` tickets are also built by shipyard's `agents/build/work-queue.py`, and `ticket_trigger = "approval"` builds them on its next pass instead of in the nightly window
 - **4:30 AM daily** — Release (`starbird-proctor.timer`) — daily tests + typecheck + data audit + build
 - **5:00 AM daily** — Design (`starbird-mentat.timer`) — pre-build design/architecture pass (new; no predecessor)
 - **Every 10 min, hours 00 and 05–23 (skips 01:00–04:59 while the other agents run)** — Medic (`starbird-suk.timer`) — failure-triggered triage / live-data probe + runner success heartbeat
@@ -107,7 +107,7 @@ Backfill and audit trail:
   `docs/harm-score-recalibration-2026-09.md`.
 - `scripts/merge-duplicate-firms.mjs` — merged three duplicate firm records
   (Leonard Green ×2, Clorox ×2, George's ×2); firm count 451 → 448 at the time
-  of that merge (the runner has since added new firms; 616 as of this writing).
+  of that merge (the runner has since added new firms; 617 as of this writing).
 
 Per-cohort median `harmScore` was 60 (Apr) → 79 (Jul), i.e. rank order encoded
 *research date*. After the scope pass it is 62–70 across all cohorts;
@@ -121,7 +121,7 @@ prompt. As of 2026-12-08 the check passes: spread is 8.
 
 ## Key rule: tags need evidence
 
-Every harm tag on a brand or firm MUST have corresponding evidence in the `why` (brands) or `summary` (firms) field. Since the Phase 3 evidence backfill (`48f6736`), every firm and brand also carries a structured `evidence[]` array — one entry per tag, with `text`/`date`/`amountUsd`/`amountKind`/`actor`/`sourceUrl` — currently 616/616 firms and 879/879 brands. `scripts/dq-check.mjs` enforces tag→evidence linkage against this array (fails on any harm/align tag missing a matching `evidence.tag`) and is one of the data-quality gate commands in `.agents/gates.md`. When the runner adds a new tag to an existing entry, it must append both the prose evidence and a matching `evidence[]` entry. Note: the nightly release pass (`.agents/release.md` step 4) still only describes a `scripts/check-evidence-coverage.py` sampling check that was never written — `dq-check.mjs` has since covered that gap for any entity carrying `evidence[]`.
+Every harm tag on a brand or firm MUST have corresponding evidence in the `why` (brands) or `summary` (firms) field. Since the Phase 3 evidence backfill (`48f6736`), every firm and brand also carries a structured `evidence[]` array — one entry per tag, with `text`/`date`/`amountUsd`/`amountKind`/`actor`/`sourceUrl` — currently 617/617 firms and 882/882 brands. `scripts/dq-check.mjs` enforces tag→evidence linkage against this array (fails on any harm/align tag missing a matching `evidence.tag`) and is one of the data-quality gate commands in `.agents/gates.md`. When the runner adds a new tag to an existing entry, it must append both the prose evidence and a matching `evidence[]` entry. Note: the nightly release pass (`.agents/release.md` step 4) still only describes a `scripts/check-evidence-coverage.py` sampling check that was never written — `dq-check.mjs` has since covered that gap for any entity carrying `evidence[]`.
 
 ## `/shop` skill
 
