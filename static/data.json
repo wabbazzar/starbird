@@ -21211,6 +21211,103 @@
         }
       ],
       "addedAt": "2026-12-11"
+    },
+    {
+      "id": "towerbrook_capital",
+      "name": "TowerBrook Capital Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Private-equity firm that bought jeans maker True Religion in 2013 for about $835 million (Apparel News). The company filed Chapter 11 in July 2017 with a lender-backed plan to cut more than $350 million of debt, and said it would close at least 27 stores (CBS News).",
+      "blurb": "Private-equity firm; acquires and invests in companies, including consumer and retail businesses.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "True Religion (2017)",
+      "harmScore": 57,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://www.cbsnews.com/news/true-religion-files-for-bankruptcy-but-wont-close-down-yet",
+      "cats": [
+        "retail"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Private-equity firm that bought jeans maker True Religion in 2013 for about $835 million (Apparel News). The company filed Chapter 11 in July 2017 with a lender-backed plan to cut more than $350 million of debt, and said it would close at least 27 stores (CBS News).",
+          "sourceUrl": "https://www.cbsnews.com/news/true-religion-files-for-bankruptcy-but-wont-close-down-yet",
+          "date": "2017-07",
+          "amountUsd": 350000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "berkshire_partners",
+      "name": "Berkshire Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Boston private-equity firm that, with New Balance's investment arm, bought shoemaker Rockport from Adidas in August 2015; the owners gave up the company to its lenders in late 2017. Rockport filed Chapter 11 in May 2018, citing a costly separation from Adidas, and its retail stores were closed after a sale to Charlesbank that July (Wikipedia; Retail Dive).",
+      "blurb": "Boston private-equity firm that invests in established consumer, services and industrial companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Rockport (2018, months after exit)",
+      "harmScore": 55,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://en.wikipedia.org/wiki/Rockport_(company)",
+      "cats": [
+        "retail"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Boston private-equity firm that, with New Balance's investment arm, bought shoemaker Rockport from Adidas in August 2015; the owners gave up the company to its lenders in late 2017. Rockport filed Chapter 11 in May 2018, citing a costly separation from Adidas, and its retail stores were closed after a sale to Charlesbank that July (Wikipedia; Retail Dive).",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Rockport_(company)",
+          "date": "2018-05",
+          "actor": "U.S. Bankruptcy Court, D. Del."
+        }
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "brentwood_associates",
+      "name": "Brentwood Associates",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Los Angeles private-equity firm that bought a majority stake in home-decor chain Z Gallerie around 2014. Z Gallerie filed Chapter 11 in March 2019 and sought to close 17 stores; a former chief executive blamed rapid store expansion and a new Georgia distribution center under the new ownership (Business of Home; ConnectCRE).",
+      "blurb": "Los Angeles private-equity firm that invests in consumer retail, restaurant and service brands.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Z Gallerie (2019)",
+      "harmScore": 57,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://businessofhome.com/articles/z-gallerie-files-for-bankruptcy-what-went-wrong",
+      "cats": [
+        "home"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Los Angeles private-equity firm that bought a majority stake in home-decor chain Z Gallerie around 2014. Z Gallerie filed Chapter 11 in March 2019 and sought to close 17 stores; a former chief executive blamed rapid store expansion and a new Georgia distribution center under the new ownership (Business of Home; ConnectCRE).",
+          "sourceUrl": "https://businessofhome.com/articles/z-gallerie-files-for-bankruptcy-what-went-wrong",
+          "date": "2019-03",
+          "actor": "U.S. Bankruptcy Court, D. Del."
+        }
+      ],
+      "addedAt": "2026-12-12"
     }
   ],
   "brands": [
@@ -47666,6 +47763,94 @@
         }
       ],
       "addedAt": "2026-12-11"
+    },
+    {
+      "id": "true_religion",
+      "avoid": "True Religion",
+      "ownership": [
+        {
+          "firmId": "towerbrook_capital",
+          "stake": "post_bankrupt",
+          "since": "2013"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "TowerBrook Capital Partners bought True Religion in 2013 for about $835 million (Apparel News). Four years later, in July 2017, it filed Chapter 11 to cut more than $350 million of debt and said it would close at least 27 stores (CBS News).",
+      "blurb": "Premium denim and apparel brand sold online and in retail stores.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "TowerBrook Capital Partners bought True Religion in 2013 for about $835 million (Apparel News). Four years later, in July 2017, it filed Chapter 11 to cut more than $350 million of debt and said it would close at least 27 stores (CBS News).",
+          "sourceUrl": "https://www.cbsnews.com/news/true-religion-files-for-bankruptcy-but-wont-close-down-yet",
+          "date": "2017-07",
+          "amountUsd": 350000000,
+          "amountKind": "debt"
+        }
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "rockport",
+      "avoid": "Rockport",
+      "ownership": [
+        {
+          "firmId": "berkshire_partners",
+          "stake": "post_bankrupt",
+          "since": "2015"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Berkshire Partners and New Balance bought Rockport from Adidas in 2015 and surrendered it to its noteholders in late 2017. The shoemaker filed Chapter 11 in May 2018, blaming in part a costly separation from Adidas, and closed its retail stores after being sold out of bankruptcy (Wikipedia; Retail Dive).",
+      "blurb": "Comfort footwear brand selling dress and casual shoes.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Berkshire Partners and New Balance bought Rockport from Adidas in 2015 and surrendered it to its noteholders in late 2017. The shoemaker filed Chapter 11 in May 2018, blaming in part a costly separation from Adidas, and closed its retail stores after being sold out of bankruptcy (Wikipedia; Retail Dive).",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Rockport_(company)",
+          "date": "2018-05",
+          "actor": "U.S. Bankruptcy Court, D. Del."
+        }
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "z_gallerie",
+      "avoid": "Z Gallerie",
+      "ownership": [
+        {
+          "firmId": "brentwood_associates",
+          "stake": "post_bankrupt",
+          "since": "2014"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "Brentwood Associates bought a majority stake in Z Gallerie around 2014, and the chain filed Chapter 11 in March 2019, seeking to close 17 stores. A former chief executive blamed rapid store expansion and a new Georgia distribution center under that ownership (Business of Home; ConnectCRE).",
+      "blurb": "Home furnishings and decor retailer.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Brentwood Associates bought a majority stake in Z Gallerie around 2014, and the chain filed Chapter 11 in March 2019, seeking to close 17 stores. A former chief executive blamed rapid store expansion and a new Georgia distribution center under that ownership (Business of Home; ConnectCRE).",
+          "sourceUrl": "https://businessofhome.com/articles/z-gallerie-files-for-bankruptcy-what-went-wrong",
+          "date": "2019-03",
+          "actor": "U.S. Bankruptcy Court, D. Del."
+        }
+      ],
+      "addedAt": "2026-12-12"
     }
   ]
 }

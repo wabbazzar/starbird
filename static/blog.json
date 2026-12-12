@@ -3572,6 +3572,25 @@
         "united_site_services"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-12-pesp_bankruptcy_tracker",
+      "date": "2026-12-12",
+      "title": "Three buyouts, three retail brands in bankruptcy court",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "True Religion, Rockport and Z Gallerie each passed through private-equity ownership on the way to Chapter 11. All three are names shoppers still recognize.",
+      "body": "This run adds three consumer brands whose private-equity chapters ended in, or just before, bankruptcy.\n\nTowerBrook Capital Partners paid about $835 million for True Religion in 2013. By July 2017 the jeans maker was in Chapter 11, seeking to cut more than $350 million of debt and planning to close at least 27 stores.\n\nBerkshire Partners bought Rockport from Adidas in 2015 alongside New Balance. The owners handed it to lenders in late 2017, and it filed months later, citing in part a costly separation from Adidas. Its retail stores closed after a 2018 sale.\n\nBrentwood Associates took a majority stake in Z Gallerie around 2014. The home-decor chain filed in 2019 and sought to close 17 stores; a former chief executive pointed to rapid expansion under the new ownership.\n\nThese are older cases, and each brand has since changed hands.",
+      "entityIds": [
+        "berkshire_partners",
+        "brentwood_associates",
+        "towerbrook_capital",
+        "rockport",
+        "true_religion",
+        "z_gallerie"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
