@@ -55,6 +55,8 @@ modes       = ["hook", "daily"]
 result_key  = "dataQuality"
 
 [build]
+# Owner decision 2026-12-10: approved tickets are built by `runner.sh --mode ticket`.
+ticket_mode = true
 # Preserve both histories; conflicts skip safely with one daily owner alert.
 reconcile_trunk = true
 # The build agent is allowed to touch the runner prompt + runner script +
