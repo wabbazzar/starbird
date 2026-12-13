@@ -1,7 +1,7 @@
 # 004 — run data-quality and harm-score gates before the runner publishes
 
 **Created:** 2026-12-10 · **Owner:** Wesley
-**Status:** Ready · **Priority:** P1 · **Type:** bug
+**Status:** Built (`63ddd89`, `e1a5c30`, `4d5fede`); operator to add the `.agents/gates.md` Traps line and graduate · **Priority:** P1 · **Type:** bug
 **Estimated Points:** 10 (three phases, none over 5)
 **Source:** Mentat proposal `mentat:starbird:e3e6f006`, approved by Wesley via Daily Dispatch
 **Target:** this repo only. No sibling-repo changes, no unit or crontab changes.
