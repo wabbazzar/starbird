@@ -21308,6 +21308,129 @@
         }
       ],
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "carnival_corporation",
+      "name": "Carnival Corporation",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Carnival's Princess Cruise Lines agreed in December 2016 to plead guilty and pay a $40 million penalty, then the largest ever for deliberate vessel pollution, over illegal dumping of oil-contaminated waste from the Caribbean Princess and a cover-up (U.S. Justice Department). In June 2019 Carnival and Princess admitted six probation violations, including discharging plastic in Bahamian waters, and agreed to a $20 million penalty (NPR). Princess pleaded guilty to a second probation violation in January 2022 and was ordered to pay a further $1 million (Insurance Journal).",
+      "blurb": "Cruise company operating Carnival, Princess and other cruise lines.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 72,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://www.justice.gov/usao-sdfl/pr/princess-cruise-lines-pay-largest-ever-criminal-penalty-deliberate-vessel-pollution",
+      "cats": [
+        "hospitality"
+      ],
+      "harms": [
+        "environment_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "environment_general",
+          "text": "Carnival's Princess Cruise Lines agreed in December 2016 to plead guilty and pay a $40 million penalty, then the largest ever for deliberate vessel pollution, over illegal dumping of oil-contaminated waste from the Caribbean Princess and a cover-up (U.S. Justice Department).",
+          "sourceUrl": "https://www.justice.gov/usao-sdfl/pr/princess-cruise-lines-pay-largest-ever-criminal-penalty-deliberate-vessel-pollution",
+          "date": "2016-12-01",
+          "amountUsd": 40000000,
+          "amountKind": "fine",
+          "actor": "U.S. Department of Justice"
+        },
+        {
+          "tag": "environment_general",
+          "text": "In June 2019 Carnival and Princess admitted six probation violations, including discharging plastic in Bahamian waters, and agreed to a $20 million penalty (NPR).",
+          "sourceUrl": "https://www.npr.org/2019/06/04/729622653/carnival-cruise-lines-hit-with-20-million-penalty-for-environmental-crimes",
+          "date": "2019-06-03",
+          "amountUsd": 20000000,
+          "amountKind": "fine",
+          "actor": "U.S. federal court"
+        },
+        {
+          "tag": "environment_general",
+          "text": "Princess pleaded guilty to a second probation violation in January 2022 and was ordered to pay a further $1 million (Insurance Journal).",
+          "sourceUrl": "https://www.insurancejournal.com/news/southeast/2022/01/14/649521.htm",
+          "date": "2022-01",
+          "amountUsd": 1000000,
+          "amountKind": "fine",
+          "actor": "U.S. federal court"
+        }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "shein",
+      "name": "Shein",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Shein received an F in Stand.earth's 2025 Fossil Free Fashion Scorecard (June 2025), which reported that the company's climate pollution rose about 170% over two years.",
+      "blurb": "Online fast-fashion company selling low-cost clothing and accessories worldwide.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 66,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://stand.earth/press-releases/new-fashion-scorecard-finds-over-40-of-brands-backsliding-as-they-increase-pollution-only-7-aligned-with-paris-agreement-benchmarks-sheins-pollution-balloons-170-over-2-year-timeframe/",
+      "cats": [
+        "retail"
+      ],
+      "harms": [
+        "environment_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "environment_general",
+          "text": "Shein received an F in Stand.earth's 2025 Fossil Free Fashion Scorecard (June 2025), which reported that the company's climate pollution rose about 170% over two years.",
+          "sourceUrl": "https://stand.earth/press-releases/new-fashion-scorecard-finds-over-40-of-brands-backsliding-as-they-increase-pollution-only-7-aligned-with-paris-agreement-benchmarks-sheins-pollution-balloons-170-over-2-year-timeframe/",
+          "date": "2025-06",
+          "actor": "Stand.earth"
+        }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "primo_brands",
+      "name": "Primo Brands",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "In September 2023 California's State Water Resources Control Board unanimously ordered BlueTriton, now part of Primo Brands, to stop unauthorized diversions of spring water from the San Bernardino Mountains for Arrowhead bottled water (Fortune). A Fresno County Superior Court judge ruled for BlueTriton in May 2025, finding the board's order exceeded its authority (Daily Journal). Scored low because the state order was overturned in court.",
+      "blurb": "North American bottled water and beverage company.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 55,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://fortune.com/2023/09/20/california-orders-arrowhead-bottled-water-stop-drawing-mountain-springs-san-bernardino/",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "environment_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "environment_general",
+          "text": "In September 2023 California's State Water Resources Control Board unanimously ordered BlueTriton, now part of Primo Brands, to stop unauthorized diversions of spring water from the San Bernardino Mountains for Arrowhead bottled water (Fortune).",
+          "sourceUrl": "https://fortune.com/2023/09/20/california-orders-arrowhead-bottled-water-stop-drawing-mountain-springs-san-bernardino/",
+          "date": "2023-09-19",
+          "actor": "California State Water Resources Control Board"
+        },
+        {
+          "tag": "environment_general",
+          "text": "A Fresno County Superior Court judge ruled for BlueTriton in May 2025, finding the board's order exceeded its authority (Daily Journal).",
+          "sourceUrl": "https://dailyjournal.com/article/385379-court-rules-for-arrowhead-against-california-water-board",
+          "date": "2025-05",
+          "actor": "Fresno County Superior Court"
+        }
+      ],
+      "addedAt": "2026-12-13"
     }
   ],
   "brands": [
@@ -47851,6 +47974,120 @@
         }
       ],
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "carnival_cruise_line",
+      "avoid": "Carnival Cruise Line",
+      "ownership": [
+        {
+          "firmId": "carnival_corporation",
+          "stake": "majority",
+          "since": "1972"
+        }
+      ],
+      "cat": "hospitality",
+      "alts": [],
+      "why": "Carnival's Princess Cruise Lines agreed in December 2016 to plead guilty and pay a $40 million penalty, then the largest ever for deliberate vessel pollution, over illegal dumping of oil-contaminated waste from the Caribbean Princess and a cover-up (U.S. Justice Department). In June 2019 Carnival and Princess admitted six probation violations, including discharging plastic in Bahamian waters, and agreed to a $20 million penalty (NPR). Princess pleaded guilty to a second probation violation in January 2022 and was ordered to pay a further $1 million (Insurance Journal).",
+      "blurb": "Cruise line selling ocean vacations on its own fleet.",
+      "harms": [
+        "environment_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "environment_general",
+          "text": "Carnival's Princess Cruise Lines agreed in December 2016 to plead guilty and pay a $40 million penalty, then the largest ever for deliberate vessel pollution, over illegal dumping of oil-contaminated waste from the Caribbean Princess and a cover-up (U.S. Justice Department).",
+          "sourceUrl": "https://www.justice.gov/usao-sdfl/pr/princess-cruise-lines-pay-largest-ever-criminal-penalty-deliberate-vessel-pollution",
+          "date": "2016-12-01",
+          "amountUsd": 40000000,
+          "amountKind": "fine",
+          "actor": "U.S. Department of Justice"
+        },
+        {
+          "tag": "environment_general",
+          "text": "In June 2019 Carnival and Princess admitted six probation violations, including discharging plastic in Bahamian waters, and agreed to a $20 million penalty (NPR).",
+          "sourceUrl": "https://www.npr.org/2019/06/04/729622653/carnival-cruise-lines-hit-with-20-million-penalty-for-environmental-crimes",
+          "date": "2019-06-03",
+          "amountUsd": 20000000,
+          "amountKind": "fine",
+          "actor": "U.S. federal court"
+        },
+        {
+          "tag": "environment_general",
+          "text": "Princess pleaded guilty to a second probation violation in January 2022 and was ordered to pay a further $1 million (Insurance Journal).",
+          "sourceUrl": "https://www.insurancejournal.com/news/southeast/2022/01/14/649521.htm",
+          "date": "2022-01",
+          "amountUsd": 1000000,
+          "amountKind": "fine",
+          "actor": "U.S. federal court"
+        }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "shein",
+      "avoid": "Shein",
+      "ownership": [
+        {
+          "firmId": "shein",
+          "stake": "majority",
+          "since": "2008"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Shein received an F in Stand.earth's 2025 Fossil Free Fashion Scorecard (June 2025), which reported that the company's climate pollution rose about 170% over two years.",
+      "blurb": "Online retailer of low-cost clothing and accessories.",
+      "harms": [
+        "environment_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "environment_general",
+          "text": "Shein received an F in Stand.earth's 2025 Fossil Free Fashion Scorecard (June 2025), which reported that the company's climate pollution rose about 170% over two years.",
+          "sourceUrl": "https://stand.earth/press-releases/new-fashion-scorecard-finds-over-40-of-brands-backsliding-as-they-increase-pollution-only-7-aligned-with-paris-agreement-benchmarks-sheins-pollution-balloons-170-over-2-year-timeframe/",
+          "date": "2025-06",
+          "actor": "Stand.earth"
+        }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "arrowhead_water",
+      "avoid": "Arrowhead Water",
+      "ownership": [
+        {
+          "firmId": "primo_brands",
+          "stake": "majority",
+          "since": "2024"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "In September 2023 California's State Water Resources Control Board unanimously ordered BlueTriton, now part of Primo Brands, to stop unauthorized diversions of spring water from the San Bernardino Mountains for Arrowhead bottled water (Fortune). A Fresno County Superior Court judge ruled for BlueTriton in May 2025, finding the board's order exceeded its authority (Daily Journal).",
+      "blurb": "Bottled spring water sold mainly in the western United States.",
+      "harms": [
+        "environment_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "environment_general",
+          "text": "In September 2023 California's State Water Resources Control Board unanimously ordered BlueTriton, now part of Primo Brands, to stop unauthorized diversions of spring water from the San Bernardino Mountains for Arrowhead bottled water (Fortune).",
+          "sourceUrl": "https://fortune.com/2023/09/20/california-orders-arrowhead-bottled-water-stop-drawing-mountain-springs-san-bernardino/",
+          "date": "2023-09-19",
+          "actor": "California State Water Resources Control Board"
+        },
+        {
+          "tag": "environment_general",
+          "text": "A Fresno County Superior Court judge ruled for BlueTriton in May 2025, finding the board's order exceeded its authority (Daily Journal).",
+          "sourceUrl": "https://dailyjournal.com/article/385379-court-rules-for-arrowhead-against-california-water-board",
+          "date": "2025-05",
+          "actor": "Fresno County Superior Court"
+        }
+      ],
+      "addedAt": "2026-12-13"
     }
   ]
 }

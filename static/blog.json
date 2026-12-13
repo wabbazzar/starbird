@@ -3591,6 +3591,23 @@
         "z_gallerie"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-13-adjacent_source_discovery_environment",
+      "date": "2026-12-13",
+      "title": "Cruise waste, fast-fashion emissions and a spring water fight",
+      "strategy": "adjacent_source_discovery_environment",
+      "strategyLabel": "Adjacent-source discovery (environment)",
+      "value": "environment",
+      "summary": "A $40 million pollution plea, an F climate grade and a disputed water diversion order add three consumer names to the environment list.",
+      "body": "Carnival's Princess Cruise Lines agreed in 2016 to pay $40 million over illegal dumping of oily waste and a cover-up. In 2019 Carnival and Princess admitted six probation violations, including discharging plastic in Bahamian waters, and agreed to pay $20 million more. Princess admitted another violation in 2022.\n\nShein received an F on Stand.earth's 2025 Fossil Free Fashion Scorecard, which reported that the company's climate pollution rose about 170% in two years.\n\nThe third case is contested. California water regulators ordered BlueTriton, now part of Primo Brands, to stop unauthorized spring diversions for Arrowhead water in 2023. A Fresno County judge ruled for the company in 2025, finding the board had exceeded its authority. We include both facts and score it lower for that reason.",
+      "entityIds": [
+        "carnival_corporation",
+        "primo_brands",
+        "shein",
+        "arrowhead_water",
+        "carnival_cruise_line"
+      ]
     }
   ]
 }
