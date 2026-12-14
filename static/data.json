@@ -48088,6 +48088,101 @@
         }
       ],
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "exactech",
+      "avoid": "Exactech",
+      "ownership": [
+        {
+          "firmId": "tpg_capital",
+          "stake": "post_bankrupt",
+          "since": "2018"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "TPG took Exactech private in 2018. Exactech filed Chapter 11 in Delaware on 29 October 2024, saying liabilities from implant-recall litigation were unsustainable (MedTech Dive; Insurance Journal). In February 2026 the trustee of the Exactech Settlement Trust sued TPG, alleging it used the bankruptcy and fraudulent transfers to dodge liability; these are unproven allegations (Bloomberg Law). Exactech recalled knee and hip implants in 2021 and 2022 because defective packaging lacked an oxygen barrier, exposing components to oxidation; about 2,600 patients had sued by the time of the bankruptcy filing, claims the company disputes (Insurance Journal).",
+      "blurb": "Maker of hip, knee and shoulder replacement implants.",
+      "harms": [
+        "extraction_general",
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "TPG took Exactech private in 2018. Exactech filed Chapter 11 in Delaware on 29 October 2024, saying liabilities from implant-recall litigation were unsustainable (MedTech Dive; Insurance Journal). In February 2026 the trustee of the Exactech Settlement Trust sued TPG, alleging it used the bankruptcy and fraudulent transfers to dodge liability; these are unproven allegations (Bloomberg Law).",
+          "sourceUrl": "https://news.bloomberglaw.com/esg/tpg-hit-with-1-billion-fraud-lawsuit-over-exactech-bankruptcy",
+          "date": "2024-10"
+        },
+        {
+          "tag": "health_general",
+          "text": "Exactech recalled knee and hip implants in 2021 and 2022 because defective packaging lacked an oxygen barrier, exposing components to oxidation; about 2,600 patients had sued by the time of the bankruptcy filing, claims the company disputes (Insurance Journal).",
+          "sourceUrl": "https://amp.insurancejournal.com/news/southeast/2024/10/31/799287.htm",
+          "date": "2022"
+        }
+      ],
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "genesiscare",
+      "avoid": "GenesisCare",
+      "ownership": [
+        {
+          "firmId": "kkr",
+          "stake": "post_bankrupt",
+          "since": "2012"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "KKR first invested in GenesisCare in 2012, sold out in 2016 and bought back a minority stake in 2018. The KKR-backed company bought US chain 21st Century Oncology in 2020, taking on more debt, and filed Chapter 11 in Texas on 1 June 2023 with about $1.7 billion of debt, seeking to sell its US business (BNN Bloomberg; Law360).",
+      "blurb": "Operator of cancer, radiation oncology and cardiology treatment centres.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "KKR first invested in GenesisCare in 2012, sold out in 2016 and bought back a minority stake in 2018. The KKR-backed company bought US chain 21st Century Oncology in 2020, taking on more debt, and filed Chapter 11 in Texas on 1 June 2023 with about $1.7 billion of debt, seeking to sell its US business (BNN Bloomberg; Law360).",
+          "sourceUrl": "https://www.bnnbloomberg.ca/genesiscare-files-bankruptcy-with-plans-to-sell-us-business-1.1927933",
+          "date": "2023-06",
+          "amountUsd": 1700000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court, S.D. Tex."
+        }
+      ],
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "benefytt_technologies",
+      "avoid": "Benefytt Technologies",
+      "ownership": [
+        {
+          "firmId": "madison_dearborn_partners",
+          "stake": "post_bankrupt",
+          "since": "2020"
+        }
+      ],
+      "cat": "finance",
+      "alts": [],
+      "why": "Madison Dearborn Partners acquired Benefytt in August 2020. In August 2022 the FTC required Benefytt to pay $100 million in refunds over sham health plans, conduct the company says predates the buyout. Benefytt filed Chapter 11 in May 2023; the confirmed plan left Madison Dearborn and lenders in control over creditor objections (FTC; Bloomberg Law).",
+      "blurb": "Online distributor of health and supplemental insurance plans, renamed Blue Lantern in 2023.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Madison Dearborn Partners acquired Benefytt in August 2020. In August 2022 the FTC required Benefytt to pay $100 million in refunds over sham health plans, conduct the company says predates the buyout. Benefytt filed Chapter 11 in May 2023; the confirmed plan left Madison Dearborn and lenders in control over creditor objections (FTC; Bloomberg Law).",
+          "sourceUrl": "https://news.bloomberglaw.com/bankruptcy-law/madison-dearborn-backed-benefytt-wins-bankruptcy-plan-approval-1",
+          "date": "2023-05",
+          "actor": "FTC"
+        }
+      ],
+      "addedAt": "2026-12-14"
     }
   ]
 }

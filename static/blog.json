@@ -3608,6 +3608,22 @@
         "arrowhead_water",
         "carnival_cruise_line"
       ]
+    },
+    {
+      "id": "2026-12-14-pesp_bankruptcy_tracker",
+      "date": "2026-12-14",
+      "title": "Three buyouts that ended in Chapter 11: implants, cancer care, insurance",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "This run adds Exactech, GenesisCare and Benefytt, three private-equity-backed health and insurance names that went through bankruptcy.",
+      "body": "Three companies tied to private equity, each touching patients or policyholders, ended up in Chapter 11.\n\nExactech, taken private by TPG in 2018, filed in October 2024 amid litigation over recalled knee and hip implants. About 2,600 patients had sued; the company disputes the claims. A settlement trust sued TPG in February 2026, alleging the bankruptcy was used to dodge liability. Those allegations are unproven.\n\nGenesisCare, backed by KKR, added debt when it bought 21st Century Oncology and filed in June 2023 owing about $1.7 billion.\n\nBenefytt, bought by Madison Dearborn in 2020, was ordered in 2022 to refund $100 million over sham health plans, conduct it says predates the buyout. It filed in 2023, and Madison Dearborn and lenders kept control.",
+      "entityIds": [
+        "benefytt_technologies",
+        "exactech",
+        "genesiscare"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
