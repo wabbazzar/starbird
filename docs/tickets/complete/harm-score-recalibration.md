@@ -3,7 +3,7 @@
 **Created:** 2026-09-02
 **Owner:** Wesley
 **Assignee:** Claude
-**Status:** Built 2026-09-02 — all six phases done, uncommitted. Open for tuning (see "Open for iteration").
+**Status:** Built 2026-09-02 — all six phases done, committed (scripts in `f1c1237`). Open for tuning (see "Open for iteration").
 
 ---
 
