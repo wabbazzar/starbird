@@ -21431,6 +21431,108 @@
         }
       ],
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "charlotte_russe",
+      "name": "Charlotte Russe",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Private-equity firm Advent International bought Charlotte Russe in 2009 for $380 million. The chain filed Chapter 11 in February 2019 with about 8,700 employees, most part-time, and by March 2019 was liquidating all stores after SB360 Capital Partners won the assets at auction for $160 million (Fortune; CBS News). The court approved $559,000 in executive retention bonuses during the shutdown while severance is rarely paid in such cases. Quest: extraction_general.",
+      "blurb": "Fast-fashion apparel retailer for young women, formerly with mall stores nationwide.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Chapter 11 (2019-02)",
+      "harmScore": 58,
+      "source": "https://fortune.com/2019/02/04/charlotte-russe-bankruptcy/",
+      "cats": [
+        "retail"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Private-equity firm Advent International bought Charlotte Russe in 2009 for $380 million. The chain filed Chapter 11 in February 2019 with about 8,700 employees, most part-time, and by March 2019 was liquidating all stores after SB360 Capital Partners won the assets at auction for $160 million (Fortune; CBS News). The court approved $559,000 in executive retention bonuses during the shutdown while severance is rarely paid in such cases.",
+          "date": "2019-02",
+          "amountUsd": 380000000,
+          "amountKind": "deal",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://fortune.com/2019/02/04/charlotte-russe-bankruptcy/"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "scope": "single_company",
+      "role": "actor"
+    },
+    {
+      "id": "linens_n_things",
+      "name": "Linens 'n Things",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Apollo Management bought Linens 'n Things for $1.3 billion in February 2006, financed with heavy debt (NYU Stern case study; CNN). The chain filed Chapter 11 on 2 May 2008, closed 120 stores at once, then liquidated all 589 stores by late 2008, with liquidators buying the name in 2009. Quest: extraction_general.",
+      "blurb": "Home-goods retailer selling bedding, bath and housewares; now a revived brand name.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Chapter 11 (2008-05)",
+      "harmScore": 60,
+      "source": "https://pages.stern.nyu.edu/~igiddy/cases/linens.htm",
+      "cats": [
+        "home"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Apollo Management bought Linens 'n Things for $1.3 billion in February 2006, financed with heavy debt (NYU Stern case study; CNN). The chain filed Chapter 11 on 2 May 2008, closed 120 stores at once, then liquidated all 589 stores by late 2008, with liquidators buying the name in 2009.",
+          "date": "2008-05",
+          "amountUsd": 1300000000,
+          "amountKind": "deal",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://pages.stern.nyu.edu/~igiddy/cases/linens.htm"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "scope": "single_company",
+      "role": "actor"
+    },
+    {
+      "id": "rue21",
+      "name": "rue21",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Apax Partners took rue21 private in 2013 in a deal reported at roughly $1.1 billion; the company carried almost $1 billion of debt and announced about 400 store closures in April 2017 before filing Chapter 11 on 16 May 2017, with lenders taking most of the equity (Fortune; Retail Dive). It filed again on 1 May 2024 and closed all of its remaining roughly 540 stores (Retail Dive; court filings as reported). Quest: extraction_general.",
+      "blurb": "Value-priced teen apparel retailer operating mall and strip-center stores.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Chapter 11 (2017-05)",
+      "harmScore": 60,
+      "source": "https://fortune.com/2017/05/16/teen-fashion-retailer-rue21-chapter-11-bankruptcy/",
+      "cats": [
+        "retail"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Apax Partners took rue21 private in 2013 in a deal reported at roughly $1.1 billion; the company carried almost $1 billion of debt and announced about 400 store closures in April 2017 before filing Chapter 11 on 16 May 2017, with lenders taking most of the equity (Fortune; Retail Dive). It filed again on 1 May 2024 and closed all of its remaining roughly 540 stores (Retail Dive; court filings as reported).",
+          "date": "2017-05",
+          "amountUsd": 1000000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://fortune.com/2017/05/16/teen-fashion-retailer-rue21-chapter-11-bankruptcy/"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "scope": "single_company",
+      "role": "actor"
     }
   ],
   "brands": [
@@ -48183,6 +48285,99 @@
         }
       ],
       "addedAt": "2026-12-14"
+    },
+    {
+      "id": "charlotte_russe",
+      "avoid": "Charlotte Russe",
+      "ownership": [
+        {
+          "firmId": "charlotte_russe",
+          "stake": "majority",
+          "since": "2009"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Private-equity firm Advent International bought Charlotte Russe in 2009 for $380 million. The chain filed Chapter 11 in February 2019 with about 8,700 employees, most part-time, and by March 2019 was liquidating all stores after SB360 Capital Partners won the assets at auction for $160 million (Fortune; CBS News). The court approved $559,000 in executive retention bonuses during the shutdown while severance is rarely paid in such cases.",
+      "blurb": "Fast-fashion apparel retailer for young women, formerly with mall stores nationwide.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Private-equity firm Advent International bought Charlotte Russe in 2009 for $380 million. The chain filed Chapter 11 in February 2019 with about 8,700 employees, most part-time, and by March 2019 was liquidating all stores after SB360 Capital Partners won the assets at auction for $160 million (Fortune; CBS News). The court approved $559,000 in executive retention bonuses during the shutdown while severance is rarely paid in such cases.",
+          "date": "2019-02",
+          "amountUsd": 380000000,
+          "amountKind": "deal",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://fortune.com/2019/02/04/charlotte-russe-bankruptcy/"
+        }
+      ],
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "linens_n_things",
+      "avoid": "Linens 'n Things",
+      "ownership": [
+        {
+          "firmId": "linens_n_things",
+          "stake": "majority",
+          "since": "2006"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "Apollo Management bought Linens 'n Things for $1.3 billion in February 2006, financed with heavy debt (NYU Stern case study; CNN). The chain filed Chapter 11 on 2 May 2008, closed 120 stores at once, then liquidated all 589 stores by late 2008, with liquidators buying the name in 2009.",
+      "blurb": "Home-goods retailer selling bedding, bath and housewares; now a revived brand name.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Apollo Management bought Linens 'n Things for $1.3 billion in February 2006, financed with heavy debt (NYU Stern case study; CNN). The chain filed Chapter 11 on 2 May 2008, closed 120 stores at once, then liquidated all 589 stores by late 2008, with liquidators buying the name in 2009.",
+          "date": "2008-05",
+          "amountUsd": 1300000000,
+          "amountKind": "deal",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://pages.stern.nyu.edu/~igiddy/cases/linens.htm"
+        }
+      ],
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "rue21",
+      "avoid": "rue21",
+      "ownership": [
+        {
+          "firmId": "rue21",
+          "stake": "majority",
+          "since": "2013"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Apax Partners took rue21 private in 2013 in a deal reported at roughly $1.1 billion; the company carried almost $1 billion of debt and announced about 400 store closures in April 2017 before filing Chapter 11 on 16 May 2017, with lenders taking most of the equity (Fortune; Retail Dive). It filed again on 1 May 2024 and closed all of its remaining roughly 540 stores (Retail Dive; court filings as reported).",
+      "blurb": "Value-priced teen apparel retailer operating mall and strip-center stores.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Apax Partners took rue21 private in 2013 in a deal reported at roughly $1.1 billion; the company carried almost $1 billion of debt and announced about 400 store closures in April 2017 before filing Chapter 11 on 16 May 2017, with lenders taking most of the equity (Fortune; Retail Dive). It filed again on 1 May 2024 and closed all of its remaining roughly 540 stores (Retail Dive; court filings as reported).",
+          "date": "2017-05",
+          "amountUsd": 1000000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://fortune.com/2017/05/16/teen-fashion-retailer-rue21-chapter-11-bankruptcy/"
+        }
+      ],
+      "addedAt": "2026-12-15"
     }
   ]
 }

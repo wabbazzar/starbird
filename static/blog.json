@@ -3624,6 +3624,22 @@
         "genesiscare"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-15-pesp_bankruptcy_tracker",
+      "date": "2026-12-15",
+      "title": "Three retailers that PE debt left liquidated or gutted",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Charlotte Russe, Linens 'n Things and rue21 were each bought by private-equity sponsors and later went through bankruptcy, in two cases ending in mass store closures. Their histories show what leveraged ownership can cost workers and shoppers.",
+      "body": "Charlotte Russe, Linens 'n Things and rue21 are mall-era retail names with the same backstory: a private-equity buyout, then Chapter 11.\n\nAdvent International bought Charlotte Russe in 2009 for $380 million. When it filed in February 2019 it had about 8,700 employees, mostly part-time, and by March it was liquidating every store after SB360 Capital Partners won the assets at auction for $160 million.\n\nApollo paid $1.3 billion for Linens 'n Things in 2006. It filed in May 2008, closed 120 stores at once, and shut all 589 by year-end, with liquidators buying the name in 2009.\n\nApax took rue21 private in 2013 and the company carried almost $1 billion of debt when it filed in May 2017. Lenders took most of the equity. A second filing in May 2024 ended with its remaining roughly 540 stores closed.\n\nThe common thread is a sponsor-sized debt load placed on a consumer retailer, with store workers bearing the closures. Sources: Fortune, CBS News, NYU Stern, Retail Dive.",
+      "entityIds": [
+        "charlotte_russe",
+        "linens_n_things",
+        "rue21"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
