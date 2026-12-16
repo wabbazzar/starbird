@@ -3640,6 +3640,23 @@
         "rue21"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-16-pesp_bankruptcy_tracker",
+      "date": "2026-12-16",
+      "title": "Three leveraged owners, three trips to Chapter 11",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "A truck-wheel maker, an IT services firm and a data-center operator, each private-equity backed, all ended up in bankruptcy court between 2023 and 2024.",
+      "body": "This run followed private-equity ownership into bankruptcy court and added three companies.\n\nCVC Capital Partners took ConvergeOne private for $1.8 billion in 2019. In April 2024 the IT services firm filed for Chapter 11 with a plan to cut about $1.6 billion of debt, and its finance chief pointed to a capital structure that had become unsustainable.\n\nCyxtera, assembled when BC Partners and Medina Capital bought CenturyLink's data centers, filed in June 2023 with roughly $1 billion in debt. Brookfield later bought its data centers for $775 million.\n\nAccuride, owned by Crestview Partners since 2016, filed for its U.S. operations in October 2024. Higher costs, supply-chain trouble and a freight slump figured in the reporting, so leverage is only part of that story.",
+      "entityIds": [
+        "crestview_partners",
+        "accuride",
+        "convergeone",
+        "cyxtera"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

@@ -21533,6 +21533,35 @@
       "addedAt": "2026-12-15",
       "scope": "single_company",
       "role": "actor"
+    },
+    {
+      "id": "crestview_partners",
+      "name": "Crestview Partners",
+      "aum": "$9B",
+      "aumVal": 9,
+      "summary": "New York private-equity firm founded in 2004. Crestview took Accuride private in 2016; the wheel maker's U.S. entities filed for Chapter 11 in Delaware in October 2024 with liabilities reported between $500 million and $1 billion, during a freight-industry recession, after Crestview had injected funds and tried unsuccessfully to sell the business. The record rests on this one portfolio company (FleetOwner, Transport Topics).",
+      "blurb": "New York private-equity firm that buys and invests in middle-market companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Accuride (2024)",
+      "harmScore": 56,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://www.fleetowner.com/equipment/article/55234732/wheel-maker-accuride-files-for-bankruptcy-for-us-operations",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Crestview took Accuride private in 2016; the wheel maker's U.S. entities filed for Chapter 11 in Delaware in October 2024 with liabilities reported between $500 million and $1 billion, during a freight-industry recession, after Crestview had injected funds and tried unsuccessfully to sell the business.",
+          "date": "2024-10",
+          "sourceUrl": "https://www.fleetowner.com/equipment/article/55234732/wheel-maker-accuride-files-for-bankruptcy-for-us-operations"
+        }
+      ],
+      "addedAt": "2026-12-16"
     }
   ],
   "brands": [
@@ -48378,6 +48407,94 @@
         }
       ],
       "addedAt": "2026-12-15"
+    },
+    {
+      "id": "accuride",
+      "avoid": "Accuride",
+      "ownership": [
+        {
+          "firmId": "crestview_partners",
+          "stake": "majority",
+          "since": "2016"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "Accuride, which Crestview Partners took private in 2016, filed for Chapter 11 for its U.S. operations in Delaware in October 2024, with liabilities reported between $500 million and $1 billion (FleetOwner; Bloomberg). Reporting cites higher input costs, supply-chain problems, a freight recession and a 2018 German acquisition; a sale effort found no acceptable offer before the filing.",
+      "blurb": "Maker of wheels and wheel-end components for commercial trucks.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Accuride, which Crestview Partners took private in 2016, filed for Chapter 11 for its U.S. operations in Delaware in October 2024, with liabilities reported between $500 million and $1 billion (FleetOwner; Bloomberg). Reporting cites higher input costs, supply-chain problems, a freight recession and a 2018 German acquisition; a sale effort found no acceptable offer before the filing.",
+          "date": "2024-10",
+          "sourceUrl": "https://www.fleetowner.com/equipment/article/55234732/wheel-maker-accuride-files-for-bankruptcy-for-us-operations"
+        }
+      ],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "convergeone",
+      "avoid": "C1 (ConvergeOne)",
+      "ownership": [
+        {
+          "firmId": "cvc_capital_partners",
+          "stake": "majority",
+          "since": "2019"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "CVC Capital Partners bought ConvergeOne in a $1.8 billion take-private in 2019. The IT services company filed for Chapter 11 in Texas on April 4, 2024 with a plan to cut about $1.6 billion of debt; its CFO blamed a highly leveraged capital structure that had become unsustainable (Bloomberg Law, Star Tribune).",
+      "blurb": "IT services provider for cloud, collaboration and contact-center systems.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "CVC Capital Partners bought ConvergeOne in a $1.8 billion take-private in 2019. The IT services company filed for Chapter 11 in Texas on April 4, 2024 with a plan to cut about $1.6 billion of debt; its CFO blamed a highly leveraged capital structure that had become unsustainable (Bloomberg Law, Star Tribune).",
+          "date": "2024-04",
+          "amountUsd": 1600000000,
+          "amountKind": "debt",
+          "sourceUrl": "https://news.bloomberglaw.com/bankruptcy-law/cvc-backed-cloud-computing-firm-convergeone-files-for-bankruptcy"
+        }
+      ],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "cyxtera",
+      "avoid": "Cyxtera",
+      "ownership": [
+        {
+          "firmId": "bc_partners",
+          "stake": "majority",
+          "since": "2017"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Cyxtera, the data-center company formed in 2017 when BC Partners and Medina Capital bought CenturyLink's data-center portfolio, filed for Chapter 11 in New Jersey in June 2023 carrying roughly $1 billion in debt. Its data centers were sold to Brookfield for $775 million (Data Center Dynamics, Davis Polk).",
+      "blurb": "Operated colocation data centers for enterprise customers.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Cyxtera, the data-center company formed in 2017 when BC Partners and Medina Capital bought CenturyLink's data-center portfolio, filed for Chapter 11 in New Jersey in June 2023 carrying roughly $1 billion in debt. Its data centers were sold to Brookfield for $775 million (Data Center Dynamics, Davis Polk).",
+          "date": "2023-06",
+          "amountUsd": 1000000000,
+          "amountKind": "debt",
+          "sourceUrl": "https://www.datacenterdynamics.com/en/news/data-center-colocation-company-cyxtera-files-for-chapter-11"
+        }
+      ],
+      "addedAt": "2026-12-16"
     }
   ]
 }
