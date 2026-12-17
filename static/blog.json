@@ -3657,6 +3657,22 @@
         "cyxtera"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-17-pesp_bankruptcy_tracker",
+      "date": "2026-12-17",
+      "title": "Three buyout-era collapses: a gym chain and two grocers",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "A gym chain and two regional grocers all went through Chapter 11 after leveraged buyouts. Each shows how sponsor-era debt lands on customers, stores and staff.",
+      "body": "24 Hour Fitness was bought in 2014 by AEA Investors, Ontario Teachers' and other investors for $1.85 billion. It filed Chapter 11 in June 2020 seeking to restructure about $1.4 billion of debt and planned to close roughly 135 of its 445 US gyms, per Bloomberg and Law360.\n\nSoutheastern Grocers, parent of Winn-Dixie, Harveys and BI-LO, was assembled by Lone Star Funds in 2013. It filed in March 2018, announced 94 store closures and exited with 575 stores, down from 704. Press accounts criticize the dividends and fees Lone Star took while the chain struggled; that is reported criticism rather than a court finding.\n\nTops Markets was bought by Morgan Stanley's private equity arm in 2007. It blamed debt from that buyout and later transactions for its February 2018 filing and cut about $445 million of debt on exit. A trustee's suit over pre-bankruptcy dividends is still allegation only.\n\nThe common thread is sponsor-era leverage that outlasted the sponsor's attention, with the cost falling on closed stores and displaced workers.",
+      "entityIds": [
+        "24_hour_fitness",
+        "southeastern_grocers",
+        "tops_markets"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

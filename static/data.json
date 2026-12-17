@@ -21562,6 +21562,106 @@
         }
       ],
       "addedAt": "2026-12-16"
+    },
+    {
+      "id": "24_hour_fitness",
+      "name": "24 Hour Fitness",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "AEA Investors, Ontario Teachers' and other investors paid $1.85 billion for 24 Hour Fitness in 2014 (Bloomberg). The chain filed Chapter 11 in Delaware on 15 June 2020 seeking to restructure about $1.4 billion of debt, and planned to permanently close roughly 135 of its 445 US gyms (Law360; Bloomberg). Its plan eliminated about $1.2 billion of funded debt on emerging in December 2020 (S&P Global; Financier Worldwide). Quest: extraction_general.",
+      "blurb": "Operator of membership gym chain with clubs across the United States.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Chapter 11 (2020-06)",
+      "harmScore": 60,
+      "source": "https://www.bloomberg.com/news/articles/2020-06-15/24-hour-fitness-files-bankruptcy-amid-onslaught-of-gym-closures",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "AEA Investors, Ontario Teachers' and other investors paid $1.85 billion for 24 Hour Fitness in 2014 (Bloomberg). The chain filed Chapter 11 in Delaware on 15 June 2020 seeking to restructure about $1.4 billion of debt, and planned to permanently close roughly 135 of its 445 US gyms (Law360; Bloomberg). Its plan eliminated about $1.2 billion of funded debt on emerging in December 2020 (S&P Global; Financier Worldwide).",
+          "date": "2020-06",
+          "amountUsd": 1400000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2020-06-15/24-hour-fitness-files-bankruptcy-amid-onslaught-of-gym-closures"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "scope": "single_company",
+      "role": "actor"
+    },
+    {
+      "id": "southeastern_grocers",
+      "name": "Southeastern Grocers",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Lone Star Funds created Southeastern Grocers in September 2013 as the parent of BI-LO, Harveys and Winn-Dixie, and has been criticized for taking dividends and management fees from the company while it struggled (Wikipedia summary of press reports; treat as reported criticism). The chain filed Chapter 11 in Delaware in March 2018, announced 94 store closures, and exited with 575 stores in seven states, down from 704 (Fortune; CNBC; Supermarket News). Quest: extraction_general.",
+      "blurb": "Supermarket operator running Winn-Dixie, Harveys and formerly BI-LO stores in the Southeast.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Chapter 11 (2018-03)",
+      "harmScore": 60,
+      "source": "https://www.cnbc.com/2018/03/27/winn-dixie-operator-southeastern-grocers-files-for-bankruptcy-protection.html",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Lone Star Funds created Southeastern Grocers in September 2013 as the parent of BI-LO, Harveys and Winn-Dixie, and has been criticized for taking dividends and management fees from the company while it struggled (Wikipedia summary of press reports; treat as reported criticism). The chain filed Chapter 11 in Delaware in March 2018, announced 94 store closures, and exited with 575 stores in seven states, down from 704 (Fortune; CNBC; Supermarket News).",
+          "date": "2018-03",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://www.cnbc.com/2018/03/27/winn-dixie-operator-southeastern-grocers-files-for-bankruptcy-protection.html"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "scope": "single_company",
+      "role": "actor"
+    },
+    {
+      "id": "tops_markets",
+      "name": "Tops Markets",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Morgan Stanley's private equity arm bought Tops Markets in 2007, and the Buffalo-area grocer filed Chapter 11 in February 2018 blaming unsustainable debt from that buyout and later transactions (Retail Dive; Bloomberg Law). It exited in November 2018 having cut debt by about $445 million (Chain Store Age). A litigation trustee later sued Morgan Stanley over pre-bankruptcy dividends; the suit survived a motion to dismiss in 2022, and its claims are allegations, not findings. Quest: extraction_general.",
+      "blurb": "Regional supermarket chain operating Tops Friendly Markets in New York, Pennsylvania and Vermont.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Chapter 11 (2018-02)",
+      "harmScore": 60,
+      "source": "https://www.retaildive.com/news/tops-markets-files-for-chapter-11/517725",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Morgan Stanley's private equity arm bought Tops Markets in 2007, and the Buffalo-area grocer filed Chapter 11 in February 2018 blaming unsustainable debt from that buyout and later transactions (Retail Dive; Bloomberg Law). It exited in November 2018 having cut debt by about $445 million (Chain Store Age). A litigation trustee later sued Morgan Stanley over pre-bankruptcy dividends; the suit survived a motion to dismiss in 2022, and its claims are allegations, not findings.",
+          "date": "2018-02",
+          "amountUsd": 445000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://www.retaildive.com/news/tops-markets-files-for-chapter-11/517725"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "scope": "single_company",
+      "role": "actor"
     }
   ],
   "brands": [
@@ -48495,6 +48595,97 @@
         }
       ],
       "addedAt": "2026-12-16"
+    },
+    {
+      "id": "24_hour_fitness",
+      "avoid": "24 Hour Fitness",
+      "ownership": [
+        {
+          "firmId": "24_hour_fitness",
+          "stake": "majority",
+          "since": "2014"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "AEA Investors, Ontario Teachers' and other investors paid $1.85 billion for 24 Hour Fitness in 2014 (Bloomberg). The chain filed Chapter 11 in Delaware on 15 June 2020 seeking to restructure about $1.4 billion of debt, and planned to permanently close roughly 135 of its 445 US gyms (Law360; Bloomberg). Its plan eliminated about $1.2 billion of funded debt on emerging in December 2020 (S&P Global; Financier Worldwide).",
+      "blurb": "Membership gym chain offering clubs, classes and personal training.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "AEA Investors, Ontario Teachers' and other investors paid $1.85 billion for 24 Hour Fitness in 2014 (Bloomberg). The chain filed Chapter 11 in Delaware on 15 June 2020 seeking to restructure about $1.4 billion of debt, and planned to permanently close roughly 135 of its 445 US gyms (Law360; Bloomberg). Its plan eliminated about $1.2 billion of funded debt on emerging in December 2020 (S&P Global; Financier Worldwide).",
+          "date": "2020-06",
+          "amountUsd": 1400000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2020-06-15/24-hour-fitness-files-bankruptcy-amid-onslaught-of-gym-closures"
+        }
+      ],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "southeastern_grocers",
+      "avoid": "Southeastern Grocers",
+      "ownership": [
+        {
+          "firmId": "southeastern_grocers",
+          "stake": "majority",
+          "since": "2013"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Lone Star Funds created Southeastern Grocers in September 2013 as the parent of BI-LO, Harveys and Winn-Dixie, and has been criticized for taking dividends and management fees from the company while it struggled (Wikipedia summary of press reports; treat as reported criticism). The chain filed Chapter 11 in Delaware in March 2018, announced 94 store closures, and exited with 575 stores in seven states, down from 704 (Fortune; CNBC; Supermarket News).",
+      "blurb": "Supermarket group operating Winn-Dixie and Harveys grocery stores.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Lone Star Funds created Southeastern Grocers in September 2013 as the parent of BI-LO, Harveys and Winn-Dixie, and has been criticized for taking dividends and management fees from the company while it struggled (Wikipedia summary of press reports; treat as reported criticism). The chain filed Chapter 11 in Delaware in March 2018, announced 94 store closures, and exited with 575 stores in seven states, down from 704 (Fortune; CNBC; Supermarket News).",
+          "date": "2018-03",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://www.cnbc.com/2018/03/27/winn-dixie-operator-southeastern-grocers-files-for-bankruptcy-protection.html"
+        }
+      ],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "tops_markets",
+      "avoid": "Tops Markets",
+      "ownership": [
+        {
+          "firmId": "tops_markets",
+          "stake": "majority",
+          "since": "2007"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Morgan Stanley's private equity arm bought Tops Markets in 2007, and the Buffalo-area grocer filed Chapter 11 in February 2018 blaming unsustainable debt from that buyout and later transactions (Retail Dive; Bloomberg Law). It exited in November 2018 having cut debt by about $445 million (Chain Store Age). A litigation trustee later sued Morgan Stanley over pre-bankruptcy dividends; the suit survived a motion to dismiss in 2022, and its claims are allegations, not findings.",
+      "blurb": "Regional supermarket chain operating Tops Friendly Markets stores.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Morgan Stanley's private equity arm bought Tops Markets in 2007, and the Buffalo-area grocer filed Chapter 11 in February 2018 blaming unsustainable debt from that buyout and later transactions (Retail Dive; Bloomberg Law). It exited in November 2018 having cut debt by about $445 million (Chain Store Age). A litigation trustee later sued Morgan Stanley over pre-bankruptcy dividends; the suit survived a motion to dismiss in 2022, and its claims are allegations, not findings.",
+          "date": "2018-02",
+          "amountUsd": 445000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court",
+          "sourceUrl": "https://www.retaildive.com/news/tops-markets-files-for-chapter-11/517725"
+        }
+      ],
+      "addedAt": "2026-12-17"
     }
   ]
 }
