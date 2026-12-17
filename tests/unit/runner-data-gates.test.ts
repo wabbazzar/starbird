@@ -80,6 +80,8 @@ for a in "$@"; do if [ "$a" = --dangerously-skip-permissions ]; then
 fi; done
 echo '{"result":"stub","total_cost_usd":0.1,"usage":{}}'
 `, 0o755);
+	// land.sh stand-in: the fixture's bare remote has no PRs, so publish straight to it.
+	put(join(bin, 'land.sh'), '#!/bin/bash\nexec git push\n', 0o755);
 	put(join(bin, 'log_event.sh'), `#!/bin/bash\necho "$*" >> "${events}"\n`, 0o755);
 	put(join(bin, 'notify.sh'), `#!/bin/bash\necho "$1" >> "${titles}"\necho "$2" >> "${bodies}"\nexit ${o.notifyFails ? 1 : 0}\n`, 0o755);
 	const script = join(d, 'runner.sh');
@@ -94,7 +96,7 @@ echo '{"result":"stub","total_cost_usd":0.1,"usage":{}}'
 	return (gate: Gate = {}, mode = 'daily') => {
 		for (const f of [events, titles, bodies]) rmSync(f, { force: true });
 		const env: NodeJS.ProcessEnv = {
-			...process.env, ...GIT_ENV, PATH: `${bin}:${process.env.PATH}`,
+			...process.env, ...GIT_ENV, PATH: `${bin}:${process.env.PATH}`, LAND_CMD: join(bin, 'land.sh'),
 			CLAUDE_BIN: join(bin, 'claude'), FORCE_STRATEGY: 'stub_strategy', TARGET_PAIRS: '1',
 			GATE_OUT: gate.out ?? '', GATE_RC: String(gate.rc ?? 0)
 		};

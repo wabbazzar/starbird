@@ -61,7 +61,11 @@ auth_expired() {
 $(tail -5 "$LOG_FILE" 2>/dev/null)" || true
   exit 2
 }
-# Rejected/failed `git push`: fail the run honestly. A run is only a success
+# main only accepts commits that passed the PR gate, so publishing goes through
+# the hub's land.sh: PR, checks, fast-forward. It exits 0 once main has the commit.
+LAND="${LAND_CMD:-/home/wabbazzar/code/wabbazzar-ice/scripts/land.sh}"
+
+# Rejected/failed publish: fail the run honestly. A run is only a success
 # if its commit reached the remote. Keeps the local commit (no reset/force),
 # logs bounded + credential-scrubbed git stderr, emits exactly one job.end
 # (status=fail reason=push_failed stage=<stage>), pages once, and exits with
@@ -172,7 +176,7 @@ if ! grep -qxF '.worktrees/' .gitignore 2>/dev/null; then
   git commit -m "chore: gitignore .worktrees/ (runner self-repair)
 
 Co-Authored-By: Starbird Runner <noreply@anthropic.com>" >> "$LOG_FILE" 2>&1 || true
-  push_rc=0; push_out="$(git push 2>&1)" || push_rc=$?
+  push_rc=0; push_out="$("$LAND" 2>&1)" || push_rc=$?
   printf '%s\n' "$push_out" >> "$LOG_FILE"
   [ "$push_rc" -eq 0 ] || push_failed gitignore_repair "$push_rc" "$push_out"
   echo "[starbird-runner] committed + pushed .gitignore patch" >> "$LOG_FILE"
@@ -438,7 +442,7 @@ refreshed: $REFRESHED_TOTAL ($REFRESHED_BRANDS_PRE brand, $REFRESHED_FIRMS_PRE f
 
 See tmp/runner-metrics-history.jsonl for observed metrics.
 Co-Authored-By: Starbird Runner <noreply@anthropic.com>" >> "$LOG_FILE" 2>&1 || true
-  push_rc=0; push_out="$(git push 2>&1)" || push_rc=$?
+  push_rc=0; push_out="$("$LAND" 2>&1)" || push_rc=$?
   printf '%s\n' "$push_out" >> "$LOG_FILE"
   [ "$push_rc" -eq 0 ] || push_failed daily_publish "$push_rc" "$push_out"
 fi

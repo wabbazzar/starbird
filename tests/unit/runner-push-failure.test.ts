@@ -90,6 +90,8 @@ main=0; for a in "$@"; do [ "$a" = --dangerously-skip-permissions ] && main=1; d
 if [ "$main" = 1 ]; then printf '{"v":%s}\\n' "$RANDOM" > static/data.json; fi
 echo '{"result":"stub","total_cost_usd":0.1,"usage":{}}'
 `, 0o755);
+  // land.sh stand-in: the fixture's bare remote has no PRs, so publish straight to it.
+  put(join(bin, 'land.sh'), '#!/bin/bash\nexec git push\n', 0o755);
   put(join(bin, 'log_event.sh'), `#!/bin/bash\necho "$*" >> "${events}"\n`, 0o755);
   put(join(bin, 'notify.sh'), `#!/bin/bash\necho "$1" >> "${notifyTitles}"\necho "$2" >> "${notifyBodies}"\n${o.notifyFails ? 'exit 1' : 'exit 0'}\n`, 0o755);
   // sed-rewritten runner copy (the three hard-coded paths)
@@ -103,7 +105,7 @@ echo '{"result":"stub","total_cost_usd":0.1,"usage":{}}'
   expect(src).toContain(`STARBIRD_DIR="${work}"`);
   expect(src).not.toMatch(/^(STARBIRD_DIR|NOTIFY|LOG_EVENT)="\/home\//m);
   const env: NodeJS.ProcessEnv = {
-    ...process.env, ...GIT_ENV, PATH: `${bin}:${process.env.PATH}`,
+    ...process.env, ...GIT_ENV, PATH: `${bin}:${process.env.PATH}`, LAND_CMD: join(bin, 'land.sh'),
     CLAUDE_BIN: join(bin, 'claude'), FORCE_STRATEGY: 'stub_strategy', TARGET_PAIRS: '1',
   };
   delete env.QUARTET_NOTIFY_CMD;
