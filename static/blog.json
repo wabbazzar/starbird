@@ -3673,6 +3673,24 @@
         "tops_markets"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-18-pesp_bankruptcy_tracker",
+      "date": "2026-12-18",
+      "title": "Three private-equity-backed companies that ended in Chapter 11",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "A battery maker, a work-shoe company and a tour-boat operator each filed for bankruptcy under private-equity backing. City Cruises is the one you might book.",
+      "body": "This run follows private-equity-backed companies into bankruptcy court. Trilantic North America and Energy Impact Partners took a controlling stake in Powin, a battery-storage maker, in 2021. Powin filed for Chapter 11 in June 2025 with $300 million in reported debt, after warning of 250 potential layoffs in Oregon.\n\nCCMP Capital bought Shoes For Crews, known for slip-resistant work shoes, in 2015. The company filed in April 2024 with about $480 million in funded debt.\n\nCrestview Partners acquired Hornblower, parent of City Cruises, in 2018. Hornblower filed in February 2024 and suspended its American Queen Voyages river line, with 508 jobs lost. It was Crestview's second portfolio bankruptcy that year, after wheel maker Accuride. Crestview kept a significant minority stake in the reorganized company.",
+      "entityIds": [
+        "ccmp_capital",
+        "trilantic_north_america",
+        "city_cruises",
+        "powin",
+        "shoes_for_crews"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

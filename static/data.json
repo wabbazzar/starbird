@@ -21539,13 +21539,13 @@
       "name": "Crestview Partners",
       "aum": "$9B",
       "aumVal": 9,
-      "summary": "New York private-equity firm founded in 2004. Crestview took Accuride private in 2016; the wheel maker's U.S. entities filed for Chapter 11 in Delaware in October 2024 with liabilities reported between $500 million and $1 billion, during a freight-industry recession, after Crestview had injected funds and tried unsuccessfully to sell the business. The record rests on this one portfolio company (FleetOwner, Transport Topics).",
+      "summary": "New York private-equity firm founded in 2004. Crestview took Accuride private in 2016; the wheel maker's U.S. entities filed for Chapter 11 in Delaware in October 2024 with liabilities reported between $500 million and $1 billion, during a freight-industry recession, after Crestview had injected funds and tried unsuccessfully to sell the business. (FleetOwner, Transport Topics). Crestview Partners acquired Hornblower in 2018; the tour and ferry operator filed for Chapter 11 on Feb. 21, 2024, listing $1 billion to $10 billion in debt and planning to shed about $720 million of it (Maritime Executive). Hornblower suspended its American Queen Voyages river-cruise line in February 2024, and a state layoff notice showed 508 jobs lost (Yahoo News). Two portfolio-company bankruptcies in 2024 widen the record from one company to several.",
       "blurb": "New York private-equity firm that buys and invests in middle-market companies.",
       "brands": [],
       "layoffs": "N/A",
-      "notableBk": "Accuride (2024)",
-      "harmScore": 56,
-      "scope": "narrow",
+      "notableBk": "Accuride (2024), Hornblower (2024)",
+      "harmScore": 64,
+      "scope": "multi_company",
       "role": "owner",
       "source": "https://www.fleetowner.com/equipment/article/55234732/wheel-maker-accuride-files-for-bankruptcy-for-us-operations",
       "cats": [],
@@ -21559,9 +21559,24 @@
           "text": "Crestview took Accuride private in 2016; the wheel maker's U.S. entities filed for Chapter 11 in Delaware in October 2024 with liabilities reported between $500 million and $1 billion, during a freight-industry recession, after Crestview had injected funds and tried unsuccessfully to sell the business.",
           "date": "2024-10",
           "sourceUrl": "https://www.fleetowner.com/equipment/article/55234732/wheel-maker-accuride-files-for-bankruptcy-for-us-operations"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Crestview Partners acquired Hornblower in 2018; the tour and ferry operator filed for Chapter 11 on Feb. 21, 2024, listing $1 billion to $10 billion in debt and planning to shed about $720 million of it (Maritime Executive).",
+          "sourceUrl": "https://maritime-executive.com/article/hornblower-recapitalizes-through-bankruptcy-closing-american-queen-voyages",
+          "date": "2024-02-21",
+          "amountUsd": 720000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Hornblower suspended its American Queen Voyages river-cruise line in February 2024, and a state layoff notice showed 508 jobs lost (Yahoo News).",
+          "sourceUrl": "https://ca.news.yahoo.com/cruise-line-company-stop-north-004227712.html",
+          "date": "2024-02"
         }
       ],
-      "addedAt": "2026-12-16"
+      "addedAt": "2026-12-18"
     },
     {
       "id": "24_hour_fitness",
@@ -21662,6 +21677,76 @@
       "addedAt": "2026-12-17",
       "scope": "single_company",
       "role": "actor"
+    },
+    {
+      "id": "trilantic_north_america",
+      "name": "Trilantic North America",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Trilantic North America and Energy Impact Partners agreed in February 2021 to take a controlling stake in battery-storage maker Powin (Business Wire). Powin filed for Chapter 11 in June 2025 reporting $300 million in debt, after warning in May of 250 potential layoffs in Oregon (Private Equity Stakeholder Project, Q2 2025 review). Scored low because control was shared with co-investors and the sources tie no dividend or sale-leaseback to the failure.",
+      "blurb": "Private-equity firm that invests in business services, consumer and energy companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 50,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://www.businesswire.com/news/home/20210204005320/en/Powin-Secures-Equity-Funding-to-Accelerate-Growth-Plans",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Trilantic North America and Energy Impact Partners agreed in February 2021 to take a controlling stake in battery-storage maker Powin (Business Wire).",
+          "sourceUrl": "https://www.businesswire.com/news/home/20210204005320/en/Powin-Secures-Equity-Funding-to-Accelerate-Growth-Plans",
+          "date": "2021-02"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Powin filed for Chapter 11 in June 2025 reporting $300 million in debt, after warning in May of 250 potential layoffs in Oregon (Private Equity Stakeholder Project, Q2 2025 review).",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
+          "date": "2025-06",
+          "amountUsd": 300000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "ccmp_capital",
+      "name": "CCMP Capital",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "CCMP Capital acquired slip-resistant footwear maker Shoes For Crews in 2015; the company filed for Chapter 11 in Delaware in April 2024 with about $480 million of funded debt and liabilities of $500 million to $1 billion (Retail Dive). The record rests on this one portfolio company; no dividend or sale-leaseback is documented.",
+      "blurb": "Private-equity firm that buys middle-market consumer and industrial companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 55,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://www.retaildive.com/news/shoes-for-crews-files-chapter-11-bankruptcy/712168",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "CCMP Capital acquired slip-resistant footwear maker Shoes For Crews in 2015; the company filed for Chapter 11 in Delaware in April 2024 with about $480 million of funded debt and liabilities of $500 million to $1 billion (Retail Dive).",
+          "sourceUrl": "https://www.retaildive.com/news/shoes-for-crews-files-chapter-11-bankruptcy/712168",
+          "date": "2024-04",
+          "amountUsd": 480000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-18"
     }
   ],
   "brands": [
@@ -48686,6 +48771,117 @@
         }
       ],
       "addedAt": "2026-12-17"
+    },
+    {
+      "id": "powin",
+      "avoid": "Powin",
+      "ownership": [
+        {
+          "firmId": "trilantic_north_america",
+          "stake": "post_bankrupt",
+          "since": "2021"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Trilantic North America and Energy Impact Partners agreed in February 2021 to take a controlling stake in battery-storage maker Powin (Business Wire). Powin filed for Chapter 11 in June 2025 reporting $300 million in debt, after warning in May of 250 potential layoffs in Oregon (Private Equity Stakeholder Project, Q2 2025 review).",
+      "blurb": "Maker of battery energy storage systems for utilities and businesses.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Trilantic North America and Energy Impact Partners agreed in February 2021 to take a controlling stake in battery-storage maker Powin (Business Wire).",
+          "sourceUrl": "https://www.businesswire.com/news/home/20210204005320/en/Powin-Secures-Equity-Funding-to-Accelerate-Growth-Plans",
+          "date": "2021-02"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Powin filed for Chapter 11 in June 2025 reporting $300 million in debt, after warning in May of 250 potential layoffs in Oregon (Private Equity Stakeholder Project, Q2 2025 review).",
+          "sourceUrl": "https://pestakeholder.org/news/private-equity-backed-bankruptcies-continue-in-q2-2025/",
+          "date": "2025-06",
+          "amountUsd": 300000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "shoes_for_crews",
+      "avoid": "Shoes For Crews",
+      "ownership": [
+        {
+          "firmId": "ccmp_capital",
+          "stake": "post_bankrupt",
+          "since": "2015"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "CCMP Capital acquired slip-resistant footwear maker Shoes For Crews in 2015; the company filed for Chapter 11 in Delaware in April 2024 with about $480 million of funded debt and liabilities of $500 million to $1 billion (Retail Dive).",
+      "blurb": "Slip-resistant work shoes sold to employees and employers.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "CCMP Capital acquired slip-resistant footwear maker Shoes For Crews in 2015; the company filed for Chapter 11 in Delaware in April 2024 with about $480 million of funded debt and liabilities of $500 million to $1 billion (Retail Dive).",
+          "sourceUrl": "https://www.retaildive.com/news/shoes-for-crews-files-chapter-11-bankruptcy/712168",
+          "date": "2024-04",
+          "amountUsd": 480000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "city_cruises",
+      "avoid": "City Cruises (Hornblower)",
+      "ownership": [
+        {
+          "firmId": "crestview_partners",
+          "stake": "minority",
+          "since": "2018"
+        }
+      ],
+      "cat": "hospitality",
+      "alts": [],
+      "why": "Crestview Partners acquired Hornblower in 2018; the tour and ferry operator filed for Chapter 11 on Feb. 21, 2024, listing $1 billion to $10 billion in debt and planning to shed about $720 million of it (Maritime Executive). Hornblower suspended its American Queen Voyages river-cruise line in February 2024, and a state layoff notice showed 508 jobs lost (Yahoo News). Under the restructuring, Strategic Value Partners took majority ownership and Crestview kept a significant minority position (Paul, Weiss).",
+      "blurb": "Sightseeing, dining and private-event boat cruises.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Crestview Partners acquired Hornblower in 2018; the tour and ferry operator filed for Chapter 11 on Feb. 21, 2024, listing $1 billion to $10 billion in debt and planning to shed about $720 million of it (Maritime Executive).",
+          "sourceUrl": "https://maritime-executive.com/article/hornblower-recapitalizes-through-bankruptcy-closing-american-queen-voyages",
+          "date": "2024-02-21",
+          "amountUsd": 720000000,
+          "amountKind": "debt",
+          "actor": "U.S. Bankruptcy Court"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Hornblower suspended its American Queen Voyages river-cruise line in February 2024, and a state layoff notice showed 508 jobs lost (Yahoo News).",
+          "sourceUrl": "https://ca.news.yahoo.com/cruise-line-company-stop-north-004227712.html",
+          "date": "2024-02"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Under the restructuring, Strategic Value Partners took majority ownership and Crestview kept a significant minority position (Paul, Weiss).",
+          "sourceUrl": "https://www.paulweiss.com/insights/client-news/hornblower-group-to-be-acquired-by-svp-and-receive-new-equity-investment",
+          "date": "2024-02"
+        }
+      ],
+      "addedAt": "2026-12-18"
     }
   ]
 }
