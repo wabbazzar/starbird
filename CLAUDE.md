@@ -20,7 +20,7 @@ The runner pre-flights the `claude` OAuth session (`scripts/lib/claude-preflight
 **Data gates (daily runs).** After the schema check and before the blog append and commit, `scripts/publish-gates.py` runs `dq-check.mjs` and `verify-harm-score.py` on both `HEAD:static/data.json` and the new file. Only violations the run introduced block; ones already in `HEAD` log `WARN` (schema issues always block). A blocked run exits 1 with `job.end reason=data_gate check=<names>` and one page, leaves `static/data.json` dirty, and copies evidence to `tmp/runner-blocked/<stamp>/`. While `tmp/runner-blocked/PENDING` exists and the file differs from `HEAD`, daily runs stop with `reason=blocked_data_pending`. Clear it from the repo root:
 
 - **Discard:** `git checkout -- static/data.json`
-- **Keep:** fix `static/data.json`, run `git show HEAD:static/data.json > tmp/data-head.json && python3 scripts/publish-gates.py --baseline tmp/data-head.json`, and on exit 0 commit and push it.
+- **Keep:** fix `static/data.json`, run `git show HEAD:static/data.json > tmp/data-head.json && python3 scripts/publish-gates.py --baseline tmp/data-head.json`, and on exit 0 commit it and publish with `~/code/wabbazzar-ice/scripts/land.sh`.
 
 ### Common invocations
 
@@ -38,7 +38,7 @@ TARGET_PAIRS=10 MAX_ITERATIONS=25 MAX_SPEND_USD=120 bash scripts/run-until-full.
 ## Cron schedule (installed on wabbazzar-ice)
 
 Cron entries (still active):
-- **5:00 AM daily** — Runner (`scripts/starbird-runner.sh`), daily mode — auto-commits + pushes. Invoked via the shared `wabbazzar-ice/scripts/cron-run.sh` wrapper, not directly. *(Note: `scripts/cron-install.sh` still prints a standalone `5 7 * * *` / 7:05 AM line — that script has not been reconciled with the live crontab entry or the cron-run.sh wrapper; don't paste its output verbatim.)*
+- **5:00 AM daily** — Runner (`scripts/starbird-runner.sh`), daily mode — auto-commits, then publishes through `wabbazzar-ice/scripts/land.sh` (PR, checks, fast-forward; `LAND_CMD` overrides the path), since `main` refuses direct pushes. Invoked via the shared `wabbazzar-ice/scripts/cron-run.sh` wrapper, not directly. *(Note: `scripts/cron-install.sh` still prints a standalone `5 7 * * *` / 7:05 AM line — that script has not been reconciled with the live crontab entry or the cron-run.sh wrapper; don't paste its output verbatim.)*
 
 Systemd timers (agent infrastructure; renamed to the shipyard/spacetime theme, see `51e5da0`/`7a2d1b3`): the pre-rename display names are gone — units are named for the spacetime theme:
 - **1:00 AM daily** — Scribe (`starbird-chronicler.timer`) — doc refresh (this agent)
@@ -112,7 +112,7 @@ Backfill and audit trail:
   `docs/harm-score-recalibration-2026-09.md`.
 - `scripts/merge-duplicate-firms.mjs` — merged three duplicate firm records
   (Leonard Green ×2, Clorox ×2, George's ×2); firm count 451 → 448 at the time
-  of that merge (the runner has since added new firms; 627 as of this writing).
+  of that merge (the runner has since added new firms; 630 as of this writing).
 
 Per-cohort median `harmScore` was 60 (Apr) → 79 (Jul), i.e. rank order encoded
 *research date*. After the scope pass it is 62–70 across all cohorts;
@@ -126,7 +126,7 @@ prompt. As of 2026-12-08 the check passes: spread is 8.
 
 ## Key rule: tags need evidence
 
-Every harm tag on a brand or firm MUST have corresponding evidence in the `why` (brands) or `summary` (firms) field. Since the Phase 3 evidence backfill (`48f6736`), every firm and brand also carries a structured `evidence[]` array — one entry per tag, with `text`/`date`/`amountUsd`/`amountKind`/`actor`/`sourceUrl` — currently 627/627 firms and 897/897 brands. `scripts/dq-check.mjs` enforces tag→evidence linkage against this array (fails on any harm/align tag missing a matching `evidence.tag`) and is one of the data-quality gate commands in `.agents/gates.md`. When the runner adds a new tag to an existing entry, it must append both the prose evidence and a matching `evidence[]` entry. Note: the nightly release pass (`.agents/release.md` step 4) still only describes a `scripts/check-evidence-coverage.py` sampling check that was never written — `dq-check.mjs` has since covered that gap for any entity carrying `evidence[]`.
+Every harm tag on a brand or firm MUST have corresponding evidence in the `why` (brands) or `summary` (firms) field. Since the Phase 3 evidence backfill (`48f6736`), every firm and brand also carries a structured `evidence[]` array — one entry per tag, with `text`/`date`/`amountUsd`/`amountKind`/`actor`/`sourceUrl` — currently 630/630 firms and 900/900 brands. `scripts/dq-check.mjs` enforces tag→evidence linkage against this array (fails on any harm/align tag missing a matching `evidence.tag`) and is one of the data-quality gate commands in `.agents/gates.md`. When the runner adds a new tag to an existing entry, it must append both the prose evidence and a matching `evidence[]` entry. Note: the nightly release pass (`.agents/release.md` step 4) still only describes a `scripts/check-evidence-coverage.py` sampling check that was never written — `dq-check.mjs` has since covered that gap for any entity carrying `evidence[]`.
 
 ## `/shop` skill
 
@@ -151,7 +151,7 @@ cloners: no API keys, just `git clone` → `/shop`. Design: `docs/tickets/comple
 
 ## Deploy
 
-Push to main → GitHub Actions build + deploy to GitHub Pages (custom domain: `starbird42.com`).
+Commits land on `main` through `wabbazzar-ice/scripts/land.sh` (direct pushes are refused); a push to `main` → GitHub Actions build + deploy to GitHub Pages (custom domain: `starbird42.com`).
 
 ## Worktree hygiene — MANDATORY
 
