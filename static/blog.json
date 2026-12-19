@@ -3691,6 +3691,25 @@
         "shoes_for_crews"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-19-pesp_bankruptcy_tracker",
+      "date": "2026-12-19",
+      "title": "Three owners, three Chapter 11s: garden supply, trucking, packaging",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "BFG Supply, Quickway Transportation and Klöckner Pentaplast all filed for Chapter 11 under investment-firm owners, leaving job cuts or lenders to take over.",
+      "body": "This run traces three recent bankruptcies back to the investment firms that owned the companies.\n\nLawn-and-garden distributor BFG Supply, owned by Pamplona Capital Management since late 2021, filed in August 2026 to sell its assets. Its workforce had fallen from about 700 at its peak to 461, and the company pointed to debt-financed acquisitions it failed to integrate.\n\nIn Tennessee, private-equity owner Paladin Capital filed in January 2026 with about 912 workers across its trucking portfolio. Its carriers Quickway and Robert Bearden filed their own cases amid shutdowns and driver layoffs.\n\nPackaging-film maker Klöckner Pentaplast, acquired by a group led by Strategic Value Partners in 2012, filed in November 2025 to cut about €1.3 billion of debt, and its first-lien lenders took over.",
+      "entityIds": [
+        "paladin_capital_trucking",
+        "pamplona_capital",
+        "strategic_value_partners",
+        "bfg_supply",
+        "klockner_pentaplast",
+        "quickway"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }

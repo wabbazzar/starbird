@@ -21747,6 +21747,114 @@
         }
       ],
       "addedAt": "2026-12-18"
+    },
+    {
+      "id": "pamplona_capital",
+      "name": "Pamplona Capital Management",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Pamplona Capital Management has owned lawn-and-garden distributor BFG Supply since late 2021, when it bought the company from Incline Equity Partners (Octus). BFG Supply and 16 affiliates filed for Chapter 11 on Aug. 18, 2026 to sell their assets, after cutting the workforce from about 700 at its peak to 461; the company cited failure to integrate debt-financed acquisitions, sales-force turnover and tightening vendor credit (Distribution Strategy Group). The record rests on this one portfolio company; no dividend or sale-leaseback is documented.",
+      "blurb": "Investment firm that runs private-equity funds buying companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "BFG Supply (2026)",
+      "harmScore": 60,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://octus.com/resources/articles/update-1-bfg-supply-prepares-chapter-11-filing/",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Pamplona Capital Management has owned lawn-and-garden distributor BFG Supply since late 2021, when it bought the company from Incline Equity Partners (Octus).",
+          "sourceUrl": "https://octus.com/resources/articles/update-1-bfg-supply-prepares-chapter-11-filing/",
+          "date": "2021-11"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "BFG Supply and 16 affiliates filed for Chapter 11 on Aug. 18, 2026 to sell their assets, after cutting the workforce from about 700 at its peak to 461; the company cited failure to integrate debt-financed acquisitions, sales-force turnover and tightening vendor credit (Distribution Strategy Group).",
+          "sourceUrl": "https://distributionstrategy.com/2026/08/bfg-supply-files-chapter-11-seeks-sale-as-distributor-bankruptcies-mount/",
+          "date": "2026-08-18",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "paladin_capital_trucking",
+      "name": "Paladin Capital (Tennessee)",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Paladin Capital, a Brentwood, Tennessee private-equity firm that owns several trucking companies (not the D.C.-based Paladin Capital Group), filed for Chapter 11 on Jan. 26, 2026 with $100 million to $500 million in liabilities and about 912 workers across its portfolio (FreightWaves). Its carriers Quickway Transportation and Robert Bearden filed their own Chapter 11 petitions amid operational shutdowns and driver layoffs, and Quickway permanently closed its Murfreesboro facility, laying off 45 employees (FreightWaves).",
+      "blurb": "Private-equity holding company that owns trucking and logistics businesses.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Paladin Capital, Quickway, Robert Bearden (2026)",
+      "harmScore": 64,
+      "scope": "multi_company",
+      "role": "owner",
+      "source": "https://www.freightwaves.com/news/paladin-capital-files-for-chapter-11-as-trucking-portfolio-unravels",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Paladin Capital, a Brentwood, Tennessee private-equity firm that owns several trucking companies (not the D.C.-based Paladin Capital Group), filed for Chapter 11 on Jan. 26, 2026 with $100 million to $500 million in liabilities and about 912 workers across its portfolio (FreightWaves).",
+          "sourceUrl": "https://www.freightwaves.com/news/paladin-capital-files-for-chapter-11-as-trucking-portfolio-unravels",
+          "date": "2026-01-26",
+          "actor": "U.S. Bankruptcy Court"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Its carriers Quickway Transportation and Robert Bearden filed their own Chapter 11 petitions amid operational shutdowns and driver layoffs, and Quickway permanently closed its Murfreesboro facility, laying off 45 employees (FreightWaves).",
+          "sourceUrl": "https://www.freightwaves.com/news/paladin-capital-files-for-chapter-11-as-trucking-portfolio-unravels",
+          "date": "2026-01"
+        }
+      ],
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "strategic_value_partners",
+      "name": "Strategic Value Partners",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Strategic Value Partners led the 2012 acquisition of packaging-film maker Klöckner Pentaplast; in November 2025 the company filed a prepackaged Chapter 11 to cut about €1.3 billion of funded debt after citing a highly leveraged balance sheet and a post-pandemic sales slump (Converting Quarterly). The restructuring handed the company from Strategic Value Partners to its first-lien lenders (Bloomberg Government). The record rests on this one portfolio company; no dividend or sale-leaseback is documented.",
+      "blurb": "Investment firm that buys distressed debt and takes control of companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Klöckner Pentaplast (2025)",
+      "harmScore": 60,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://convertingquarterly.com/klockner-pentaplast-files-for-us-chapter-11-bankruptcy-seeks-to-restructure-e1-3-billion-in-overall-debt/",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Strategic Value Partners led the 2012 acquisition of packaging-film maker Klöckner Pentaplast; in November 2025 the company filed a prepackaged Chapter 11 to cut about €1.3 billion of funded debt after citing a highly leveraged balance sheet and a post-pandemic sales slump (Converting Quarterly).",
+          "sourceUrl": "https://convertingquarterly.com/klockner-pentaplast-files-for-us-chapter-11-bankruptcy-seeks-to-restructure-e1-3-billion-in-overall-debt/",
+          "date": "2025-11",
+          "actor": "U.S. Bankruptcy Court"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "The restructuring handed the company from Strategic Value Partners to its first-lien lenders (Bloomberg Government).",
+          "sourceUrl": "https://news.bgov.com/bankruptcy-law/lenders-to-take-over-svps-klockner-pentaplast-in-bankruptcy-2",
+          "date": "2025-11"
+        }
+      ],
+      "addedAt": "2026-12-19"
     }
   ],
   "brands": [
@@ -48882,6 +48990,110 @@
         }
       ],
       "addedAt": "2026-12-18"
+    },
+    {
+      "id": "bfg_supply",
+      "avoid": "BFG Supply",
+      "ownership": [
+        {
+          "firmId": "pamplona_capital",
+          "stake": "post_bankrupt",
+          "since": "2021"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "Pamplona Capital Management has owned lawn-and-garden distributor BFG Supply since late 2021, when it bought the company from Incline Equity Partners (Octus). BFG Supply and 16 affiliates filed for Chapter 11 on Aug. 18, 2026 to sell their assets, after cutting the workforce from about 700 at its peak to 461; the company cited failure to integrate debt-financed acquisitions, sales-force turnover and tightening vendor credit (Distribution Strategy Group).",
+      "blurb": "Wholesale distributor of lawn, garden and greenhouse supplies.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Pamplona Capital Management has owned lawn-and-garden distributor BFG Supply since late 2021, when it bought the company from Incline Equity Partners (Octus).",
+          "sourceUrl": "https://octus.com/resources/articles/update-1-bfg-supply-prepares-chapter-11-filing/",
+          "date": "2021-11"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "BFG Supply and 16 affiliates filed for Chapter 11 on Aug. 18, 2026 to sell their assets, after cutting the workforce from about 700 at its peak to 461; the company cited failure to integrate debt-financed acquisitions, sales-force turnover and tightening vendor credit (Distribution Strategy Group).",
+          "sourceUrl": "https://distributionstrategy.com/2026/08/bfg-supply-files-chapter-11-seeks-sale-as-distributor-bankruptcies-mount/",
+          "date": "2026-08-18",
+          "actor": "U.S. Bankruptcy Court"
+        }
+      ],
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "quickway",
+      "avoid": "Quickway Transportation",
+      "ownership": [
+        {
+          "firmId": "paladin_capital_trucking",
+          "stake": "post_bankrupt"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Paladin Capital, a Brentwood, Tennessee private-equity firm that owns several trucking companies (not the D.C.-based Paladin Capital Group), filed for Chapter 11 on Jan. 26, 2026 with $100 million to $500 million in liabilities and about 912 workers across its portfolio (FreightWaves). Its carriers Quickway Transportation and Robert Bearden filed their own Chapter 11 petitions amid operational shutdowns and driver layoffs, and Quickway permanently closed its Murfreesboro facility, laying off 45 employees (FreightWaves).",
+      "blurb": "Truckload carrier that hauls freight for shippers.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Paladin Capital, a Brentwood, Tennessee private-equity firm that owns several trucking companies (not the D.C.-based Paladin Capital Group), filed for Chapter 11 on Jan. 26, 2026 with $100 million to $500 million in liabilities and about 912 workers across its portfolio (FreightWaves).",
+          "sourceUrl": "https://www.freightwaves.com/news/paladin-capital-files-for-chapter-11-as-trucking-portfolio-unravels",
+          "date": "2026-01-26",
+          "actor": "U.S. Bankruptcy Court"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Its carriers Quickway Transportation and Robert Bearden filed their own Chapter 11 petitions amid operational shutdowns and driver layoffs, and Quickway permanently closed its Murfreesboro facility, laying off 45 employees (FreightWaves).",
+          "sourceUrl": "https://www.freightwaves.com/news/paladin-capital-files-for-chapter-11-as-trucking-portfolio-unravels",
+          "date": "2026-01"
+        }
+      ],
+      "addedAt": "2026-12-19"
+    },
+    {
+      "id": "klockner_pentaplast",
+      "avoid": "Klöckner Pentaplast",
+      "ownership": [
+        {
+          "firmId": "strategic_value_partners",
+          "stake": "post_bankrupt",
+          "since": "2012"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Strategic Value Partners led the 2012 acquisition of packaging-film maker Klöckner Pentaplast; in November 2025 the company filed a prepackaged Chapter 11 to cut about €1.3 billion of funded debt after citing a highly leveraged balance sheet and a post-pandemic sales slump (Converting Quarterly). The restructuring handed the company from Strategic Value Partners to its first-lien lenders (Bloomberg Government).",
+      "blurb": "Maker of plastic films for pharmaceutical, medical and food packaging.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Strategic Value Partners led the 2012 acquisition of packaging-film maker Klöckner Pentaplast; in November 2025 the company filed a prepackaged Chapter 11 to cut about €1.3 billion of funded debt after citing a highly leveraged balance sheet and a post-pandemic sales slump (Converting Quarterly).",
+          "sourceUrl": "https://convertingquarterly.com/klockner-pentaplast-files-for-us-chapter-11-bankruptcy-seeks-to-restructure-e1-3-billion-in-overall-debt/",
+          "date": "2025-11",
+          "actor": "U.S. Bankruptcy Court"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "The restructuring handed the company from Strategic Value Partners to its first-lien lenders (Bloomberg Government).",
+          "sourceUrl": "https://news.bgov.com/bankruptcy-law/lenders-to-take-over-svps-klockner-pentaplast-in-bankruptcy-2",
+          "date": "2025-11"
+        }
+      ],
+      "addedAt": "2026-12-19"
     }
   ]
 }
