@@ -210,3 +210,9 @@ timeout_sec = 30
 # One unanswered proposal no longer stalls the design crew; repeats are
 # counted on the open item instead of opening new ones.
 max_open_proposals = 3
+
+# Every proposal carries a plain-language explanation for the owner, who
+# reads it cold on a phone. `about` tells the writer what this project is.
+[explain]
+required = true
+about = "A public website that helps shoppers see which brands match their values and which do not."
