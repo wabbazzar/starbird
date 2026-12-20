@@ -21855,6 +21855,46 @@
         }
       ],
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "lubert_adler",
+      "name": "Lubert-Adler",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Sun Capital, Cerberus and Lubert-Adler/Klaff bought Mervyn's from Target in 2004 for $1.2 billion; creditors alleged the buyers stripped its real estate and leases to support about $800 million in debt. Mervyn's filed Chapter 11 in July 2008 and liquidated, closing 175 stores and eliminating thousands of jobs; in 2012 the firms and other defendants agreed to a $166 million settlement with creditors without admitting wrongdoing. Lubert-Adler was one of the buyer-defendants.",
+      "blurb": "Philadelphia private-equity firm that invests in real estate.",
+      "brands": [],
+      "layoffs": "Thousands (Mervyn's liquidation, 2008)",
+      "notableBk": "Mervyn's (2008)",
+      "harmScore": 65,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://www.startribune.com/creditors-of-mervyn-s-to-get-166m-in-settlement/177475211",
+      "cats": [],
+      "harms": [
+        "extraction_sale_leaseback",
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_sale_leaseback",
+          "text": "Sun Capital, Cerberus and Lubert-Adler/Klaff bought Mervyn's from Target in 2004 for $1.2 billion; creditors alleged the buyers stripped its real estate and leases to support about $800 million in debt.",
+          "date": "2004",
+          "amountUsd": 800000000,
+          "amountKind": "debt",
+          "sourceUrl": "https://www.startribune.com/creditors-of-mervyn-s-to-get-166m-in-settlement/177475211"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Mervyn's filed Chapter 11 in July 2008 and liquidated, closing 175 stores and eliminating thousands of jobs; in 2012 the firms and other defendants agreed to a $166 million settlement with creditors without admitting wrongdoing.",
+          "date": "2008-07",
+          "amountUsd": 166000000,
+          "amountKind": "settlement",
+          "sourceUrl": "https://www.startribune.com/creditors-of-mervyn-s-to-get-166m-in-settlement/177475211"
+        }
+      ],
+      "addedAt": "2026-12-20"
     }
   ],
   "brands": [
@@ -49094,6 +49134,114 @@
         }
       ],
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "mervyns",
+      "avoid": "Mervyn's",
+      "cat": "retail",
+      "ownership": [
+        {
+          "firmId": "sun_capital_partners",
+          "stake": "post_bankrupt",
+          "since": "2004"
+        },
+        {
+          "firmId": "cerberus_capital",
+          "stake": "post_bankrupt",
+          "since": "2004"
+        },
+        {
+          "firmId": "lubert_adler",
+          "stake": "post_bankrupt",
+          "since": "2004"
+        }
+      ],
+      "why": "Sun Capital, Cerberus and Lubert-Adler/Klaff bought Mervyn's from Target in 2004 for $1.2 billion; creditors alleged the buyers stripped its real estate and leases to support about $800 million in debt. Mervyn's filed Chapter 11 in July 2008 and liquidated, closing 175 stores and eliminating thousands of jobs; in 2012 the firms and other defendants agreed to a $166 million settlement with creditors without admitting wrongdoing.",
+      "blurb": "Former West Coast and Southwest department store chain selling apparel and home goods.",
+      "alts": [],
+      "harms": [
+        "extraction_sale_leaseback",
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_sale_leaseback",
+          "text": "Sun Capital, Cerberus and Lubert-Adler/Klaff bought Mervyn's from Target in 2004 for $1.2 billion; creditors alleged the buyers stripped its real estate and leases to support about $800 million in debt.",
+          "date": "2004",
+          "amountUsd": 800000000,
+          "amountKind": "debt",
+          "sourceUrl": "https://www.startribune.com/creditors-of-mervyn-s-to-get-166m-in-settlement/177475211"
+        },
+        {
+          "tag": "extraction_general",
+          "text": "Mervyn's filed Chapter 11 in July 2008 and liquidated, closing 175 stores and eliminating thousands of jobs; in 2012 the firms and other defendants agreed to a $166 million settlement with creditors without admitting wrongdoing.",
+          "date": "2008-07",
+          "amountUsd": 166000000,
+          "amountKind": "settlement",
+          "sourceUrl": "https://www.startribune.com/creditors-of-mervyn-s-to-get-166m-in-settlement/177475211"
+        }
+      ],
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "friendlys",
+      "avoid": "Friendly's",
+      "cat": "food",
+      "ownership": [
+        {
+          "firmId": "sun_capital_partners",
+          "stake": "former",
+          "since": "2007"
+        }
+      ],
+      "why": "Sun Capital-owned Friendly's filed Chapter 11 on October 5, 2011, closing 63 restaurants; the PBGC said it would fight the effort to end pensions covering almost 6,000 workers and retirees and alleged the restructuring was designed to shift that liability to the federal insurer, which Sun Capital disputed. A Sun affiliate bought the assets back by credit bid without assuming the pension plan (PlanSponsor, CEPR).",
+      "blurb": "Northeastern U.S. family restaurant chain known for ice cream.",
+      "alts": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Sun Capital-owned Friendly's filed Chapter 11 on October 5, 2011, closing 63 restaurants; the PBGC said it would fight the effort to end pensions covering almost 6,000 workers and retirees and alleged the restructuring was designed to shift that liability to the federal insurer, which Sun Capital disputed. A Sun affiliate bought the assets back by credit bid without assuming the pension plan (PlanSponsor, CEPR).",
+          "date": "2011-10-05",
+          "actor": "PBGC",
+          "sourceUrl": "https://www.plansponsor.com/pbgc-to-fight-friendlys-over-pension-dump/"
+        }
+      ],
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "cirque_du_soleil",
+      "avoid": "Cirque du Soleil",
+      "cat": "hospitality",
+      "ownership": [
+        {
+          "firmId": "tpg_capital",
+          "stake": "former",
+          "since": "2015"
+        }
+      ],
+      "why": "A TPG-led group with Fosun and Caisse bought 90% of Cirque du Soleil in 2015 for a reported $1.23 billion; in June 2020, with all 44 shows suspended by COVID-19 and about $900 million in debt reported, it filed for creditor protection and moved to lay off about 3,480 furloughed employees (Al Jazeera, Fox Business).",
+      "blurb": "Montreal company producing touring and resident circus shows.",
+      "alts": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "A TPG-led group with Fosun and Caisse bought 90% of Cirque du Soleil in 2015 for a reported $1.23 billion; in June 2020, with all 44 shows suspended by COVID-19 and about $900 million in debt reported, it filed for creditor protection and moved to lay off about 3,480 furloughed employees (Al Jazeera, Fox Business).",
+          "date": "2020-06",
+          "amountUsd": 900000000,
+          "amountKind": "debt",
+          "sourceUrl": "https://www.aljazeera.com/economy/2020/6/30/showstopper-cirque-du-soleil-files-for-bankruptcy-protection"
+        }
+      ],
+      "addedAt": "2026-12-20"
     }
   ]
 }

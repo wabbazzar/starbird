@@ -3710,6 +3710,23 @@
         "quickway"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-20-pesp_bankruptcy_tracker",
+      "date": "2026-12-20",
+      "title": "Buyouts, then bankruptcy: Mervyn's, Friendly's, Cirque",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Three private-equity-owned names that ended up in court, costing jobs and, in one case, putting pensions at risk.",
+      "body": "Mervyn's is the clearest case. Sun Capital, Cerberus and Lubert-Adler/Klaff bought the department store chain from Target in 2004 for $1.2 billion. Creditors alleged the buyers stripped its real estate to support about $800 million in debt. Mervyn's liquidated in 2008, and the defendants agreed to a $166 million settlement in 2012 without admitting wrongdoing.\n\nSun Capital also owned Friendly's when it filed Chapter 11 in 2011 and closed 63 restaurants. The federal pension insurer alleged the restructuring was designed to shift pensions for almost 6,000 people onto it, which Sun disputed.\n\nCirque du Soleil, bought by a TPG-led group in 2015, filed in 2020 after COVID-19 halted all its shows. About $900 million in debt was reported, and roughly 3,480 furloughed employees faced layoff.",
+      "entityIds": [
+        "lubert_adler",
+        "cirque_du_soleil",
+        "friendlys",
+        "mervyns"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
