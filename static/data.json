@@ -49242,6 +49242,34 @@
         }
       ],
       "addedAt": "2026-12-20"
+    },
+    {
+      "id": "reeses_puffs",
+      "avoid": "Reese's Puffs",
+      "ownership": [
+        {
+          "firmId": "general_mills",
+          "stake": "majority",
+          "since": "1994"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Reese's Puffs, a General Mills peanut-butter-and-chocolate cereal marketed to children, carries 9 grams of sugar on its label serving, but EWG's children's-cereal analysis estimates about 19 grams in a real-world serving, because labeled servings run one-fourth to one-half smaller than what children and teens actually eat; at the FDA's updated 40 g serving, EWG recalculated 12 grams. Food databases classify it NOVA Group 4 (ultra-processed): refined grains, added sugars, emulsifiers, caramel color and flavorings.",
+      "blurb": "Peanut-butter-and-chocolate flavored breakfast cereal sold by General Mills.",
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "addedAt": "2026-12-21",
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Reese's Puffs, a General Mills peanut-butter-and-chocolate cereal marketed to children, carries 9 grams of sugar on its label serving, but EWG's children's-cereal analysis estimates about 19 grams in a real-world serving, because labeled servings run one-fourth to one-half smaller than what children and teens actually eat; at the FDA's updated 40 g serving, EWG recalculated 12 grams. Food databases classify it NOVA Group 4 (ultra-processed): refined grains, added sugars, emulsifiers, caramel color and flavorings.",
+          "actor": "EWG",
+          "sourceUrl": "https://www.ewg.org/research/childrens-cereals"
+        }
+      ]
     }
   ]
 }

@@ -3727,6 +3727,20 @@
         "mervyns"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-21-ultraprocessed_nova_tracker",
+      "date": "2026-12-21",
+      "title": "Reese's Puffs: a serving size that hides the sugar",
+      "strategy": "ultraprocessed_nova_tracker",
+      "strategyLabel": "Ultra-processed (NOVA 4) product tracker",
+      "value": "health",
+      "summary": "EWG's cereal analysis suggests the sugar in Reese's Puffs roughly doubles once servings match what kids actually pour. It's a General Mills brand flagged as ultra-processed.",
+      "body": "This run's one verified addition is Reese's Puffs, a General Mills cereal aimed at children.\n\nEWG's children's-cereal analysis lists 9 grams of sugar per labeled serving but about 19 grams in a real-world serving, since labeled servings run one-fourth to one-half smaller than what kids and teens actually eat. At the FDA's updated 40 g serving, EWG recalculated 12 grams.\n\nFood databases classify the cereal NOVA Group 4 (ultra-processed), citing refined grains, added sugars, emulsifiers, caramel color and flavorings. Other candidates were dropped for lack of sourcing we could verify.",
+      "entityIds": [
+        "reeses_puffs"
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322572/"
     }
   ]
 }
