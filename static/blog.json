@@ -3741,6 +3741,23 @@
         "reeses_puffs"
       ],
       "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322572/"
+    },
+    {
+      "id": "2026-12-22-adjacent_source_discovery_animals",
+      "date": "2026-12-22",
+      "title": "Beagle breeders and an orca park: captivity on the record",
+      "strategy": "adjacent_source_discovery_animals",
+      "strategyLabel": "Adjacent-source discovery (animals)",
+      "value": "animals",
+      "summary": "This run adds a record Animal Welfare Act case, a Wisconsin research-beagle breeder that gave up its license, and SeaWorld. Each rests on a court, prosecutor or regulator record.",
+      "body": "Two of today's additions bred beagles for research. Envigo, owned by Inotiv, pleaded guilty in June 2024 to conspiring to violate the Animal Welfare Act at its Cumberland, Virginia facility. The package exceeded $35 million, and more than 4,000 beagles had been removed from the site in 2022.\n\nIn Blue Mounds, Wisconsin, Ridglan Farms agreed in October 2025 to surrender its state breeding license by July 2026 to avoid criminal charges. The special prosecutor pointed to eye surgeries performed by non-veterinarians without anesthesia. Ridglan denies breaking any law.\n\nSeaWorld is the consumer-facing one. An appeals court upheld OSHA's citation after the orca Tilikum drowned trainer Dawn Brancheau in 2010, and the company paid a $4 million SEC penalty over what it told investors about Blackfish, without admitting or denying the charges. Blackstone owned SeaWorld before selling its last stake in 2017.",
+      "entityIds": [
+        "inotiv",
+        "ridglan_farms",
+        "united_parks",
+        "envigo",
+        "seaworld"
+      ]
     }
   ]
 }

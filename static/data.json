@@ -21895,6 +21895,98 @@
         }
       ],
       "addedAt": "2026-12-20"
+    },
+    {
+      "id": "inotiv",
+      "name": "Inotiv",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "In June 2024, Inotiv subsidiary Envigo RMS pleaded guilty to conspiring to knowingly violate the Animal Welfare Act at its beagle breeding facility in Cumberland, Virginia, and a second Envigo entity pleaded guilty to a Clean Water Act conspiracy. The companies agreed to $22 million in criminal fines within a package exceeding $35 million, which the Justice Department called the largest ever fine in an Animal Welfare Act case; more than 4,000 beagles had been removed from the site in 2022 (U.S. Department of Justice).",
+      "blurb": "Contract research company that supplies research animals and runs preclinical testing for drug developers.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 72,
+      "scope": "single_company",
+      "role": "both",
+      "source": "https://www.justice.gov/usao-wdva/pr/animal-breeder-pleads-guilty-animal-welfare-and-pollution-crimes-and-will-pay-more-35m",
+      "cats": [],
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "In June 2024, Inotiv subsidiary Envigo RMS pleaded guilty to conspiring to knowingly violate the Animal Welfare Act at its beagle breeding facility in Cumberland, Virginia, and a second Envigo entity pleaded guilty to a Clean Water Act conspiracy. The companies agreed to $22 million in criminal fines within a package exceeding $35 million, which the Justice Department called the largest ever fine in an Animal Welfare Act case; more than 4,000 beagles had been removed from the site in 2022 (U.S. Department of Justice).",
+          "date": "2024-06",
+          "amountUsd": 35000000,
+          "amountKind": "fine",
+          "actor": "U.S. Department of Justice",
+          "sourceUrl": "https://www.justice.gov/usao-wdva/pr/animal-breeder-pleads-guilty-animal-welfare-and-pollution-crimes-and-will-pay-more-35m"
+        }
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "ridglan_farms",
+      "name": "Ridglan Farms",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "In October 2025, Ridglan Farms, a research-beagle breeder in Blue Mounds, Wisconsin, agreed to surrender its state breeding license by July 1, 2026 to avoid criminal charges. The special prosecutor, La Crosse County District Attorney Tim Gruenke, said the strongest evidence concerned \"cherry eye\" surgeries performed on beagles by non-veterinarians without anesthesia (FOX6, Oct. 2025). The company denies breaking any law.",
+      "blurb": "Wisconsin facility that has bred beagles for biomedical research.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 62,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://fox6now.com/news/ridglan-farms-license-no-criminal-charges",
+      "cats": [],
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "In October 2025, Ridglan Farms, a research-beagle breeder in Blue Mounds, Wisconsin, agreed to surrender its state breeding license by July 1, 2026 to avoid criminal charges. The special prosecutor, La Crosse County District Attorney Tim Gruenke, said the strongest evidence concerned \"cherry eye\" surgeries performed on beagles by non-veterinarians without anesthesia (FOX6, Oct. 2025). The company denies breaking any law.",
+          "date": "2025-10",
+          "actor": "Special prosecutor, Dane County case",
+          "sourceUrl": "https://fox6now.com/news/ridglan-farms-license-no-criminal-charges"
+        }
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "united_parks",
+      "name": "United Parks & Resorts (SeaWorld)",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "SeaWorld has kept orcas in captivity for public shows. After the orca Tilikum drowned trainer Dawn Brancheau in February 2010, OSHA cited the company for exposing trainers to the hazard, and the D.C. Circuit upheld the citation in 2014 (SeaWorld of Florida v. Perez). In 2018 the company paid a $4 million penalty to settle SEC charges, without admitting or denying them, that it misled investors about how the documentary Blackfish, which criticized its orca captivity, affected its business (SEC release 2018-198).",
+      "blurb": "Operates SeaWorld, Busch Gardens and other theme parks in the United States.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 62,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://www.govinfo.gov/content/pkg/USCOURTS-caDC-12-01375/pdf/USCOURTS-caDC-12-01375-0.pdf",
+      "cats": [],
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "SeaWorld has kept orcas in captivity for public shows. After the orca Tilikum drowned trainer Dawn Brancheau in February 2010, OSHA cited the company for exposing trainers to the hazard, and the D.C. Circuit upheld the citation in 2014 (SeaWorld of Florida v. Perez). In 2018 the company paid a $4 million penalty to settle SEC charges, without admitting or denying them, that it misled investors about how the documentary Blackfish, which criticized its orca captivity, affected its business (SEC release 2018-198).",
+          "date": "2014-04",
+          "actor": "OSHA / D.C. Circuit",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-caDC-12-01375/pdf/USCOURTS-caDC-12-01375-0.pdf"
+        }
+      ],
+      "addedAt": "2026-12-22"
     }
   ],
   "brands": [
@@ -49270,6 +49362,100 @@
           "sourceUrl": "https://www.ewg.org/research/childrens-cereals"
         }
       ]
+    },
+    {
+      "id": "envigo",
+      "avoid": "Envigo (Inotiv)",
+      "ownership": [
+        {
+          "firmId": "inotiv",
+          "stake": "majority",
+          "since": "2021"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "In June 2024, Inotiv subsidiary Envigo RMS pleaded guilty to conspiring to knowingly violate the Animal Welfare Act at its beagle breeding facility in Cumberland, Virginia, and a second Envigo entity pleaded guilty to a Clean Water Act conspiracy. The companies agreed to $22 million in criminal fines within a package exceeding $35 million, which the Justice Department called the largest ever fine in an Animal Welfare Act case; more than 4,000 beagles had been removed from the site in 2022 (U.S. Department of Justice).",
+      "blurb": "Supplies laboratory animals and research services to drug and biotech companies.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "In June 2024, Inotiv subsidiary Envigo RMS pleaded guilty to conspiring to knowingly violate the Animal Welfare Act at its beagle breeding facility in Cumberland, Virginia, and a second Envigo entity pleaded guilty to a Clean Water Act conspiracy. The companies agreed to $22 million in criminal fines within a package exceeding $35 million, which the Justice Department called the largest ever fine in an Animal Welfare Act case; more than 4,000 beagles had been removed from the site in 2022 (U.S. Department of Justice).",
+          "date": "2024-06",
+          "amountUsd": 35000000,
+          "amountKind": "fine",
+          "actor": "U.S. Department of Justice",
+          "sourceUrl": "https://www.justice.gov/usao-wdva/pr/animal-breeder-pleads-guilty-animal-welfare-and-pollution-crimes-and-will-pay-more-35m"
+        }
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "ridglan_farms",
+      "avoid": "Ridglan Farms",
+      "ownership": [
+        {
+          "firmId": "ridglan_farms",
+          "stake": "majority",
+          "since": "1966"
+        }
+      ],
+      "cat": "pets",
+      "alts": [],
+      "why": "In October 2025, Ridglan Farms, a research-beagle breeder in Blue Mounds, Wisconsin, agreed to surrender its state breeding license by July 1, 2026 to avoid criminal charges. The special prosecutor, La Crosse County District Attorney Tim Gruenke, said the strongest evidence concerned \"cherry eye\" surgeries performed on beagles by non-veterinarians without anesthesia (FOX6, Oct. 2025). The company denies breaking any law.",
+      "blurb": "Wisconsin breeder of beagles for biomedical research.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "In October 2025, Ridglan Farms, a research-beagle breeder in Blue Mounds, Wisconsin, agreed to surrender its state breeding license by July 1, 2026 to avoid criminal charges. The special prosecutor, La Crosse County District Attorney Tim Gruenke, said the strongest evidence concerned \"cherry eye\" surgeries performed on beagles by non-veterinarians without anesthesia (FOX6, Oct. 2025). The company denies breaking any law.",
+          "date": "2025-10",
+          "actor": "Special prosecutor, Dane County case",
+          "sourceUrl": "https://fox6now.com/news/ridglan-farms-license-no-criminal-charges"
+        }
+      ],
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "seaworld",
+      "avoid": "SeaWorld",
+      "ownership": [
+        {
+          "firmId": "united_parks",
+          "stake": "majority",
+          "since": "2009"
+        },
+        {
+          "firmId": "blackstone",
+          "stake": "former",
+          "since": "2009"
+        }
+      ],
+      "cat": "hospitality",
+      "alts": [],
+      "why": "SeaWorld has kept orcas in captivity for public shows. After the orca Tilikum drowned trainer Dawn Brancheau in February 2010, OSHA cited the company for exposing trainers to the hazard, and the D.C. Circuit upheld the citation in 2014 (SeaWorld of Florida v. Perez). In 2018 the company paid a $4 million penalty to settle SEC charges, without admitting or denying them, that it misled investors about how the documentary Blackfish, which criticized its orca captivity, affected its business (SEC release 2018-198).",
+      "blurb": "Marine-themed amusement parks featuring animal shows and rides.",
+      "harms": [
+        "animals_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "animals_general",
+          "text": "SeaWorld has kept orcas in captivity for public shows. After the orca Tilikum drowned trainer Dawn Brancheau in February 2010, OSHA cited the company for exposing trainers to the hazard, and the D.C. Circuit upheld the citation in 2014 (SeaWorld of Florida v. Perez). In 2018 the company paid a $4 million penalty to settle SEC charges, without admitting or denying them, that it misled investors about how the documentary Blackfish, which criticized its orca captivity, affected its business (SEC release 2018-198).",
+          "date": "2014-04",
+          "actor": "OSHA / D.C. Circuit",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-caDC-12-01375/pdf/USCOURTS-caDC-12-01375-0.pdf"
+        }
+      ],
+      "addedAt": "2026-12-22"
     }
   ]
 }
