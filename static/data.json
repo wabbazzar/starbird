@@ -21987,6 +21987,106 @@
         }
       ],
       "addedAt": "2026-12-22"
+    },
+    {
+      "id": "celsius_holdings",
+      "name": "Celsius Holdings",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Celsius Holdings agreed to pay up to $7.8 million to settle a class action alleging its drinks were falsely labeled \"No Preservatives\" although they contain citric acid; the company denied wrongdoing, said the acid was there for flavor, agreed to drop the claim, and a New York federal court gave final approval in April 2023 (Bloomberg Law; BevNET). Formulated energy drinks are a product type the NOVA system classes as ultra-processed. Quest context: health_general.",
+      "blurb": "Sells packaged energy drinks and powdered drink mixes.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 60,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://news.bloomberglaw.com/class-action/celsius-holdings-to-pay-up-to-7-8-million-to-end-false-ad-suit",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Celsius Holdings agreed to pay up to $7.8 million to settle a class action alleging its drinks were falsely labeled \"No Preservatives\" although they contain citric acid; the company denied wrongdoing, said the acid was there for flavor, agreed to drop the claim, and a New York federal court gave final approval in April 2023 (Bloomberg Law; BevNET). Formulated energy drinks are a product type the NOVA system classes as ultra-processed.",
+          "date": "2023-04",
+          "actor": "U.S. District Court, S.D.N.Y.",
+          "sourceUrl": "https://news.bloomberglaw.com/class-action/celsius-holdings-to-pay-up-to-7-8-million-to-end-false-ad-suit",
+          "amountUsd": 7800000,
+          "amountKind": "settlement"
+        }
+      ],
+      "addedAt": "2026-12-23"
+    },
+    {
+      "id": "just_born",
+      "name": "Just Born Quality Confections",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Just Born colored some PEEPS with Red Dye No. 3, a dye the FDA barred from cosmetics in 1990, until Consumer Reports and nearly 30,000 petition signers pressed it to stop; the company said pink and lavender PEEPS would still contain it for Easter 2024 and no products would be made with it afterward (Consumer Reports, 2023). Marshmallow candy is ultra-processed under NOVA. Scored low in band because the company has since committed to removing the dye. Quest context: health_general.",
+      "blurb": "Family-owned maker of marshmallow and chewy candies, including Peeps, Mike and Ike and Hot Tamales.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 55,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://advocacy.consumerreports.org/press_release/consumer-reports-applauds-peeps-candy-maker-for-decision-to-stop-using-red-dye-3-in-advance-of-californias-ban-of-the-dye",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Just Born colored some PEEPS with Red Dye No. 3, a dye the FDA barred from cosmetics in 1990, until Consumer Reports and nearly 30,000 petition signers pressed it to stop; the company said pink and lavender PEEPS would still contain it for Easter 2024 and no products would be made with it afterward (Consumer Reports, 2023). Marshmallow candy is ultra-processed under NOVA. Scored low in band because the company has since committed to removing the dye.",
+          "date": "2023",
+          "actor": "Consumer Reports",
+          "sourceUrl": "https://advocacy.consumerreports.org/press_release/consumer-reports-applauds-peeps-candy-maker-for-decision-to-stop-using-red-dye-3-in-advance-of-californias-ban-of-the-dye"
+        }
+      ],
+      "addedAt": "2026-12-23"
+    },
+    {
+      "id": "utz_brands",
+      "name": "Utz Brands",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Utz agreed to pay about $1.2 million to settle a class action (DiFrancesco v. Utz Quality Foods, D. Mass.) alleging that Utz and Bachman snacks sold as \"natural\" or \"all natural\" contained GMO or artificial ingredients; Utz denied the allegations, agreed to stop using the wording on the covered products, and the court approved the deal in 2022 (Top Class Actions). Flavored packaged snacks are a product type NOVA classes as ultra-processed. Scored low in band because this is a labeling claim settled without admission. Quest context: health_general.",
+      "blurb": "Publicly traded maker of potato chips, pretzels and other packaged salty snacks.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 52,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://topclassactions.com/lawsuit-settlements/closed-settlements/utz-bachman-natural-snacks-class-action-settlement/",
+      "cats": [
+        "food"
+      ],
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Utz agreed to pay about $1.2 million to settle a class action (DiFrancesco v. Utz Quality Foods, D. Mass.) alleging that Utz and Bachman snacks sold as \"natural\" or \"all natural\" contained GMO or artificial ingredients; Utz denied the allegations, agreed to stop using the wording on the covered products, and the court approved the deal in 2022 (Top Class Actions). Flavored packaged snacks are a product type NOVA classes as ultra-processed. Scored low in band because this is a labeling claim settled without admission.",
+          "date": "2022-05",
+          "actor": "U.S. District Court, D. Mass.",
+          "sourceUrl": "https://topclassactions.com/lawsuit-settlements/closed-settlements/utz-bachman-natural-snacks-class-action-settlement/",
+          "amountUsd": 1200000,
+          "amountKind": "settlement"
+        }
+      ],
+      "addedAt": "2026-12-23"
     }
   ],
   "brands": [
@@ -49456,6 +49556,97 @@
         }
       ],
       "addedAt": "2026-12-22"
+    },
+    {
+      "id": "celsius",
+      "avoid": "CELSIUS",
+      "ownership": [
+        {
+          "firmId": "celsius_holdings",
+          "stake": "majority",
+          "since": "2004"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Celsius Holdings agreed to pay up to $7.8 million to settle a class action alleging its drinks were falsely labeled \"No Preservatives\" although they contain citric acid; the company denied wrongdoing, said the acid was there for flavor, agreed to drop the claim, and a New York federal court gave final approval in April 2023 (Bloomberg Law; BevNET). Formulated energy drinks are a product type the NOVA system classes as ultra-processed.",
+      "blurb": "Brand of canned energy drinks and on-the-go powder packets.",
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Celsius Holdings agreed to pay up to $7.8 million to settle a class action alleging its drinks were falsely labeled \"No Preservatives\" although they contain citric acid; the company denied wrongdoing, said the acid was there for flavor, agreed to drop the claim, and a New York federal court gave final approval in April 2023 (Bloomberg Law; BevNET). Formulated energy drinks are a product type the NOVA system classes as ultra-processed.",
+          "date": "2023-04",
+          "actor": "U.S. District Court, S.D.N.Y.",
+          "sourceUrl": "https://news.bloomberglaw.com/class-action/celsius-holdings-to-pay-up-to-7-8-million-to-end-false-ad-suit",
+          "amountUsd": 7800000,
+          "amountKind": "settlement"
+        }
+      ],
+      "addedAt": "2026-12-23"
+    },
+    {
+      "id": "peeps",
+      "avoid": "Peeps",
+      "ownership": [
+        {
+          "firmId": "just_born",
+          "stake": "majority",
+          "since": "1953"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Just Born colored some PEEPS with Red Dye No. 3, a dye the FDA barred from cosmetics in 1990, until Consumer Reports and nearly 30,000 petition signers pressed it to stop; the company said pink and lavender PEEPS would still contain it for Easter 2024 and no products would be made with it afterward (Consumer Reports, 2023). Marshmallow candy is ultra-processed under NOVA. Scored low in band because the company has since committed to removing the dye.",
+      "blurb": "Marshmallow candies shaped as chicks, bunnies and seasonal figures.",
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Just Born colored some PEEPS with Red Dye No. 3, a dye the FDA barred from cosmetics in 1990, until Consumer Reports and nearly 30,000 petition signers pressed it to stop; the company said pink and lavender PEEPS would still contain it for Easter 2024 and no products would be made with it afterward (Consumer Reports, 2023). Marshmallow candy is ultra-processed under NOVA. Scored low in band because the company has since committed to removing the dye.",
+          "date": "2023",
+          "actor": "Consumer Reports",
+          "sourceUrl": "https://advocacy.consumerreports.org/press_release/consumer-reports-applauds-peeps-candy-maker-for-decision-to-stop-using-red-dye-3-in-advance-of-californias-ban-of-the-dye"
+        }
+      ],
+      "addedAt": "2026-12-23"
+    },
+    {
+      "id": "utz",
+      "avoid": "Utz",
+      "ownership": [
+        {
+          "firmId": "utz_brands",
+          "stake": "majority",
+          "since": "1921"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Utz agreed to pay about $1.2 million to settle a class action (DiFrancesco v. Utz Quality Foods, D. Mass.) alleging that Utz and Bachman snacks sold as \"natural\" or \"all natural\" contained GMO or artificial ingredients; Utz denied the allegations, agreed to stop using the wording on the covered products, and the court approved the deal in 2022 (Top Class Actions). Flavored packaged snacks are a product type NOVA classes as ultra-processed. Scored low in band because this is a labeling claim settled without admission.",
+      "blurb": "Potato chips, pretzels, cheese snacks and other packaged salty snacks.",
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Utz agreed to pay about $1.2 million to settle a class action (DiFrancesco v. Utz Quality Foods, D. Mass.) alleging that Utz and Bachman snacks sold as \"natural\" or \"all natural\" contained GMO or artificial ingredients; Utz denied the allegations, agreed to stop using the wording on the covered products, and the court approved the deal in 2022 (Top Class Actions). Flavored packaged snacks are a product type NOVA classes as ultra-processed. Scored low in band because this is a labeling claim settled without admission.",
+          "date": "2022-05",
+          "actor": "U.S. District Court, D. Mass.",
+          "sourceUrl": "https://topclassactions.com/lawsuit-settlements/closed-settlements/utz-bachman-natural-snacks-class-action-settlement/",
+          "amountUsd": 1200000,
+          "amountKind": "settlement"
+        }
+      ],
+      "addedAt": "2026-12-23"
     }
   ]
 }

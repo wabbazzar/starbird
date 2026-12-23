@@ -3758,6 +3758,25 @@
         "envigo",
         "seaworld"
       ]
+    },
+    {
+      "id": "2026-12-23-ultraprocessed_nova_tracker",
+      "date": "2026-12-23",
+      "title": "Energy drinks, marshmallow chicks and 'natural' chips",
+      "strategy": "ultraprocessed_nova_tracker",
+      "strategyLabel": "Ultra-processed (NOVA 4) product tracker",
+      "value": "health",
+      "summary": "Three ultra-processed snack and drink makers join the list: Celsius, Just Born (Peeps) and Utz. Two paid to settle labeling suits; one dropped a disputed dye under public pressure.",
+      "body": "This run looked at packaged foods of the kind the NOVA system calls ultra-processed, and at what their makers told shoppers about them.\n\nCelsius agreed to pay up to $7.8 million to settle claims that drinks labeled \"No Preservatives\" contained citric acid. Utz agreed to pay about $1.2 million over snacks sold as \"natural\" that allegedly contained GMO or artificial ingredients. Neither admitted wrongdoing.\n\nJust Born colored some Peeps with Red Dye No. 3, which the FDA barred from cosmetics in 1990. After Consumer Reports and petition signers pushed, the company said it would stop making products with the dye after Easter 2024.\n\nThe common thread is the label: check the ingredient list, not the front of the package.",
+      "entityIds": [
+        "celsius_holdings",
+        "just_born",
+        "utz_brands",
+        "celsius",
+        "peeps",
+        "utz"
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322572/"
     }
   ]
 }
