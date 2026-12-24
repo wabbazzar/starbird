@@ -3777,6 +3777,22 @@
         "utz"
       ],
       "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322572/"
+    },
+    {
+      "id": "2026-12-24-ultraprocessed_nova_tracker",
+      "date": "2026-12-24",
+      "title": "Three more ultra-processed brands from PepsiCo and Hershey",
+      "strategy": "ultraprocessed_nova_tracker",
+      "strategyLabel": "Ultra-processed (NOVA 4) product tracker",
+      "value": "health",
+      "summary": "Open Food Facts classifies Mug Root Beer, SoBe and Ice Breakers Sours as NOVA Group 4. Two sit under PepsiCo, one under Hershey.",
+      "body": "This run added three brands tagged ultra-processed under NOVA Group 4, the classification described by Monteiro et al.\n\nMug Root Beer and SoBe both belong to PepsiCo. Mug's label lists high fructose corn syrup, caramel color, sodium benzoate and calcium disodium EDTA. SoBe's listing carries flavorings and purified stevia extract, which are Group 4 markers.\n\nIce Breakers Sours, from Hershey, is the most clear-cut: Open Food Facts cites nine markers, including the dyes Yellow 6, Red 40 and Blue 1, aspartame, maltitol and hydrogenated palm oil.\n\nAll three evidence entries rest on Open Food Facts classifications, so treat them as a label-based indicator rather than a clinical finding.",
+      "entityIds": [
+        "ice_breakers_sours",
+        "mug_root_beer",
+        "sobe"
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322572/"
     }
   ]
 }

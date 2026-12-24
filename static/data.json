@@ -49647,6 +49647,90 @@
         }
       ],
       "addedAt": "2026-12-23"
+    },
+    {
+      "id": "mug_root_beer",
+      "avoid": "Mug Root Beer",
+      "ownership": [
+        {
+          "firmId": "pepsico",
+          "stake": "majority",
+          "since": "1986"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Mug Root Beer, a PepsiCo soft drink, is classified NOVA Group 4 (ultra-processed) in Open Food Facts. The US label lists high fructose corn syrup, caramel color, sodium benzoate, calcium disodium EDTA and quillaia extract; added sugars, flavorings and cosmetic additives are defining Group 4 markers (Monteiro et al., PMC6322572).",
+      "blurb": "Caramel-colored root beer soft drink sold by PepsiCo.",
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Mug Root Beer, a PepsiCo soft drink, is classified NOVA Group 4 (ultra-processed) in Open Food Facts. The US label lists high fructose corn syrup, caramel color, sodium benzoate, calcium disodium EDTA and quillaia extract; added sugars, flavorings and cosmetic additives are defining Group 4 markers (Monteiro et al., PMC6322572).",
+          "sourceUrl": "https://world.openfoodfacts.org/product/01291005",
+          "actor": "Open Food Facts / NOVA"
+        }
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "ice_breakers_sours",
+      "avoid": "Ice Breakers Sours",
+      "ownership": [
+        {
+          "firmId": "hershey_company",
+          "stake": "majority",
+          "since": "2001"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Ice Breakers Sours, a Hershey candy, is classified NOVA Group 4 (ultra-processed) in Open Food Facts, which cites nine markers including the synthetic dyes E110 (Yellow 6), E129 (Red 40) and E133 (Blue 1), aspartame (E951), maltitol and hydrogenated palm oil; cosmetic colorants and non-sugar sweeteners are defining Group 4 markers (Monteiro et al., PMC6322572).",
+      "blurb": "Sour fruit-flavored sugar-free mints and gum sold by Hershey.",
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "Ice Breakers Sours, a Hershey candy, is classified NOVA Group 4 (ultra-processed) in Open Food Facts, which cites nine markers including the synthetic dyes E110 (Yellow 6), E129 (Red 40) and E133 (Blue 1), aspartame (E951), maltitol and hydrogenated palm oil; cosmetic colorants and non-sugar sweeteners are defining Group 4 markers (Monteiro et al., PMC6322572).",
+          "sourceUrl": "https://world.openfoodfacts.org/product/03499504",
+          "actor": "Open Food Facts / NOVA"
+        }
+      ],
+      "addedAt": "2026-12-24"
+    },
+    {
+      "id": "sobe",
+      "avoid": "SoBe",
+      "ownership": [
+        {
+          "firmId": "pepsico",
+          "stake": "majority",
+          "since": "2001"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "SoBe flavored beverages, owned by PepsiCo, are classified NOVA Group 4 (ultra-processed) in Open Food Facts; the SoBe Water Strawberry Kiwi listing cites added flavorings, fumaric acid and purified stevia leaf extract as markers. Flavorings and non-sugar sweeteners are defining Group 4 markers (Monteiro et al., PMC6322572).",
+      "blurb": "Flavored vitamin waters and teas sold by PepsiCo.",
+      "harms": [
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "health_general",
+          "text": "SoBe flavored beverages, owned by PepsiCo, are classified NOVA Group 4 (ultra-processed) in Open Food Facts; the SoBe Water Strawberry Kiwi listing cites added flavorings, fumaric acid and purified stevia leaf extract as markers. Flavorings and non-sugar sweeteners are defining Group 4 markers (Monteiro et al., PMC6322572).",
+          "sourceUrl": "https://world.openfoodfacts.org/product/0739510001138",
+          "actor": "Open Food Facts / NOVA"
+        }
+      ],
+      "addedAt": "2026-12-24"
     }
   ]
 }
