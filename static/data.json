@@ -22087,6 +22087,97 @@
         }
       ],
       "addedAt": "2026-12-23"
+    },
+    {
+      "id": "wasserstein_and_co",
+      "name": "Wasserstein & Co.",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Wasserstein & Co. and Highfields Capital bought Harry & David for $253 million in 2004, putting up $82.6 million in cash and borrowing the rest; about eight months later the company sold $245 million of bonds and paid the two owners an $82.6 million dividend (Bloomberg). Harry & David filed Chapter 11 in March 2011 and won court permission to terminate pension plans covering about 2,700 people, over PBGC objections.",
+      "blurb": "Private-equity firm; buys consumer and media companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Harry & David (2011)",
+      "harmScore": 68,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://www.bloomberg.com/news/2011-10-12/wasserstein-haunts-harry-david-in-buyout-doomed-to-bankruptcy.html",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Wasserstein & Co. and Highfields Capital bought Harry & David for $253 million in 2004, putting up $82.6 million in cash and borrowing the rest; about eight months later the company sold $245 million of bonds and paid the two owners an $82.6 million dividend (Bloomberg). Harry & David filed Chapter 11 in March 2011 and won court permission to terminate pension plans covering about 2,700 people, over PBGC objections.",
+          "date": "2005",
+          "amountUsd": 82600000,
+          "amountKind": "deal",
+          "sourceUrl": "https://www.bloomberg.com/news/2011-10-12/wasserstein-haunts-harry-david-in-buyout-doomed-to-bankruptcy.html"
+        }
+      ],
+      "addedAt": "2026-12-25"
+    },
+    {
+      "id": "nrd_capital",
+      "name": "NRD Capital",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "NRD Capital took Ruby Tuesday private in a leveraged buyout completed in December 2017. The chain filed Chapter 11 in October 2020, burdened by that buyout and COVID-19 (Bloomberg), and said it would permanently close 185 restaurants; court papers show it had already sold and leased back 189 restaurants before filing.",
+      "blurb": "Atlanta private-equity firm focused on restaurant and franchise businesses.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Ruby Tuesday (2020)",
+      "harmScore": 64,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://www.bloombergquint.com/markets/restaurant-chain-ruby-tuesday-files-for-chapter-11-in-delaware",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "NRD Capital took Ruby Tuesday private in a leveraged buyout completed in December 2017. The chain filed Chapter 11 in October 2020, burdened by that buyout and COVID-19 (Bloomberg), and said it would permanently close 185 restaurants; court papers show it had already sold and leased back 189 restaurants before filing.",
+          "date": "2020-10",
+          "sourceUrl": "https://www.bloombergquint.com/markets/restaurant-chain-ruby-tuesday-files-for-chapter-11-in-delaware"
+        }
+      ],
+      "addedAt": "2026-12-25"
+    },
+    {
+      "id": "kelso_and_company",
+      "name": "Kelso & Company",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Kelso & Company acquired Logan's Roadhouse's parent in a roughly $620 million leveraged buyout in 2010, ending up with about 97% of the stock. The chain filed Chapter 11 in August 2016, announced 18 restaurant closures, and exited in December 2016 after cutting debt from about $400 million to $100 million.",
+      "blurb": "New York private-equity firm; acquires mid-sized companies through buyouts.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "Logan's Roadhouse (2016)",
+      "harmScore": 65,
+      "scope": "single_company",
+      "role": "owner",
+      "source": "https://www.nrn.com/restaurant-finance/logan-s-roadhouse-files-for-bankruptcy",
+      "cats": [],
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Kelso & Company acquired Logan's Roadhouse's parent in a roughly $620 million leveraged buyout in 2010, ending up with about 97% of the stock. The chain filed Chapter 11 in August 2016, announced 18 restaurant closures, and exited in December 2016 after cutting debt from about $400 million to $100 million.",
+          "date": "2016-08",
+          "amountUsd": 620000000,
+          "amountKind": "deal",
+          "sourceUrl": "https://www.nrn.com/restaurant-finance/logan-s-roadhouse-files-for-bankruptcy"
+        }
+      ],
+      "addedAt": "2026-12-25"
     }
   ],
   "brands": [
@@ -49731,6 +49822,94 @@
         }
       ],
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "harry_and_david",
+      "avoid": "Harry & David",
+      "ownership": [
+        {
+          "firmId": "wasserstein_and_co",
+          "stake": "post_bankrupt",
+          "since": "2004"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Wasserstein & Co. and Highfields Capital bought Harry & David for $253 million in 2004, putting up $82.6 million in cash and borrowing the rest; about eight months later the company sold $245 million of bonds and paid the two owners an $82.6 million dividend (Bloomberg). Harry & David filed Chapter 11 in March 2011 and won court permission to terminate pension plans covering about 2,700 people, over PBGC objections.",
+      "blurb": "Gift retailer selling fruit, gourmet food baskets and Christmas gifts by mail and online.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Wasserstein & Co. and Highfields Capital bought Harry & David for $253 million in 2004, putting up $82.6 million in cash and borrowing the rest; about eight months later the company sold $245 million of bonds and paid the two owners an $82.6 million dividend (Bloomberg). Harry & David filed Chapter 11 in March 2011 and won court permission to terminate pension plans covering about 2,700 people, over PBGC objections.",
+          "date": "2005",
+          "amountUsd": 82600000,
+          "amountKind": "deal",
+          "sourceUrl": "https://www.bloomberg.com/news/2011-10-12/wasserstein-haunts-harry-david-in-buyout-doomed-to-bankruptcy.html"
+        }
+      ],
+      "addedAt": "2026-12-25"
+    },
+    {
+      "id": "ruby_tuesday",
+      "avoid": "Ruby Tuesday",
+      "ownership": [
+        {
+          "firmId": "nrd_capital",
+          "stake": "post_bankrupt",
+          "since": "2017"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "NRD Capital took Ruby Tuesday private in a leveraged buyout completed in December 2017. The chain filed Chapter 11 in October 2020, burdened by that buyout and COVID-19 (Bloomberg), and said it would permanently close 185 restaurants; court papers show it had already sold and leased back 189 restaurants before filing.",
+      "blurb": "American casual-dining restaurant chain known for burgers and a salad bar.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "NRD Capital took Ruby Tuesday private in a leveraged buyout completed in December 2017. The chain filed Chapter 11 in October 2020, burdened by that buyout and COVID-19 (Bloomberg), and said it would permanently close 185 restaurants; court papers show it had already sold and leased back 189 restaurants before filing.",
+          "date": "2020-10",
+          "sourceUrl": "https://www.bloombergquint.com/markets/restaurant-chain-ruby-tuesday-files-for-chapter-11-in-delaware"
+        }
+      ],
+      "addedAt": "2026-12-25"
+    },
+    {
+      "id": "logans_roadhouse",
+      "avoid": "Logan's Roadhouse",
+      "ownership": [
+        {
+          "firmId": "kelso_and_company",
+          "stake": "post_bankrupt",
+          "since": "2010"
+        }
+      ],
+      "cat": "food",
+      "alts": [],
+      "why": "Kelso & Company acquired Logan's Roadhouse's parent in a roughly $620 million leveraged buyout in 2010, ending up with about 97% of the stock. The chain filed Chapter 11 in August 2016, announced 18 restaurant closures, and exited in December 2016 after cutting debt from about $400 million to $100 million.",
+      "blurb": "American steakhouse restaurant chain.",
+      "harms": [
+        "extraction_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "extraction_general",
+          "text": "Kelso & Company acquired Logan's Roadhouse's parent in a roughly $620 million leveraged buyout in 2010, ending up with about 97% of the stock. The chain filed Chapter 11 in August 2016, announced 18 restaurant closures, and exited in December 2016 after cutting debt from about $400 million to $100 million.",
+          "date": "2016-08",
+          "amountUsd": 620000000,
+          "amountKind": "deal",
+          "sourceUrl": "https://www.nrn.com/restaurant-finance/logan-s-roadhouse-files-for-bankruptcy"
+        }
+      ],
+      "addedAt": "2026-12-25"
     }
   ]
 }

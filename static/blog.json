@@ -3793,6 +3793,25 @@
         "sobe"
       ],
       "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322572/"
+    },
+    {
+      "id": "2026-12-25-pesp_bankruptcy_tracker",
+      "date": "2026-12-25",
+      "title": "Three buyouts that ended in Chapter 11: gift baskets and two chains",
+      "strategy": "pesp_bankruptcy_tracker",
+      "strategyLabel": "PESP Private Equity bankruptcy tracker",
+      "value": "extraction",
+      "summary": "Harry & David, Ruby Tuesday and Logan's Roadhouse each filed for bankruptcy under private-equity owners. These are names you may still see when choosing where to spend.",
+      "body": "This run looks at three food businesses that went through Chapter 11 after private-equity buyouts.\n\nWasserstein & Co. and Highfields Capital bought Harry & David for $253 million in 2004. About eight months later the company sold $245 million of bonds and paid the owners an $82.6 million dividend. It filed in 2011 and won court permission to terminate pension plans covering about 2,700 people.\n\nNRD Capital took Ruby Tuesday private in 2017. The chain filed in October 2020, weighed down by the buyout and the pandemic, and moved to permanently close 185 restaurants.\n\nKelso & Company bought Logan's Roadhouse in a roughly $620 million buyout in 2010. It filed in 2016, announced 18 closures and left bankruptcy with far less debt. All three filings are in the past, and ownership has since changed or been restructured.",
+      "entityIds": [
+        "kelso_and_company",
+        "nrd_capital",
+        "wasserstein_and_co",
+        "harry_and_david",
+        "logans_roadhouse",
+        "ruby_tuesday"
+      ],
+      "source": "https://pestakeholder.org/private-equity-bankruptcy/"
     }
   ]
 }
