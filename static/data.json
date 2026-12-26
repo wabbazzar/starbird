@@ -22178,6 +22178,102 @@
         }
       ],
       "addedAt": "2026-12-25"
+    },
+    {
+      "id": "haveli_investments",
+      "name": "Haveli Investments",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Haveli Investments completed its acquisition of ZeroFox, a social-media and threat-monitoring company, in May 2024. ICE signed a ZeroFox software-license contract in July 2026, reported at $15M, serving the Homeland Security Investigations Office of Intelligence (USAspending obligation $13M); a leaked ICE memo says the agency uses ZeroFox in its \"Doxing Mitigation Initiative\" (The Intercept, Sept. 2, 2026).",
+      "blurb": "Austin private-equity firm that invests in software and technology companies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 55,
+      "scope": "narrow",
+      "role": "owner",
+      "source": "https://theintercept.com/2026/09/02/ice-ai-whistleblower-doxing-zerofox/",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE signed a ZeroFox software-license contract in July 2026, reported at $15M, serving the Homeland Security Investigations Office of Intelligence (USAspending obligation $13M); a leaked ICE memo says the agency uses ZeroFox in its \"Doxing Mitigation Initiative\" (The Intercept, Sept. 2, 2026).",
+          "date": "2026-07",
+          "amountUsd": 13000000,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://theintercept.com/2026/09/02/ice-ai-whistleblower-doxing-zerofox/"
+        }
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "compliant_technologies",
+      "name": "Compliant Technologies",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "ICE awarded Compliant Technologies a sole-source contract of about $16.7M on Aug. 26, 2026 for roughly 6,650 G.L.O.V.E. conducted-energy devices, which deliver electric shocks on contact (FedScoop, Aug. 28, 2026). Sixteen senators and House Homeland Security Committee Democrats sent ICE letters raising concerns about misuse and abuse.",
+      "blurb": "Kentucky maker of conducted-energy gloves and other devices for law enforcement and corrections.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 62,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://fedscoop.com/ice-shock-gloves-contract-compliant-technologies/",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE awarded Compliant Technologies a sole-source contract of about $16.7M on Aug. 26, 2026 for roughly 6,650 G.L.O.V.E. conducted-energy devices, which deliver electric shocks on contact (FedScoop, Aug. 28, 2026).",
+          "date": "2026-08-26",
+          "amountUsd": 16700640,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://fedscoop.com/ice-shock-gloves-contract-compliant-technologies/"
+        }
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "chainalysis",
+      "name": "Chainalysis",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "ICE Homeland Security Investigations obligated $4.1M to Chainalysis Government Solutions in September 2026 for cryptocurrency-investigation analytics, training and case support (USAspending award 70CMSD26FR0000106). Chainalysis also sued in July 2026 to reopen competition for ICE's roughly $95M blockchain-analytics contract awarded to rival TRM Labs (The Block).",
+      "blurb": "Blockchain analytics company that traces cryptocurrency transactions for governments and businesses.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 55,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000106_7012_70CMSD22D00000004_7012",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE Homeland Security Investigations obligated $4.1M to Chainalysis Government Solutions in September 2026 for cryptocurrency-investigation analytics, training and case support (USAspending award 70CMSD26FR0000106).",
+          "date": "2026-09",
+          "amountUsd": 4109658,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000106_7012_70CMSD22D00000004_7012"
+        }
+      ],
+      "addedAt": "2026-12-26"
     }
   ],
   "brands": [
@@ -49910,6 +50006,130 @@
         }
       ],
       "addedAt": "2026-12-25"
+    },
+    {
+      "id": "zerofox",
+      "avoid": "ZeroFox",
+      "ownership": [
+        {
+          "firmId": "haveli_investments",
+          "stake": "majority",
+          "since": "2024"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Owned by Haveli Investments. ICE signed a ZeroFox software-license contract in July 2026, reported at $15M, serving the Homeland Security Investigations Office of Intelligence (USAspending obligation $13M); a leaked ICE memo says the agency uses ZeroFox in its \"Doxing Mitigation Initiative\" (The Intercept, Sept. 2, 2026). An ICE official quoted by The Intercept worried it amounts to internal surveillance.",
+      "blurb": "Cybersecurity software that monitors social media and the web for threats to organizations.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE signed a ZeroFox software-license contract in July 2026, reported at $15M, serving the Homeland Security Investigations Office of Intelligence (USAspending obligation $13M); a leaked ICE memo says the agency uses ZeroFox in its \"Doxing Mitigation Initiative\" (The Intercept, Sept. 2, 2026).",
+          "date": "2026-07",
+          "amountUsd": 13000000,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://theintercept.com/2026/09/02/ice-ai-whistleblower-doxing-zerofox/"
+        }
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "compliant_technologies",
+      "avoid": "Compliant Technologies (G.L.O.V.E.)",
+      "ownership": [
+        {
+          "firmId": "compliant_technologies",
+          "stake": "majority",
+          "since": "2026"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "ICE awarded Compliant Technologies a sole-source contract of about $16.7M on Aug. 26, 2026 for roughly 6,650 G.L.O.V.E. conducted-energy devices, which deliver electric shocks on contact (FedScoop, Aug. 28, 2026). Sixteen senators and House Homeland Security Committee Democrats sent ICE letters raising concerns about misuse and abuse.",
+      "blurb": "Electric-shock gloves and restraint devices sold to police, jails and federal agencies.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE awarded Compliant Technologies a sole-source contract of about $16.7M on Aug. 26, 2026 for roughly 6,650 G.L.O.V.E. conducted-energy devices, which deliver electric shocks on contact (FedScoop, Aug. 28, 2026).",
+          "date": "2026-08-26",
+          "amountUsd": 16700640,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://fedscoop.com/ice-shock-gloves-contract-compliant-technologies/"
+        }
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "chainalysis",
+      "avoid": "Chainalysis",
+      "ownership": [
+        {
+          "firmId": "chainalysis",
+          "stake": "majority",
+          "since": "2026"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "ICE Homeland Security Investigations obligated $4.1M to Chainalysis Government Solutions in September 2026 for cryptocurrency-investigation analytics, training and case support (USAspending award 70CMSD26FR0000106). Chainalysis also sued in July 2026 to reopen competition for ICE's roughly $95M blockchain-analytics contract awarded to rival TRM Labs (The Block).",
+      "blurb": "Software for tracing and analyzing cryptocurrency transactions.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE Homeland Security Investigations obligated $4.1M to Chainalysis Government Solutions in September 2026 for cryptocurrency-investigation analytics, training and case support (USAspending award 70CMSD26FR0000106).",
+          "date": "2026-09",
+          "amountUsd": 4109658,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000106_7012_70CMSD22D00000004_7012"
+        }
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "acentra_health",
+      "avoid": "Acentra Health",
+      "ownership": [
+        {
+          "firmId": "carlyle_group",
+          "stake": "majority",
+          "since": "2021"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Owned by The Carlyle Group (Washington Technology, Aug. 2026). ICE awarded Acentra Health a contract in October 2025 to process ICE Health Service Corps medical claims for detainee care, with $163M obligated and a potential value of about $982M (USAspending award 70CDCR26C00000002). Claims processing did not go live until October 2026, per Acentra's own timeline, leaving outside providers waiting on payment.",
+      "blurb": "Health-care technology company that manages claims and utilization review for government programs.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE awarded Acentra Health a contract in October 2025 to process ICE Health Service Corps medical claims for detainee care, with $163M obligated and a potential value of about $982M (USAspending award 70CDCR26C00000002).",
+          "date": "2025-10",
+          "amountUsd": 163125147,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26C00000002_7012_-NONE-_-NONE-"
+        }
+      ],
+      "addedAt": "2026-12-26"
     }
   ]
 }

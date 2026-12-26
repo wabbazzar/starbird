@@ -3812,6 +3812,24 @@
         "ruby_tuesday"
       ],
       "source": "https://pestakeholder.org/private-equity-bankruptcy/"
+    },
+    {
+      "id": "2026-12-26-usaspending_ice_contracts",
+      "date": "2026-12-26",
+      "title": "ICE's newer vendors: shock gloves, monitoring and claims",
+      "strategy": "usaspending_ice_contracts",
+      "strategyLabel": "USASpending.gov ICE contracts",
+      "value": "workers",
+      "summary": "Federal award records show ICE buying electric-shock gloves, social-media monitoring, crypto tracing and detainee medical claims processing from four companies newly added here.",
+      "body": "Compliant Technologies won a sole-source award of about $16.7 million in August 2026 for roughly 6,650 electric-shock gloves. Sixteen senators and House Homeland Security Democrats raised concerns about misuse.\n\nZeroFox, owned by private-equity firm Haveli Investments, holds a July 2026 ICE software contract, and a leaked memo says ICE uses it in a \"Doxing Mitigation Initiative.\" Chainalysis received $4.1 million in September 2026 for cryptocurrency-investigation work for Homeland Security Investigations.\n\nAcentra Health, owned by The Carlyle Group, processes medical claims for ICE detainee care: $163 million obligated, with a potential value near $982 million.",
+      "entityIds": [
+        "chainalysis",
+        "compliant_technologies",
+        "haveli_investments",
+        "acentra_health",
+        "zerofox"
+      ],
+      "source": "https://www.usaspending.gov/"
     }
   ]
 }
