@@ -22274,6 +22274,108 @@
         }
       ],
       "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ernst_young",
+      "name": "Ernst & Young (EY)",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "In June 2026 ICE awarded Ernst & Young a task order for Law Enforcement Systems and Analysis professional support to Enforcement and Removal Operations, the branch that carries out arrests, detention and deportations, with $9.4 million obligated and a potential value of $46.9 million (USAspending).",
+      "blurb": "Global professional-services firm providing audit, tax and consulting to companies and governments.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 58,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000009_7012_47QRCA25DU131_4732/",
+      "cats": [
+        "finance"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "In June 2026 ICE awarded Ernst & Young a task order for Law Enforcement Systems and Analysis professional support to Enforcement and Removal Operations, the branch that carries out arrests, detention and deportations, with $9.4 million obligated and a potential value of $46.9 million (USAspending).",
+          "date": "2026-06-02",
+          "amountUsd": 9379979,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000009_7012_47QRCA25DU131_4732/"
+        }
+      ],
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "geissele_automatics",
+      "name": "Geissele Automatics",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "ICE placed a $9.1 million delivery order with Geissele in September 2025 for precision long guns and accessories to arm its agents (USAspending). The Philadelphia Inquirer reported in August 2026, citing data compiled by The Appeal, that it was the largest ICE contract in the Philadelphia area.",
+      "blurb": "Pennsylvania maker of AR-15-style rifles, triggers and accessories for consumers, police and military.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 56,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CMSW25FR0000135_7012_70B06C22D00000020_7014/",
+      "cats": [
+        "home"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE placed a $9.1 million delivery order with Geissele in September 2025 for precision long guns and accessories to arm its agents (USAspending). The Philadelphia Inquirer reported in August 2026, citing data compiled by The Appeal, that it was the largest ICE contract in the Philadelphia area.",
+          "date": "2025-09-29",
+          "amountUsd": 9098590,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW25FR0000135_7012_70B06C22D00000020_7014/"
+        }
+      ],
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "roshel",
+      "name": "Roshel",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "ICE awarded Roshel a sole-source $7.2 million rush contract on November 28, 2025 for 20 armoured Senator tactical vehicles (USAspending; Global News). Canadian MP Jenny Kwan called the sale \"deeply troubling\" given allegations of human rights abuses by ICE, according to The Canadian Press.",
+      "blurb": "Brampton, Ontario manufacturer of armoured vehicles for police and defence customers.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 58,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://globalnews.ca/news/11556588/us-ice-canada-roshel-armoured-vehicles",
+      "cats": [
+        "tech"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE awarded Roshel a sole-source $7.2 million rush contract on November 28, 2025 for 20 armoured Senator tactical vehicles (USAspending; Global News). Canadian MP Jenny Kwan called the sale \"deeply troubling\" given allegations of human rights abuses by ICE, according to The Canadian Press.",
+          "date": "2025-11-28",
+          "amountUsd": 7234926,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000002_7012_47QSWA22D001R_4732/"
+        }
+      ],
+      "addedAt": "2026-12-27"
     }
   ],
   "brands": [
@@ -50130,6 +50232,99 @@
         }
       ],
       "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ernst_young",
+      "avoid": "Ernst & Young (EY)",
+      "ownership": [
+        {
+          "firmId": "ernst_young",
+          "stake": "majority",
+          "since": "2026"
+        }
+      ],
+      "cat": "finance",
+      "alts": [],
+      "why": "In June 2026 ICE awarded Ernst & Young a task order for Law Enforcement Systems and Analysis professional support to Enforcement and Removal Operations, the branch that carries out arrests, detention and deportations, with $9.4 million obligated and a potential value of $46.9 million (USAspending).",
+      "blurb": "Global professional-services firm providing audit, tax and consulting to companies and governments.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "In June 2026 ICE awarded Ernst & Young a task order for Law Enforcement Systems and Analysis professional support to Enforcement and Removal Operations, the branch that carries out arrests, detention and deportations, with $9.4 million obligated and a potential value of $46.9 million (USAspending).",
+          "date": "2026-06-02",
+          "amountUsd": 9379979,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000009_7012_47QRCA25DU131_4732/"
+        }
+      ],
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "geissele_automatics",
+      "avoid": "Geissele Automatics",
+      "ownership": [
+        {
+          "firmId": "geissele_automatics",
+          "stake": "majority",
+          "since": "2025"
+        }
+      ],
+      "cat": "home",
+      "alts": [],
+      "why": "ICE placed a $9.1 million delivery order with Geissele in September 2025 for precision long guns and accessories to arm its agents (USAspending). The Philadelphia Inquirer reported in August 2026, citing data compiled by The Appeal, that it was the largest ICE contract in the Philadelphia area.",
+      "blurb": "Pennsylvania maker of AR-15-style rifles, triggers and accessories for consumers, police and military.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE placed a $9.1 million delivery order with Geissele in September 2025 for precision long guns and accessories to arm its agents (USAspending). The Philadelphia Inquirer reported in August 2026, citing data compiled by The Appeal, that it was the largest ICE contract in the Philadelphia area.",
+          "date": "2025-09-29",
+          "amountUsd": 9098590,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW25FR0000135_7012_70B06C22D00000020_7014/"
+        }
+      ],
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "roshel",
+      "avoid": "Roshel",
+      "ownership": [
+        {
+          "firmId": "roshel",
+          "stake": "majority",
+          "since": "2025"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "ICE awarded Roshel a sole-source $7.2 million rush contract on November 28, 2025 for 20 armoured Senator tactical vehicles (USAspending; Global News). Canadian MP Jenny Kwan called the sale \"deeply troubling\" given allegations of human rights abuses by ICE, according to The Canadian Press.",
+      "blurb": "Brampton, Ontario manufacturer of armoured vehicles for police and defence customers.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE awarded Roshel a sole-source $7.2 million rush contract on November 28, 2025 for 20 armoured Senator tactical vehicles (USAspending; Global News). Canadian MP Jenny Kwan called the sale \"deeply troubling\" given allegations of human rights abuses by ICE, according to The Canadian Press.",
+          "date": "2025-11-28",
+          "amountUsd": 7234926,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000002_7012_47QSWA22D001R_4732/"
+        }
+      ],
+      "addedAt": "2026-12-27"
     }
   ]
 }

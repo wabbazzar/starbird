@@ -3830,6 +3830,22 @@
         "zerofox"
       ],
       "source": "https://www.usaspending.gov/"
+    },
+    {
+      "id": "2026-12-27-usaspending_ice_contracts",
+      "date": "2026-12-27",
+      "title": "ICE contracts reach consulting, rifles and armoured trucks",
+      "strategy": "usaspending_ice_contracts",
+      "strategyLabel": "USASpending.gov ICE contracts",
+      "value": "workers",
+      "summary": "Three new ICE vendors from federal award data: Ernst & Young, Geissele Automatics and Roshel.",
+      "body": "This run followed ICE's recent purchases in USAspending and added three vendors that supply different parts of enforcement.\n\nErnst & Young, one of the best-known professional-services firms, received a June 2026 task order to support systems and analysis for Enforcement and Removal Operations. $9.4 million is obligated, with a potential value of $46.9 million.\n\nGeissele Automatics, a Pennsylvania maker of AR-15-style rifles that also sells to consumers, received a $9.1 million order in September 2025 for long guns and accessories for ICE agents.\n\nRoshel, based in Brampton, Ontario, won a sole-source $7.2 million contract in November 2025 for 20 armoured vehicles. The sale drew criticism in Canada, including from MP Jenny Kwan.",
+      "entityIds": [
+        "ernst_young",
+        "geissele_automatics",
+        "roshel"
+      ],
+      "source": "https://www.usaspending.gov/"
     }
   ]
 }
