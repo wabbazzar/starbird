@@ -3846,6 +3846,22 @@
         "roshel"
       ],
       "source": "https://www.usaspending.gov/"
+    },
+    {
+      "id": "2026-12-28-usaspending_ice_contracts",
+      "date": "2026-12-28",
+      "title": "Deportation flights, mega-center blueprints and BearCats",
+      "strategy": "usaspending_ice_contracts",
+      "strategyLabel": "USASpending.gov ICE contracts",
+      "value": "workers",
+      "summary": "Three federal vendors show the money behind immigration enforcement: a self-deportation operator, a detention-center designer and an armored-vehicle maker.",
+      "body": "Salus Worldwide Solutions won a three-year, $915 million DHS contract in May 2025 to run the Project Homecoming self-deportation program, and later a $5.7 million ICE aircraft maintenance order. House Oversight Democrats are probing alleged pay-to-play around the company; the allegations are unproven and denied.\n\nKPB Services, of Holton, Kansas, holds a non-competed ICE task order, with $35.9 million obligated, for due diligence and concept design of processing and \"mega center\" detention sites, part of a push to convert warehouses.\n\nLenco Industries of Pittsfield, Massachusetts received a $4.8 million ICE order for BearCat armored vehicles in November 2025, drawing public questions from Governor Maura Healey and other state officials.",
+      "entityIds": [
+        "kpb_services",
+        "lenco_industries",
+        "salus_worldwide"
+      ],
+      "source": "https://www.usaspending.gov/"
     }
   ]
 }

@@ -22376,6 +22376,137 @@
         }
       ],
       "addedAt": "2026-12-27"
+    },
+    {
+      "id": "salus_worldwide",
+      "name": "Salus Worldwide Solutions",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Salus Worldwide Solutions won a three-year, $915 million DHS contract in May 2025 to run the Project Homecoming self-deportation program (POGO; Bloomberg Law). ICE also gave Salus a $5.7 million purchase order in May 2026 to support maintenance of government-owned aircraft (USAspending). House Oversight Democrats opened an inquiry in April 2026 into alleged pay-to-play involving former DHS adviser Corey Lewandowski and Salus; the allegations are unproven and denied.",
+      "blurb": "Virginia contractor providing aviation and logistics services to the Department of Homeland Security.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 64,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.pogo.org/investigates/massive-dhs-self-deportation-contract-challenged-as-secretive-and-unlawful",
+      "cats": [
+        "tech"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Salus Worldwide Solutions won a three-year, $915 million DHS contract in May 2025 to run the Project Homecoming self-deportation program (POGO; Bloomberg Law).",
+          "date": "2025-05",
+          "amountUsd": 915000000,
+          "amountKind": "deal",
+          "actor": "DHS",
+          "sourceUrl": "https://news.bloomberglaw.com/federal-contracting/dhs-rushed-salus-915-million-deportation-contract-suit-says"
+        },
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE also gave Salus a $5.7 million purchase order in May 2026 to support maintenance of government-owned aircraft (USAspending).",
+          "date": "2026-05-28",
+          "amountUsd": 5700000,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26P00000010_7012_-NONE-_-NONE-/"
+        },
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "House Oversight Democrats opened an inquiry in April 2026 into alleged pay-to-play involving former DHS adviser Corey Lewandowski and Salus; the allegations are unproven and denied.",
+          "date": "2026-04-02",
+          "actor": "House Oversight Committee Democrats",
+          "sourceUrl": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-escalates-probe-into-corey-lewandowskis-suspected-pay-to-play-operation-with-dhs-contracts"
+        }
+      ],
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "kpb_services",
+      "name": "KPB Services",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "ICE obligated $35.9 million to KPB Services, on a task order dated November 2025 and not competed, for due diligence and concept design of processing centers and \"mega centers\" for detention across the United States (USAspending). The work supports ICE's plan to expand detention capacity by converting vacant warehouses (Jacobin; IBTimes).",
+      "blurb": "Holton, Kansas federal contractor offering design and project management services.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 60,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000001_7012_70CMSW26D00000001_7012/",
+      "cats": [
+        "tech"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE obligated $35.9 million to KPB Services, on a task order dated November 2025 and not competed, for due diligence and concept design of processing centers and \"mega centers\" for detention across the United States (USAspending).",
+          "date": "2025-11-28",
+          "amountUsd": 35859864,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000001_7012_70CMSW26D00000001_7012/"
+        },
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "The work supports ICE's plan to expand detention capacity by converting vacant warehouses (Jacobin; IBTimes).",
+          "date": "2025-12",
+          "sourceUrl": "https://jacobin.com/2025/12/ice-warehouses-mega-detention-centers"
+        }
+      ],
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "lenco_industries",
+      "name": "Lenco Industries",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "ICE awarded Lenco Industries a $4.8 million order for BearCat armored vehicles in November 2025 (USAspending), part of what WAMC reported in February 2026 was ICE's largest contract relationship in Massachusetts. Governor Maura Healey and other Massachusetts officials publicly pressed the company over its ICE business (WAMC; Spectrum News).",
+      "blurb": "Pittsfield, Massachusetts maker of BearCat armored vehicles for police, military and federal agencies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 58,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.wamc.org/news/2026-02-10/a-berkshire-armored-vehicle-company-has-become-ices-largest-contract-in-massachusetts",
+      "cats": [
+        "tech"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE awarded Lenco Industries a $4.8 million order for BearCat armored vehicles in November 2025 (USAspending), part of what WAMC reported in February 2026 was ICE's largest contract relationship in Massachusetts.",
+          "date": "2025-11-18",
+          "amountUsd": 4785895,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FC0000001_7012_70CDCR21A00000001_7012/"
+        },
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Governor Maura Healey and other Massachusetts officials publicly pressed the company over its ICE business (WAMC; Spectrum News).",
+          "date": "2026",
+          "actor": "Massachusetts officials",
+          "sourceUrl": "https://spectrumnews1.com/ma/worcester/news/2026/03/17/pittsfield-based-company-under-fire-for-business-with-ice"
+        }
+      ],
+      "addedAt": "2026-12-28"
     }
   ],
   "brands": [
@@ -50325,6 +50456,128 @@
         }
       ],
       "addedAt": "2026-12-27"
+    },
+    {
+      "id": "salus_worldwide",
+      "avoid": "Salus Worldwide Solutions",
+      "ownership": [
+        {
+          "firmId": "salus_worldwide",
+          "stake": "majority",
+          "since": "2025"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Salus Worldwide Solutions won a three-year, $915 million DHS contract in May 2025 to run the Project Homecoming self-deportation program (POGO; Bloomberg Law). ICE also gave Salus a $5.7 million purchase order in May 2026 to support maintenance of government-owned aircraft (USAspending). House Oversight Democrats opened an inquiry in April 2026 into alleged pay-to-play involving former DHS adviser Corey Lewandowski and Salus; the allegations are unproven and denied.",
+      "blurb": "Virginia contractor providing aviation and logistics services to the Department of Homeland Security.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Salus Worldwide Solutions won a three-year, $915 million DHS contract in May 2025 to run the Project Homecoming self-deportation program (POGO; Bloomberg Law).",
+          "date": "2025-05",
+          "amountUsd": 915000000,
+          "amountKind": "deal",
+          "actor": "DHS",
+          "sourceUrl": "https://news.bloomberglaw.com/federal-contracting/dhs-rushed-salus-915-million-deportation-contract-suit-says"
+        },
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE also gave Salus a $5.7 million purchase order in May 2026 to support maintenance of government-owned aircraft (USAspending).",
+          "date": "2026-05-28",
+          "amountUsd": 5700000,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26P00000010_7012_-NONE-_-NONE-/"
+        },
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "House Oversight Democrats opened an inquiry in April 2026 into alleged pay-to-play involving former DHS adviser Corey Lewandowski and Salus; the allegations are unproven and denied.",
+          "date": "2026-04-02",
+          "actor": "House Oversight Committee Democrats",
+          "sourceUrl": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-escalates-probe-into-corey-lewandowskis-suspected-pay-to-play-operation-with-dhs-contracts"
+        }
+      ],
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "kpb_services",
+      "avoid": "KPB Services",
+      "ownership": [
+        {
+          "firmId": "kpb_services",
+          "stake": "majority",
+          "since": "2025"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "ICE obligated $35.9 million to KPB Services, on a task order dated November 2025 and not competed, for due diligence and concept design of processing centers and \"mega centers\" for detention across the United States (USAspending). The work supports ICE's plan to expand detention capacity by converting vacant warehouses (Jacobin; IBTimes).",
+      "blurb": "Holton, Kansas federal contractor offering design and project management services.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE obligated $35.9 million to KPB Services, on a task order dated November 2025 and not competed, for due diligence and concept design of processing centers and \"mega centers\" for detention across the United States (USAspending).",
+          "date": "2025-11-28",
+          "amountUsd": 35859864,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000001_7012_70CMSW26D00000001_7012/"
+        },
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "The work supports ICE's plan to expand detention capacity by converting vacant warehouses (Jacobin; IBTimes).",
+          "date": "2025-12",
+          "sourceUrl": "https://jacobin.com/2025/12/ice-warehouses-mega-detention-centers"
+        }
+      ],
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "lenco_industries",
+      "avoid": "Lenco Industries",
+      "ownership": [
+        {
+          "firmId": "lenco_industries",
+          "stake": "majority",
+          "since": "2021"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "ICE awarded Lenco Industries a $4.8 million order for BearCat armored vehicles in November 2025 (USAspending), part of what WAMC reported in February 2026 was ICE's largest contract relationship in Massachusetts. Governor Maura Healey and other Massachusetts officials publicly pressed the company over its ICE business (WAMC; Spectrum News).",
+      "blurb": "Pittsfield, Massachusetts maker of BearCat armored vehicles for police, military and federal agencies.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE awarded Lenco Industries a $4.8 million order for BearCat armored vehicles in November 2025 (USAspending), part of what WAMC reported in February 2026 was ICE's largest contract relationship in Massachusetts.",
+          "date": "2025-11-18",
+          "amountUsd": 4785895,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FC0000001_7012_70CDCR21A00000001_7012/"
+        },
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Governor Maura Healey and other Massachusetts officials publicly pressed the company over its ICE business (WAMC; Spectrum News).",
+          "date": "2026",
+          "actor": "Massachusetts officials",
+          "sourceUrl": "https://spectrumnews1.com/ma/worcester/news/2026/03/17/pittsfield-based-company-under-fire-for-business-with-ice"
+        }
+      ],
+      "addedAt": "2026-12-28"
     }
   ]
 }
