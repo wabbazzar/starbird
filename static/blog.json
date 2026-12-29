@@ -3862,6 +3862,22 @@
         "salus_worldwide"
       ],
       "source": "https://www.usaspending.gov/"
+    },
+    {
+      "id": "2026-12-29-usaspending_ice_contracts",
+      "date": "2026-12-29",
+      "title": "Clinicians, body armor and phones: three more ICE suppliers",
+      "strategy": "usaspending_ice_contracts",
+      "strategyLabel": "USASpending.gov ICE contracts",
+      "value": "workers",
+      "summary": "A staffing agency, a tactical-gear distributor and a detention phone contractor all hold ICE awards. Detention depends on ordinary services as much as on guards and software.",
+      "body": "ICE detention needs more than cells. This run adds three suppliers found in federal award records.\n\nAmergis Healthcare Staffing, formerly Maxim Healthcare Staffing, holds a medical staffing task order for the ICE Health Service Corps, with $107M obligated of a $204M ceiling. In 2011 Maxim Healthcare Services, the company it later separated from, agreed to pay about $150M to resolve billing fraud allegations.\n\nAtlantic Diving Supply received a $17M award in September 2025 for soft body armor kits for ICE agents. It agreed in 2017 to pay $16M to settle small-business contracting fraud allegations, with no determination of liability.\n\nTalton Communications holds a $38.8M contract signed in 2023 for detainee communications. In 2018 the Texas Tribune reported that separated parents in ICE custody had to pay to call family, and that rate information in Talton's posted contract appeared to be whited out.",
+      "entityIds": [
+        "amergis_healthcare_staffing",
+        "atlantic_diving_supply",
+        "talton_communications"
+      ],
+      "source": "https://www.usaspending.gov/"
     }
   ]
 }

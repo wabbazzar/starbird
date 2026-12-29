@@ -22507,6 +22507,102 @@
         }
       ],
       "addedAt": "2026-12-28"
+    },
+    {
+      "id": "amergis_healthcare_staffing",
+      "name": "Amergis Healthcare Staffing",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Holds a medical staffing task order for the ICE Health Service Corps, which provides care in immigration detention: signed September 2024, $107M obligated of a $204M ceiling (USAspending award 70CDCR24FR0000061). Formerly Maxim Healthcare Staffing (renamed April 2024). Maxim Healthcare Services, the company it separated from in 2022, agreed in 2011 to pay about $150M to resolve criminal and civil Medicaid and Veterans Affairs billing fraud allegations (US Department of Justice).",
+      "blurb": "Healthcare staffing agency supplying clinicians to hospitals, schools and government clients.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 62,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000061_7012_70CDCR23D00000010_7012",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Holds a medical staffing task order for the ICE Health Service Corps, which provides care in immigration detention: signed September 2024, $107M obligated of a $204M ceiling (USAspending award 70CDCR24FR0000061).",
+          "date": "2024-09-12",
+          "amountUsd": 106991321,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000061_7012_70CDCR23D00000010_7012"
+        }
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "atlantic_diving_supply",
+      "name": "Atlantic Diving Supply (ADS)",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Supplies ICE law enforcement agents: a $17M September 2025 award for Level IIIA soft body armor kits for ICE's Office of Firearms and Tactical Programs (USAspending award 70CMSW25FR0000139). In 2017 ADS agreed to pay $16M to settle False Claims Act allegations that it conspired with purported small businesses to obtain set-aside contracts fraudulently, with no determination of liability; its former CEO agreed to pay $20M in 2019 (US Department of Justice).",
+      "blurb": "Defense and law-enforcement equipment distributor based in Virginia Beach.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 64,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CMSW25FR0000139_7012_70CMSW24D00000002_7012",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Supplies ICE law enforcement agents: a $17M September 2025 award for Level IIIA soft body armor kits for ICE's Office of Firearms and Tactical Programs (USAspending award 70CMSW25FR0000139).",
+          "date": "2025-09-26",
+          "amountUsd": 16993997,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW25FR0000139_7012_70CMSW24D00000002_7012"
+        }
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "talton_communications",
+      "name": "Talton Communications",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Runs the telephone service for people held in ICE detention: a $38.8M contract for non-citizen communications services signed July 2023 (USAspending award 70CDCR23FR0000044). The Texas Tribune reported in 2018 that Talton serviced all ICE-operated facilities, that detained separated parents had to pay to call family, and that rate information in Talton's posted contract appeared to be whited out.",
+      "blurb": "Detention-facility telephone and tablet service contractor.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 60,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR23FR0000044_7012_70CDCR23D00000005_7012",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Runs the telephone service for people held in ICE detention: a $38.8M contract for non-citizen communications services signed July 2023 (USAspending award 70CDCR23FR0000044).",
+          "date": "2023-07-27",
+          "amountUsd": 38776485,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR23FR0000044_7012_70CDCR23D00000005_7012"
+        }
+      ],
+      "addedAt": "2026-12-29"
     }
   ],
   "brands": [
@@ -50578,6 +50674,99 @@
         }
       ],
       "addedAt": "2026-12-28"
+    },
+    {
+      "id": "amergis_healthcare_staffing",
+      "avoid": "Amergis Healthcare Staffing",
+      "ownership": [
+        {
+          "firmId": "amergis_healthcare_staffing",
+          "stake": "majority",
+          "since": "1988"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "Holds a medical staffing task order for the ICE Health Service Corps, which provides care in immigration detention: signed September 2024, $107M obligated of a $204M ceiling (USAspending award 70CDCR24FR0000061). Formerly Maxim Healthcare Staffing (renamed April 2024). Maxim Healthcare Services, the company it separated from in 2022, agreed in 2011 to pay about $150M to resolve criminal and civil Medicaid and Veterans Affairs billing fraud allegations (US Department of Justice).",
+      "blurb": "Healthcare staffing agency placing nurses, clinicians and school staff across the United States.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Holds a medical staffing task order for the ICE Health Service Corps, which provides care in immigration detention: signed September 2024, $107M obligated of a $204M ceiling (USAspending award 70CDCR24FR0000061).",
+          "date": "2024-09-12",
+          "amountUsd": 106991321,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000061_7012_70CDCR23D00000010_7012"
+        }
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "atlantic_diving_supply",
+      "avoid": "Atlantic Diving Supply (ADS)",
+      "ownership": [
+        {
+          "firmId": "atlantic_diving_supply",
+          "stake": "majority",
+          "since": "1997"
+        }
+      ],
+      "cat": "retail",
+      "alts": [],
+      "why": "Supplies ICE law enforcement agents: a $17M September 2025 award for Level IIIA soft body armor kits for ICE's Office of Firearms and Tactical Programs (USAspending award 70CMSW25FR0000139). In 2017 ADS agreed to pay $16M to settle False Claims Act allegations that it conspired with purported small businesses to obtain set-aside contracts fraudulently, with no determination of liability; its former CEO agreed to pay $20M in 2019 (US Department of Justice).",
+      "blurb": "Virginia Beach distributor of tactical, survival and operational equipment to military and law enforcement.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Supplies ICE law enforcement agents: a $17M September 2025 award for Level IIIA soft body armor kits for ICE's Office of Firearms and Tactical Programs (USAspending award 70CMSW25FR0000139).",
+          "date": "2025-09-26",
+          "amountUsd": 16993997,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSW25FR0000139_7012_70CMSW24D00000002_7012"
+        }
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "talton_communications",
+      "avoid": "Talton Communications",
+      "ownership": [
+        {
+          "firmId": "talton_communications",
+          "stake": "majority",
+          "since": "2018"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Runs the telephone service for people held in ICE detention: a $38.8M contract for non-citizen communications services signed July 2023 (USAspending award 70CDCR23FR0000044). The Texas Tribune reported in 2018 that Talton serviced all ICE-operated facilities, that detained separated parents had to pay to call family, and that rate information in Talton's posted contract appeared to be whited out.",
+      "blurb": "Provides phone and tablet communication services inside detention facilities.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Runs the telephone service for people held in ICE detention: a $38.8M contract for non-citizen communications services signed July 2023 (USAspending award 70CDCR23FR0000044).",
+          "date": "2023-07-27",
+          "amountUsd": 38776485,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR23FR0000044_7012_70CDCR23D00000005_7012"
+        }
+      ],
+      "addedAt": "2026-12-29"
     }
   ]
 }
