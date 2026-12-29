@@ -112,7 +112,7 @@ Backfill and audit trail:
   `docs/harm-score-recalibration-2026-09.md`.
 - `scripts/merge-duplicate-firms.mjs` — merged three duplicate firm records
   (Leonard Green ×2, Clorox ×2, George's ×2); firm count 451 → 448 at the time
-  of that merge (the runner has since added new firms; 651 as of 2026-12-28).
+  of that merge (the runner has since added new firms; 654 as of 2026-12-29).
 
 Per-cohort median `harmScore` was 60 (Apr) → 79 (Jul), i.e. rank order encoded
 *research date*. After the scope pass it is 62–70 across all cohorts;
@@ -122,11 +122,11 @@ picking a number. The drift also ran the other way: firms added after the
 2026-10-15 prompt change scored low (spread 21). `2798fcc` rescaled them with
 `scripts/rescale-post-gate-scores.mjs` (audit:
 `docs/harm-score-rescale-2026-12.md`) and added low-side anchors to the runner
-prompt. As of 2026-12-28 the check passes, but the spread is 10, exactly at the limit.
+prompt. As of 2026-12-29 the check passes, but the spread is 10, exactly at the limit.
 
 ## Key rule: tags need evidence
 
-Every harm tag on a brand or firm MUST have corresponding evidence in the `why` (brands) or `summary` (firms) field. Since the Phase 3 evidence backfill (`48f6736`), every firm and brand also carries a structured `evidence[]` array — one entry per tag, with `text`/`date`/`amountUsd`/`amountKind`/`actor`/`sourceUrl` — currently 651/651 firms and 929/929 brands. `scripts/dq-check.mjs` enforces tag→evidence linkage against this array (fails on any harm/align tag missing a matching `evidence.tag`) and is one of the data-quality gate commands in `.agents/gates.md`. When the runner adds a new tag to an existing entry, it must append both the prose evidence and a matching `evidence[]` entry. Note: the nightly release pass (`.agents/release.md` step 4) still only describes a `scripts/check-evidence-coverage.py` sampling check that was never written — `dq-check.mjs` has since covered that gap for any entity carrying `evidence[]`.
+Every harm tag on a brand or firm MUST have corresponding evidence in the `why` (brands) or `summary` (firms) field. Since the Phase 3 evidence backfill (`48f6736`), every firm and brand also carries a structured `evidence[]` array — one entry per tag, with `text`/`date`/`amountUsd`/`amountKind`/`actor`/`sourceUrl` — currently 654/654 firms and 932/932 brands. `scripts/dq-check.mjs` enforces tag→evidence linkage against this array (fails on any harm/align tag missing a matching `evidence.tag`) and is one of the data-quality gate commands in `.agents/gates.md`. When the runner adds a new tag to an existing entry, it must append both the prose evidence and a matching `evidence[]` entry. Note: the nightly release pass (`.agents/release.md` step 4) still only describes a `scripts/check-evidence-coverage.py` sampling check that was never written — `dq-check.mjs` has since covered that gap for any entity carrying `evidence[]`.
 
 ## `/shop` skill
 
