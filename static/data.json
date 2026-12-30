@@ -22603,6 +22603,80 @@
         }
       ],
       "addedAt": "2026-12-29"
+    },
+    {
+      "id": "paragon_professional_services",
+      "name": "Paragon Professional Services",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Paragon Professional Services provides detention and transportation services at ICE's El Paso Service Processing Center under a sole-source guard services contract first awarded in September 2022; ICE's new task orders to the company since January 2025 total about $130 million (USAspending.gov). It is registered as an Alaska Native Corporation-owned firm.",
+      "blurb": "Federal services contractor providing guard, detention and transportation staffing.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 62,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000128_7012_70CDCR22D00000012_7012/",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Paragon Professional Services provides detention and transportation services at ICE's El Paso Service Processing Center under a sole-source guard services contract first awarded in September 2022; ICE's new task orders to the company since January 2025 total about $130 million (USAspending.gov).",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000128_7012_70CDCR22D00000012_7012/",
+          "date": "2025",
+          "amountUsd": 130000000,
+          "amountKind": "deal",
+          "actor": "ICE"
+        }
+      ],
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "mckesson",
+      "name": "McKesson",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "McKesson supplies pharmaceuticals to the ICE Health Service Corps, which runs medical care in immigration detention, including an $18.6 million order signed in January 2026 (USAspending.gov). McKesson agreed in July 2021 to pay up to $7.9 billion over 18 years to resolve claims by states and local governments that it helped fuel the opioid epidemic through its drug distribution (Axios).",
+      "blurb": "Distributes pharmaceuticals and medical supplies to pharmacies, hospitals and government agencies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 68,
+      "scope": "single_company",
+      "role": "actor",
+      "source": "https://www.axios.com/2021/07/21/jnj-mckesson-cardinal-amerisourcebergen-opioids-settlement",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation",
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "McKesson supplies pharmaceuticals to the ICE Health Service Corps, which runs medical care in immigration detention, including an $18.6 million order signed in January 2026 (USAspending.gov).",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000011_7012_36W79720D0001_3600/",
+          "date": "2026-01",
+          "amountUsd": 18592000,
+          "amountKind": "deal",
+          "actor": "ICE"
+        },
+        {
+          "tag": "health_general",
+          "text": "McKesson agreed in July 2021 to pay up to $7.9 billion over 18 years to resolve claims by states and local governments that it helped fuel the opioid epidemic through its drug distribution (Axios).",
+          "sourceUrl": "https://www.axios.com/2021/07/21/jnj-mckesson-cardinal-amerisourcebergen-opioids-settlement",
+          "date": "2021-07",
+          "amountUsd": 7900000000,
+          "amountKind": "settlement",
+          "actor": "State attorneys general"
+        }
+      ],
+      "addedAt": "2026-12-30"
     }
   ],
   "brands": [
@@ -50767,6 +50841,140 @@
         }
       ],
       "addedAt": "2026-12-29"
+    },
+    {
+      "id": "paragon_professional_services",
+      "avoid": "Paragon Professional Services",
+      "ownership": [
+        {
+          "firmId": "paragon_professional_services",
+          "stake": "majority",
+          "since": "2022"
+        }
+      ],
+      "cat": "finance",
+      "alts": [],
+      "why": "Paragon Professional Services provides detention and transportation services at ICE's El Paso Service Processing Center under a sole-source guard services contract first awarded in September 2022; ICE's new task orders to the company since January 2025 total about $130 million (USAspending.gov). It is registered as an Alaska Native Corporation-owned firm.",
+      "blurb": "Federal services contractor providing guard, detention and transportation staffing.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Paragon Professional Services provides detention and transportation services at ICE's El Paso Service Processing Center under a sole-source guard services contract first awarded in September 2022; ICE's new task orders to the company since January 2025 total about $130 million (USAspending.gov).",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000128_7012_70CDCR22D00000012_7012/",
+          "date": "2025",
+          "amountUsd": 130000000,
+          "amountKind": "deal",
+          "actor": "ICE"
+        }
+      ],
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "mckesson",
+      "avoid": "McKesson",
+      "ownership": [
+        {
+          "firmId": "mckesson",
+          "stake": "majority",
+          "since": "1833"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "McKesson supplies pharmaceuticals to the ICE Health Service Corps, which runs medical care in immigration detention, including an $18.6 million order signed in January 2026 (USAspending.gov). McKesson agreed in July 2021 to pay up to $7.9 billion over 18 years to resolve claims by states and local governments that it helped fuel the opioid epidemic through its drug distribution (Axios).",
+      "blurb": "Distributes pharmaceuticals and medical supplies to pharmacies, hospitals and government agencies.",
+      "harms": [
+        "workers_ice_cooperation",
+        "health_general"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "McKesson supplies pharmaceuticals to the ICE Health Service Corps, which runs medical care in immigration detention, including an $18.6 million order signed in January 2026 (USAspending.gov).",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000011_7012_36W79720D0001_3600/",
+          "date": "2026-01",
+          "amountUsd": 18592000,
+          "amountKind": "deal",
+          "actor": "ICE"
+        },
+        {
+          "tag": "health_general",
+          "text": "McKesson agreed in July 2021 to pay up to $7.9 billion over 18 years to resolve claims by states and local governments that it helped fuel the opioid epidemic through its drug distribution (Axios).",
+          "sourceUrl": "https://www.axios.com/2021/07/21/jnj-mckesson-cardinal-amerisourcebergen-opioids-settlement",
+          "date": "2021-07",
+          "amountUsd": 7900000000,
+          "amountKind": "settlement",
+          "actor": "State attorneys general"
+        }
+      ],
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "guidehouse",
+      "avoid": "Guidehouse",
+      "ownership": [
+        {
+          "firmId": "bain_capital",
+          "stake": "majority",
+          "since": "2023"
+        }
+      ],
+      "cat": "finance",
+      "alts": [],
+      "why": "Guidehouse provides ICE with transportation analysis and support for the Transportation and Removal Program, which carries out deportations, under a February 2025 award with a ceiling of about $23.8 million (USAspending.gov). Bain Capital agreed to buy Guidehouse from Veritas Capital in November 2023 in a $5.3 billion deal.",
+      "blurb": "Consulting firm serving government agencies and commercial clients.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Guidehouse provides ICE with transportation analysis and support for the Transportation and Removal Program, which carries out deportations, under a February 2025 award with a ceiling of about $23.8 million (USAspending.gov).",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000023_7012_GS00Q14OADU142_4732/",
+          "date": "2025-02",
+          "amountUsd": 23792866,
+          "amountKind": "deal",
+          "actor": "ICE"
+        }
+      ],
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "peraton",
+      "avoid": "Peraton",
+      "ownership": [
+        {
+          "firmId": "veritas_capital",
+          "stake": "majority",
+          "since": "2017"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "Peraton Risk Decision performs background investigations for ICE's Office of Professional Responsibility, with about $28 million in new ICE awards since January 2025 (USAspending.gov). Veritas Capital formed Peraton in 2017.",
+      "blurb": "National security and government technology services contractor.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Peraton Risk Decision performs background investigations for ICE's Office of Professional Responsibility, with about $28 million in new ICE awards since January 2025 (USAspending.gov).",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FC0000065_7012_70CMSD26A00000004_7012/",
+          "date": "2025",
+          "amountUsd": 28000000,
+          "amountKind": "deal",
+          "actor": "ICE"
+        }
+      ],
+      "addedAt": "2026-12-30"
     }
   ]
 }

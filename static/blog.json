@@ -3878,6 +3878,23 @@
         "talton_communications"
       ],
       "source": "https://www.usaspending.gov/"
+    },
+    {
+      "id": "2026-12-30-usaspending_ice_contracts",
+      "date": "2026-12-30",
+      "title": "ICE's detention machine: guards, drugs, checks and consultants",
+      "strategy": "usaspending_ice_contracts",
+      "strategyLabel": "USASpending.gov ICE contracts",
+      "value": "workers",
+      "summary": "New ICE contract records point to four suppliers behind detention and removals, from El Paso guard services to pharmaceuticals and deportation transport analysis.",
+      "body": "This run followed ICE contract records on USAspending.gov past the familiar surveillance names to the companies that keep detention running day to day.\n\nParagon Professional Services provides detention and transportation services at ICE's El Paso Service Processing Center, with about $130 million in new ICE task orders since January 2025. McKesson supplies drugs to the ICE Health Service Corps, including an $18.6 million order in January 2026. McKesson also agreed in 2021 to pay up to $7.9 billion to resolve opioid claims.\n\nTwo more sit inside private equity portfolios. Guidehouse, which Bain Capital agreed to buy in 2023, analyzes ICE's Transportation and Removal Program. Peraton, formed by Veritas Capital, runs background investigations for the agency.",
+      "entityIds": [
+        "mckesson",
+        "paragon_professional_services",
+        "guidehouse",
+        "peraton"
+      ],
+      "source": "https://www.usaspending.gov/"
     }
   ]
 }
