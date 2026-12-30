@@ -166,6 +166,15 @@ describe('runner push failure visibility', () => {
     expect(r.jobEnds[0]).toMatch(/reason=push_failed/);
   });
 
+  it('a failing notifier never turns a published run into a failed one', () => {
+    const r = fixture({ gitignoreHasWorktrees: true, diverge: false, notifyFails: true });
+    expect(r.remoteHead).toBe(r.localHead);
+    expect(r.status).toBe(0);
+    expect(r.jobEnds).toHaveLength(1);
+    expect(r.jobEnds[0]).toMatch(/status=ok/);
+    expect(r.titles).toEqual(['Starbird Runner — Daily']); // and no second page that says FAILED
+  });
+
   it('control: successful daily push -> normal ok outcome, remote advanced', () => {
     const r = fixture({ gitignoreHasWorktrees: true, diverge: false });
     expect(r.status).toBe(0);

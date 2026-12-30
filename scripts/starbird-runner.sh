@@ -502,9 +502,9 @@ fi
 
 if [ -x "$NOTIFY" ]; then
   if [ "$EXIT" = "0" ]; then
-    "$NOTIFY" "Starbird Runner — $MODE_LABEL" "$SUMMARY"
+    "$NOTIFY" "Starbird Runner — $MODE_LABEL" "$SUMMARY" || true
   else
-    "$NOTIFY" "Starbird Runner FAILED — $MODE_LABEL" "$SUMMARY"
+    "$NOTIFY" "Starbird Runner FAILED — $MODE_LABEL" "$SUMMARY" || true
   fi
 else
   echo "[starbird-runner] notify.sh not found at $NOTIFY — skipping notification" >> "$LOG_FILE"
