@@ -3895,6 +3895,22 @@
         "peraton"
       ],
       "source": "https://www.usaspending.gov/"
+    },
+    {
+      "id": "2026-12-31-usaspending_ice_contracts",
+      "date": "2026-12-31",
+      "title": "Behind ICE detention: the transport and medical staffing vendors",
+      "strategy": "usaspending_ice_contracts",
+      "strategyLabel": "USASpending.gov ICE contracts",
+      "value": "workers",
+      "summary": "Three new ICE vendors from federal award data supply the vans, guards and medical staff that keep detention running.",
+      "body": "This run followed ICE's detention spending in USAspending and added three vendors that do the day-to-day work of holding and moving people.\n\nSpectrum Security Services, based in Jamul, California, transports detainees for ICE in the Los Angeles area. Its current order has $38.8 million obligated, and its ICE work goes back to at least 2011.\n\nInGenesis, of San Antonio, supplies medical staff to the ICE Health Service Corps. A September 2024 task order carries $79.9 million in obligations and could reach $161.6 million.\n\nThe Arora Group, of Gaithersburg, Maryland, holds a parallel medical staffing order with $90.7 million obligated and a potential value of $235.9 million. These awards show who is paid for the work; they are not findings of misconduct in that care.",
+      "entityIds": [
+        "arora_group",
+        "ingenesis",
+        "spectrum_security_services"
+      ],
+      "source": "https://www.usaspending.gov/"
     }
   ]
 }

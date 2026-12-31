@@ -22677,6 +22677,108 @@
         }
       ],
       "addedAt": "2026-12-30"
+    },
+    {
+      "id": "spectrum_security_services",
+      "name": "Spectrum Security Services",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "ICE ordered detention transportation services for its Los Angeles area of responsibility from Spectrum Security Services, with $38.8 million obligated and a potential value of $50 million over October 2024 to October 2026 (USAspending). The company has held ICE detention officer and transportation work since at least a 2011 order with $142 million obligated (USAspending).",
+      "blurb": "Jamul, California firm that guards and transports federal prisoners and detainees.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 60,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000003_7012_47QSWA23D003U_4732",
+      "cats": [
+        "finance"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE ordered detention transportation services for its Los Angeles area of responsibility from Spectrum Security Services, with $38.8 million obligated and a potential value of $50 million over October 2024 to October 2026 (USAspending). The company has held ICE detention officer and transportation work since at least a 2011 order with $142 million obligated (USAspending).",
+          "date": "2024-10-30",
+          "amountUsd": 38777195,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000003_7012_47QSWA23D003U_4732"
+        }
+      ],
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "ingenesis",
+      "name": "InGenesis",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "InGenesis staffs immigration detention health care for the ICE Health Service Corps: a September 2024 task order has $79.9 million obligated and a potential value of $161.6 million (USAspending). An earlier ICE medical staffing order to the company, running from 2012 to 2018, obligated $280 million (USAspending).",
+      "blurb": "San Antonio workforce company that supplies medical and other staff to employers and agencies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 55,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000032_7012_70CDCR23D00000007_7012",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "InGenesis staffs immigration detention health care for the ICE Health Service Corps: a September 2024 task order has $79.9 million obligated and a potential value of $161.6 million (USAspending). An earlier ICE medical staffing order to the company, running from 2012 to 2018, obligated $280 million (USAspending).",
+          "date": "2024-09-20",
+          "amountUsd": 79903229,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000032_7012_70CDCR23D00000007_7012"
+        }
+      ],
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "arora_group",
+      "name": "The Arora Group",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "ICE gave The Arora Group a medical staffing task order for immigration detention in July 2024, with $90.7 million obligated and a potential value of $235.9 million through 2029 (USAspending). DHS lists the company among the awardees of its ICE medical staffing contract vehicle, which provides round-the-clock on-site care for detainees.",
+      "blurb": "Gaithersburg, Maryland company that supplies medical staff to federal agencies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 55,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000035_7012_70CDCR23D00000006_7012",
+      "cats": [
+        "health"
+      ],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE gave The Arora Group a medical staffing task order for immigration detention in July 2024, with $90.7 million obligated and a potential value of $235.9 million through 2029 (USAspending). DHS lists the company among the awardees of its ICE medical staffing contract vehicle, which provides round-the-clock on-site care for detainees.",
+          "date": "2024-07-22",
+          "amountUsd": 90717531,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000035_7012_70CDCR23D00000006_7012"
+        }
+      ],
+      "addedAt": "2026-12-31"
     }
   ],
   "brands": [
@@ -50975,6 +51077,99 @@
         }
       ],
       "addedAt": "2026-12-30"
+    },
+    {
+      "id": "spectrum_security_services",
+      "avoid": "Spectrum Security Services",
+      "ownership": [
+        {
+          "firmId": "spectrum_security_services",
+          "stake": "majority",
+          "since": "2011"
+        }
+      ],
+      "cat": "finance",
+      "alts": [],
+      "why": "ICE ordered detention transportation services for its Los Angeles area of responsibility from Spectrum Security Services, with $38.8 million obligated and a potential value of $50 million over October 2024 to October 2026 (USAspending). The company has held ICE detention officer and transportation work since at least a 2011 order with $142 million obligated (USAspending).",
+      "blurb": "Jamul, California firm that guards and transports federal prisoners and detainees.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE ordered detention transportation services for its Los Angeles area of responsibility from Spectrum Security Services, with $38.8 million obligated and a potential value of $50 million over October 2024 to October 2026 (USAspending). The company has held ICE detention officer and transportation work since at least a 2011 order with $142 million obligated (USAspending).",
+          "date": "2024-10-30",
+          "amountUsd": 38777195,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR25FR0000003_7012_47QSWA23D003U_4732"
+        }
+      ],
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "ingenesis",
+      "avoid": "InGenesis",
+      "ownership": [
+        {
+          "firmId": "ingenesis",
+          "stake": "majority",
+          "since": "2012"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "InGenesis staffs immigration detention health care for the ICE Health Service Corps: a September 2024 task order has $79.9 million obligated and a potential value of $161.6 million (USAspending). An earlier ICE medical staffing order to the company, running from 2012 to 2018, obligated $280 million (USAspending).",
+      "blurb": "San Antonio workforce company that supplies medical and other staff to employers and agencies.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "InGenesis staffs immigration detention health care for the ICE Health Service Corps: a September 2024 task order has $79.9 million obligated and a potential value of $161.6 million (USAspending). An earlier ICE medical staffing order to the company, running from 2012 to 2018, obligated $280 million (USAspending).",
+          "date": "2024-09-20",
+          "amountUsd": 79903229,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000032_7012_70CDCR23D00000007_7012"
+        }
+      ],
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "arora_group",
+      "avoid": "The Arora Group",
+      "ownership": [
+        {
+          "firmId": "arora_group",
+          "stake": "majority",
+          "since": "2023"
+        }
+      ],
+      "cat": "health",
+      "alts": [],
+      "why": "ICE gave The Arora Group a medical staffing task order for immigration detention in July 2024, with $90.7 million obligated and a potential value of $235.9 million through 2029 (USAspending). DHS lists the company among the awardees of its ICE medical staffing contract vehicle, which provides round-the-clock on-site care for detainees.",
+      "blurb": "Gaithersburg, Maryland company that supplies medical staff to federal agencies.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "ICE gave The Arora Group a medical staffing task order for immigration detention in July 2024, with $90.7 million obligated and a potential value of $235.9 million through 2029 (USAspending). DHS lists the company among the awardees of its ICE medical staffing contract vehicle, which provides round-the-clock on-site care for detainees.",
+          "date": "2024-07-22",
+          "amountUsd": 90717531,
+          "amountKind": "deal",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR24FR0000035_7012_70CDCR23D00000006_7012"
+        }
+      ],
+      "addedAt": "2026-12-31"
     }
   ]
 }
