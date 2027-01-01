@@ -22779,6 +22779,102 @@
         }
       ],
       "addedAt": "2026-12-31"
+    },
+    {
+      "id": "lukos",
+      "name": "Lukos",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Tampa-based Lukos, LLC holds an ICE task order for custody and resource coordinators, with about $35.3 million obligated, running September 2022 to September 2027 (USAspending award 70CDCR22FR0000048), placing its contract staff inside ICE's detention operations.",
+      "blurb": "Tampa-based government services contractor staffing custody support for federal agencies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 58,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR22FR0000048_7012_47QRAD20D1155_4732",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Tampa-based Lukos, LLC holds an ICE task order for custody and resource coordinators, with about $35.3 million obligated, running September 2022 to September 2027 (USAspending award 70CDCR22FR0000048), placing its contract staff inside ICE's detention operations.",
+          "date": "2022-09-30",
+          "amountUsd": 35276752,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR22FR0000048_7012_47QRAD20D1155_4732"
+        }
+      ],
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "creative_corrections",
+      "name": "Creative Corrections",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "Beaumont, Texas-based Creative Corrections, LLC held an ICE task order for detainee death reviews and inspections from March 2021 to September 2026, with about $30.7 million obligated (USAspending award 70CDCR21FR0000019), making it a paid part of ICE's own oversight of its detention system; an ICE death review states its reviewers were assisted by the firm's contract experts (https://www.ice.gov/doclib/foia/reports/ddrCaleroMendozaOPR.pdf).",
+      "blurb": "Beaumont, Texas consulting firm providing corrections and detention inspection and review experts.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 56,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CDCR21FR0000019_7012_GS00F013AA_4732",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Beaumont, Texas-based Creative Corrections, LLC held an ICE task order for detainee death reviews and inspections from March 2021 to September 2026, with about $30.7 million obligated (USAspending award 70CDCR21FR0000019), making it a paid part of ICE's own oversight of its detention system; an ICE death review states its reviewers were assisted by the firm's contract experts (https://www.ice.gov/doclib/foia/reports/ddrCaleroMendozaOPR.pdf).",
+          "date": "2021-03-18",
+          "amountUsd": 30683295,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR21FR0000019_7012_GS00F013AA_4732"
+        }
+      ],
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "kace_company",
+      "name": "The KACE Company",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "The KACE Company of Ashburn, Virginia provides monitoring, transcription and translation for ICE Homeland Security Investigations nationwide under a September 2025 order with about $40.5 million obligated and a ceiling of about $126.9 million (USAspending award 70CMSD25FR0000101), following earlier ICE Title III (wiretap) monitoring orders dating to 2018 (HigherGov, order 70CMSW18FR0000058).",
+      "blurb": "Ashburn, Virginia contractor providing monitoring, transcription and translation services to government agencies.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 58,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.usaspending.gov/award/CONT_AWD_70CMSD25FR0000101_7012_47QRAA20D008Q_4732",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "The KACE Company of Ashburn, Virginia provides monitoring, transcription and translation for ICE Homeland Security Investigations nationwide under a September 2025 order with about $40.5 million obligated and a ceiling of about $126.9 million (USAspending award 70CMSD25FR0000101), following earlier ICE Title III (wiretap) monitoring orders dating to 2018 (HigherGov, order 70CMSW18FR0000058).",
+          "date": "2025-09-30",
+          "amountUsd": 40509237,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSD25FR0000101_7012_47QRAA20D008Q_4732"
+        }
+      ],
+      "addedAt": "2027-01-01"
     }
   ],
   "brands": [
@@ -51170,6 +51266,99 @@
         }
       ],
       "addedAt": "2026-12-31"
+    },
+    {
+      "id": "lukos",
+      "avoid": "Lukos",
+      "ownership": [
+        {
+          "firmId": "lukos",
+          "stake": "majority",
+          "since": "2022"
+        }
+      ],
+      "cat": "finance",
+      "alts": [],
+      "why": "Tampa-based Lukos, LLC holds an ICE task order for custody and resource coordinators, with about $35.3 million obligated, running September 2022 to September 2027 (USAspending award 70CDCR22FR0000048), placing its contract staff inside ICE's detention operations.",
+      "blurb": "Tampa-based government services contractor staffing custody support for federal agencies.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Tampa-based Lukos, LLC holds an ICE task order for custody and resource coordinators, with about $35.3 million obligated, running September 2022 to September 2027 (USAspending award 70CDCR22FR0000048), placing its contract staff inside ICE's detention operations.",
+          "date": "2022-09-30",
+          "amountUsd": 35276752,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR22FR0000048_7012_47QRAD20D1155_4732"
+        }
+      ],
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "creative_corrections",
+      "avoid": "Creative Corrections",
+      "ownership": [
+        {
+          "firmId": "creative_corrections",
+          "stake": "majority",
+          "since": "2021"
+        }
+      ],
+      "cat": "finance",
+      "alts": [],
+      "why": "Beaumont, Texas-based Creative Corrections, LLC held an ICE task order for detainee death reviews and inspections from March 2021 to September 2026, with about $30.7 million obligated (USAspending award 70CDCR21FR0000019), making it a paid part of ICE's own oversight of its detention system; an ICE death review states its reviewers were assisted by the firm's contract experts (https://www.ice.gov/doclib/foia/reports/ddrCaleroMendozaOPR.pdf).",
+      "blurb": "Beaumont, Texas consulting firm providing corrections and detention inspection and review experts.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "Beaumont, Texas-based Creative Corrections, LLC held an ICE task order for detainee death reviews and inspections from March 2021 to September 2026, with about $30.7 million obligated (USAspending award 70CDCR21FR0000019), making it a paid part of ICE's own oversight of its detention system; an ICE death review states its reviewers were assisted by the firm's contract experts (https://www.ice.gov/doclib/foia/reports/ddrCaleroMendozaOPR.pdf).",
+          "date": "2021-03-18",
+          "amountUsd": 30683295,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR21FR0000019_7012_GS00F013AA_4732"
+        }
+      ],
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "kace_company",
+      "avoid": "The KACE Company",
+      "ownership": [
+        {
+          "firmId": "kace_company",
+          "stake": "majority",
+          "since": "2018"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "The KACE Company of Ashburn, Virginia provides monitoring, transcription and translation for ICE Homeland Security Investigations nationwide under a September 2025 order with about $40.5 million obligated and a ceiling of about $126.9 million (USAspending award 70CMSD25FR0000101), following earlier ICE Title III (wiretap) monitoring orders dating to 2018 (HigherGov, order 70CMSW18FR0000058).",
+      "blurb": "Ashburn, Virginia contractor providing monitoring, transcription and translation services to government agencies.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "The KACE Company of Ashburn, Virginia provides monitoring, transcription and translation for ICE Homeland Security Investigations nationwide under a September 2025 order with about $40.5 million obligated and a ceiling of about $126.9 million (USAspending award 70CMSD25FR0000101), following earlier ICE Title III (wiretap) monitoring orders dating to 2018 (HigherGov, order 70CMSW18FR0000058).",
+          "date": "2025-09-30",
+          "amountUsd": 40509237,
+          "amountKind": "revenue",
+          "actor": "ICE",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CMSD25FR0000101_7012_47QRAA20D008Q_4732"
+        }
+      ],
+      "addedAt": "2027-01-01"
     }
   ]
 }

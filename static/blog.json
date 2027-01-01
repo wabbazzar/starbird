@@ -3911,6 +3911,22 @@
         "spectrum_security_services"
       ],
       "source": "https://www.usaspending.gov/"
+    },
+    {
+      "id": "2027-01-01-usaspending_ice_contracts",
+      "date": "2027-01-01",
+      "title": "Inside the detention machine: coordinators, reviewers, listeners",
+      "strategy": "usaspending_ice_contracts",
+      "strategyLabel": "USASpending.gov ICE contracts",
+      "value": "workers",
+      "summary": "Three lesser-known ICE contractors handle custody coordination, detainee death reviews and investigative monitoring. None is a household name, but each is paid to keep the system running.",
+      "body": "This run followed ICE's own service contracts on USAspending past the detention operators to the firms doing support work around them.\n\nLukos, of Tampa, has about $35.3 million obligated on a 2022 order for custody and resource coordinators that runs to 2027. Creative Corrections, of Beaumont, Texas, had about $30.7 million obligated for detainee death reviews and inspections from 2021 to 2026, which put a paid contractor inside ICE's checks on its own facilities.\n\nThe KACE Company, of Ashburn, Virginia, provides monitoring, transcription and translation for Homeland Security Investigations. Its September 2025 order has about $40.5 million obligated and could reach about $126.9 million.\n\nThe records show what each firm was hired to do. They do not, on their own, show misconduct by these companies.",
+      "entityIds": [
+        "creative_corrections",
+        "kace_company",
+        "lukos"
+      ],
+      "source": "https://www.usaspending.gov/"
     }
   ]
 }
