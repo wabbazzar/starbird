@@ -22875,6 +22875,102 @@
         }
       ],
       "addedAt": "2027-01-01"
+    },
+    {
+      "id": "ai_solutions_87",
+      "name": "AI Solutions 87",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "USAspending records a $1.9 million ICE Enforcement and Removal Operations skip-tracing task order to AI Solutions 87, signed August 26, 2026. The West Bend, Wisconsin firm says it provides 'AI agents' that autonomously track people of interest and map their associates (The Intercept, December 2025, citing 404 Media). Project Salt Box reports its ICE skip-tracing contract has a $48.5 million ceiling.",
+      "blurb": "Builds AI software agents for locating people and mapping their associates.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 63,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://theintercept.com/2025/12/23/ice-bounty-hunters-track-immigrant-surveillance/",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "USAspending records a $1.9 million ICE Enforcement and Removal Operations skip-tracing task order to AI Solutions 87, signed August 26, 2026.",
+          "date": "2026-08-26",
+          "amountUsd": 1902920,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000065_7012_70CDCR26D00000006_7012"
+        }
+      ],
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "national_protective_services",
+      "name": "National Protective Services",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "USAspending records a $2.7 million ICE skip-tracing task order to National Protective Services for Enforcement and Removal Operations, signed August 26, 2026. The San Antonio firm, a security and investigative training institute, holds an ICE skip-tracing contract with a $68.2 million ceiling to locate immigrants, its first prime federal contract (Project Salt Box). The Intercept reported in December 2025 that the program pays private firms bonuses and could target as many as 1.5 million immigrants.",
+      "blurb": "Security and investigative training institute that also takes federal investigative contracts.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 61,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.projectsaltbox.com/p/ice-awards-11b-in-skip-tracing-contracts",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "USAspending records a $2.7 million ICE skip-tracing task order to National Protective Services for Enforcement and Removal Operations, signed August 26, 2026.",
+          "date": "2026-08-26",
+          "amountUsd": 2729250,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000078_7012_70CDCR26D00000021_7012"
+        }
+      ],
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "constellation_inc_mclean",
+      "name": "Constellation Inc. (McLean, VA)",
+      "aum": "N/A",
+      "aumVal": 0,
+      "summary": "USAspending records a $2.3 million ICE skip-tracing task order to Constellation Inc. for Enforcement and Removal Operations, signed August 26, 2026. The McLean, Virginia federal consultancy, previously known for systems engineering and program management work for CBP and ICE, holds a skip-tracing contract with a ceiling of about $57.8 million to locate immigrants (Project Salt Box; The Intercept, December 2025). It is unrelated to Constellation Energy or Constellation Brands.",
+      "blurb": "Federal consultancy providing engineering, program management and strategy services.",
+      "brands": [],
+      "layoffs": "N/A",
+      "notableBk": "N/A",
+      "harmScore": 60,
+      "scope": "narrow",
+      "role": "actor",
+      "source": "https://www.projectsaltbox.com/p/ice-awards-11b-in-skip-tracing-contracts",
+      "cats": [],
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "USAspending records a $2.3 million ICE skip-tracing task order to Constellation Inc. for Enforcement and Removal Operations, signed August 26, 2026.",
+          "date": "2026-08-26",
+          "amountUsd": 2302406,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000077_7012_70CDCR26D00000020_7012"
+        }
+      ],
+      "addedAt": "2027-01-02"
     }
   ],
   "brands": [
@@ -51359,6 +51455,99 @@
         }
       ],
       "addedAt": "2027-01-01"
+    },
+    {
+      "id": "ai_solutions_87",
+      "avoid": "AI Solutions 87",
+      "ownership": [
+        {
+          "firmId": "ai_solutions_87",
+          "stake": "majority",
+          "since": "2025"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "USAspending records a $1.9 million ICE Enforcement and Removal Operations skip-tracing task order to AI Solutions 87, signed August 26, 2026. The West Bend, Wisconsin firm says it provides 'AI agents' that autonomously track people of interest and map their associates (The Intercept, December 2025, citing 404 Media). Project Salt Box reports its ICE skip-tracing contract has a $48.5 million ceiling.",
+      "blurb": "AI agents that locate people and map their known associates.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "USAspending records a $1.9 million ICE Enforcement and Removal Operations skip-tracing task order to AI Solutions 87, signed August 26, 2026.",
+          "date": "2026-08-26",
+          "amountUsd": 1902920,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000065_7012_70CDCR26D00000006_7012"
+        }
+      ],
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "national_protective_services",
+      "avoid": "National Protective Services",
+      "ownership": [
+        {
+          "firmId": "national_protective_services",
+          "stake": "majority",
+          "since": "2025"
+        }
+      ],
+      "cat": "tech",
+      "alts": [],
+      "why": "USAspending records a $2.7 million ICE skip-tracing task order to National Protective Services for Enforcement and Removal Operations, signed August 26, 2026. The San Antonio firm, a security and investigative training institute, holds an ICE skip-tracing contract with a $68.2 million ceiling to locate immigrants, its first prime federal contract (Project Salt Box). The Intercept reported in December 2025 that the program pays private firms bonuses and could target as many as 1.5 million immigrants.",
+      "blurb": "Security and investigative training courses for military and law enforcement.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "USAspending records a $2.7 million ICE skip-tracing task order to National Protective Services for Enforcement and Removal Operations, signed August 26, 2026.",
+          "date": "2026-08-26",
+          "amountUsd": 2729250,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000078_7012_70CDCR26D00000021_7012"
+        }
+      ],
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "constellation_inc_mclean",
+      "avoid": "Constellation Inc. (McLean, VA)",
+      "ownership": [
+        {
+          "firmId": "constellation_inc_mclean",
+          "stake": "majority",
+          "since": "2025"
+        }
+      ],
+      "cat": "finance",
+      "alts": [],
+      "why": "USAspending records a $2.3 million ICE skip-tracing task order to Constellation Inc. for Enforcement and Removal Operations, signed August 26, 2026. The McLean, Virginia federal consultancy, previously known for systems engineering and program management work for CBP and ICE, holds a skip-tracing contract with a ceiling of about $57.8 million to locate immigrants (Project Salt Box; The Intercept, December 2025). It is unrelated to Constellation Energy or Constellation Brands.",
+      "blurb": "Engineering, program management and strategy consulting for federal agencies.",
+      "harms": [
+        "workers_ice_cooperation"
+      ],
+      "aligns": [],
+      "evidence": [
+        {
+          "tag": "workers_ice_cooperation",
+          "text": "USAspending records a $2.3 million ICE skip-tracing task order to Constellation Inc. for Enforcement and Removal Operations, signed August 26, 2026.",
+          "date": "2026-08-26",
+          "amountUsd": 2302406,
+          "amountKind": "deal",
+          "actor": "U.S. Immigration and Customs Enforcement",
+          "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000077_7012_70CDCR26D00000020_7012"
+        }
+      ],
+      "addedAt": "2027-01-02"
     }
   ]
 }

@@ -3927,6 +3927,22 @@
         "lukos"
       ],
       "source": "https://www.usaspending.gov/"
+    },
+    {
+      "id": "2027-01-02-usaspending_ice_contracts",
+      "date": "2027-01-02",
+      "title": "ICE's skip-tracing vendors: three more firms paid to find people",
+      "strategy": "usaspending_ice_contracts",
+      "strategyLabel": "USASpending.gov ICE contracts",
+      "value": "workers",
+      "summary": "Three firms hold ICE contracts to track down immigrants' whereabouts, with task orders signed in August 2026. If you avoid companies that work with ICE, add these names.",
+      "body": "ICE hired private \"skip tracing\" firms to locate immigrants. The Intercept reported in December 2025 that contractors can earn bonuses and that the program could target as many as 1.5 million people.\n\nThis run adds three of those vendors. Federal spending records show August 26, 2026 task orders of $2.7 million for National Protective Services, a San Antonio security training institute; $2.3 million for Constellation Inc., a McLean, Virginia federal consultancy (not the energy or beverage companies); and $1.9 million for AI Solutions 87, a Wisconsin firm that says its AI agents can track people and map their associates.\n\nThe contract ceilings are far larger than those orders. Project Salt Box reports about $68 million, $58 million and $48 million respectively. A ceiling is a maximum, not money paid.",
+      "entityIds": [
+        "ai_solutions_87",
+        "constellation_inc_mclean",
+        "national_protective_services"
+      ],
+      "source": "https://www.usaspending.gov/"
     }
   ]
 }
